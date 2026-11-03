@@ -124,6 +124,9 @@ public sealed class GroupManager : IGroupManager
         if (invitee.Group is not null)
             return GroupAcceptResult.NotInvited;
 
+        if (inviter.Group is { } inviterGroup && inviterGroup.Leader.Guid != inviter.Guid)
+            return GroupAcceptResult.NoGroup;
+
         var group = inviter.Group ?? new PlayerGroup(inviter);
 
         if (group.IsFull)
