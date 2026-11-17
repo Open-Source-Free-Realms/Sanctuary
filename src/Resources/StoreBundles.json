@@ -48313,37 +48313,6 @@
         "MembersOnlyPrice":  1
     },
     {
-        "Comment":  "Black Lab Whistle",
-        "LaunchTime":  "2026-11-02T00:00:00+00:00",
-        "ExpireTime":  "2040-08-15T07:00:00+00:00",
-        "Image":  {
-                      "Image":  "3198",
-                      "Tint":  "191"
-                  },
-        "Entries":  [
-                        {
-                            "Quantity":  1,
-                            "GameItemId":  2644,
-                            "MarketingItemId":  2644
-                        }
-                    ],
-        "Id":  900583,
-        "NameId":  11435,
-        "DescriptionId":  11495,
-        "Status":  1,
-        "CurrencyType":  1,
-        "Price":  1,
-        "AltCurrencyPrice":  1,
-        "StoreId":  1,
-        "CategoryGroupId":  59,
-        "DisplayOrder":  1,
-        "CategoryDisplayOrder":  1,
-        "DiscountType":  104,
-        "SkuId":  1,
-        "MemberDiscount":  1,
-        "MembersOnlyPrice":  1
-    },
-    {
         "Comment":  "Black Spooky Spray",
         "LaunchTime":  "2026-11-02T00:00:00+00:00",
         "ExpireTime":  "2040-08-15T07:00:00+00:00",
@@ -49889,39 +49858,6 @@
         "AltCurrencyPrice":  1,
         "StoreId":  1,
         "CategoryGroupId":  42,
-        "DisplayOrder":  1,
-        "CategoryDisplayOrder":  1,
-        "DiscountType":  104,
-        "SkuId":  1,
-        "MemberDiscount":  1,
-        "MembersOnlyPrice":  1
-    },
-    {
-        "Comment":  "Doberman Whistle",
-        "LaunchTime":  "2026-11-02T00:00:00+00:00",
-        "ExpireTime":  "2040-08-15T07:00:00+00:00",
-        "Image":  {
-                      "Image":  "4456",
-                      "Tint":  "260"
-                  },
-        "TintGroup":  "2",
-        "Entries":  [
-                        {
-                            "Quantity":  1,
-                            "GameItemId":  68871,
-                            "MarketingItemId":  68871
-                        }
-                    ],
-        "Id":  900635,
-        "NameId":  414258,
-        "DescriptionId":  414244,
-        "Status":  1,
-        "CurrencyType":  1,
-        "Price":  1,
-        "AltCurrencyPrice":  1,
-        "IsTintable":  true,
-        "StoreId":  1,
-        "CategoryGroupId":  59,
         "DisplayOrder":  1,
         "CategoryDisplayOrder":  1,
         "DiscountType":  104,
