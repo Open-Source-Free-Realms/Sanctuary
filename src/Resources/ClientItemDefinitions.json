@@ -305049,8 +305049,6 @@
     "TintAlias": "dyetint",
     "MemberDiscount": 10,
     "Param1": 1887,
-    "Slot": 17,
-    "CategoryId": 201,
     "NoSale": true,
     "Rarity": 2
   },
@@ -310770,7 +310768,6 @@
     "MemberDiscount": 10,
     "Param1": 1056,
     "ModelName": "vulture.adr",
-    "CategoryId": 200,
     "MembersOnly": true,
     "NoSale": true,
     "Rarity": 3,
@@ -1130385,7 +1130382,6 @@
     "TintAlias": "dyetint",
     "MemberDiscount": 10,
     "Param1": 6026,
-    "CategoryId": 6026,
     "NoSale": true
   },
   {
@@ -1130406,7 +1130402,6 @@
     "TintAlias": "dyetint",
     "MemberDiscount": 10,
     "Param1": 6027,
-    "CategoryId": 6027,
     "NoSale": true
   },
   {
@@ -1130427,7 +1130422,6 @@
     "TintAlias": "dyetint",
     "MemberDiscount": 10,
     "Param1": 6028,
-    "CategoryId": 6028,
     "NoSale": true
   },
   {
@@ -1130448,7 +1130442,6 @@
     "TintAlias": "dyetint",
     "MemberDiscount": 10,
     "Param1": 6029,
-    "CategoryId": 6029,
     "NoSale": true
   },
   {
@@ -1130469,7 +1130462,6 @@
     "TintAlias": "dyetint",
     "MemberDiscount": 10,
     "Param1": 6030,
-    "CategoryId": 6030,
     "NoSale": true
   },
   {
@@ -1130490,7 +1130482,6 @@
     "TintAlias": "dyetint",
     "MemberDiscount": 10,
     "Param1": 6031,
-    "CategoryId": 6031,
     "NoSale": true
   },
   {
@@ -1130511,7 +1130502,6 @@
     "TintAlias": "dyetint",
     "MemberDiscount": 10,
     "Param1": 6032,
-    "CategoryId": 6032,
     "NoSale": true
   },
   {
@@ -1130532,7 +1130522,6 @@
     "TintAlias": "dyetint",
     "MemberDiscount": 10,
     "Param1": 6033,
-    "CategoryId": 6033,
     "NoSale": true
   },
   {
@@ -1130553,7 +1130542,6 @@
     "TintAlias": "dyetint",
     "MemberDiscount": 10,
     "Param1": 6034,
-    "CategoryId": 6034,
     "NoSale": true
   },
   {
@@ -1130574,7 +1130562,6 @@
     "TintAlias": "dyetint",
     "MemberDiscount": 10,
     "Param1": 6035,
-    "CategoryId": 6035,
     "NoSale": true
   },
   {
@@ -1130595,7 +1130582,6 @@
     "TintAlias": "dyetint",
     "MemberDiscount": 10,
     "Param1": 6036,
-    "CategoryId": 6036,
     "NoSale": true
   },
   {
@@ -1130616,7 +1130602,6 @@
     "TintAlias": "dyetint",
     "MemberDiscount": 10,
     "Param1": 6037,
-    "CategoryId": 6037,
     "NoSale": true
   },
   {
@@ -1130637,7 +1130622,6 @@
     "TintAlias": "dyetint",
     "MemberDiscount": 10,
     "Param1": 6038,
-    "CategoryId": 6038,
     "NoSale": true
   },
   {
@@ -1130658,7 +1130642,6 @@
     "TintAlias": "dyetint",
     "MemberDiscount": 10,
     "Param1": 6039,
-    "CategoryId": 6039,
     "NoSale": true
   },
   {
@@ -1130679,7 +1130662,6 @@
     "TintAlias": "dyetint",
     "MemberDiscount": 10,
     "Param1": 6040,
-    "CategoryId": 6040,
     "NoSale": true
   },
   {
@@ -1228447,7 +1228429,7 @@
     "MemberDiscount": 10,
     "Slot": 2,
     "ModelName": "freestyle_<race>_m_hands_geniebraces.adr",
-    "CategoryId": 106,
+    "CategoryId": 102,
     "Rarity": 3,
     "GenderUsage": 1,
     "IsTintable": true,
@@ -1228473,7 +1228455,7 @@
     "MemberDiscount": 10,
     "Slot": 2,
     "ModelName": "freestyle_<race>_m_hands_geniebraces.adr",
-    "CategoryId": 106,
+    "CategoryId": 102,
     "Rarity": 3,
     "GenderUsage": 1,
     "IsTintable": true,
