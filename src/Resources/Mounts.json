@@ -605,6 +605,30 @@
     }
   },
   {
+    "Comment": "Windstorm Surfboard",
+    "Id": 12211,
+    "NameId": 7256,
+    "ImageSetId": 6792,
+    "TintAlias": "dyetint",
+    "TextureAlias": "stormclouddecal",
+    "ModelId": 3033,
+    "Stats": {
+      "MaxMovementSpeed": 12.5
+    }
+  },
+  {
+    "Comment": "Chilly Surfboard",
+    "Id": 12225,
+    "NameId": 7258,
+    "ImageSetId": 6790,
+    "TintAlias": "dyetint",
+    "TextureAlias": "icedecal",
+    "ModelId": 3033,
+    "Stats": {
+      "MaxMovementSpeed": 12.5
+    }
+  },
+  {
     "Comment": "Holiday Tree Board",
     "Id": 13589,
     "NameId": 7503,

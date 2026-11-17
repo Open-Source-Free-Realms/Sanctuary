@@ -54174,39 +54174,6 @@
         "MembersOnlyPrice":  1
     },
     {
-        "Comment":  "Pug Whistle",
-        "LaunchTime":  "2026-11-02T00:00:00+00:00",
-        "ExpireTime":  "2040-08-15T07:00:00+00:00",
-        "Image":  {
-                      "Image":  "3216",
-                      "Tint":  "233"
-                  },
-        "TintGroup":  "2",
-        "Entries":  [
-                        {
-                            "Quantity":  1,
-                            "GameItemId":  2684,
-                            "MarketingItemId":  2684
-                        }
-                    ],
-        "Id":  900773,
-        "NameId":  11475,
-        "DescriptionId":  11535,
-        "Status":  1,
-        "CurrencyType":  1,
-        "Price":  1,
-        "AltCurrencyPrice":  1,
-        "IsTintable":  true,
-        "StoreId":  1,
-        "CategoryGroupId":  59,
-        "DisplayOrder":  1,
-        "CategoryDisplayOrder":  1,
-        "DiscountType":  104,
-        "SkuId":  1,
-        "MemberDiscount":  1,
-        "MembersOnlyPrice":  1
-    },
-    {
         "Comment":  "Pumpkin Paper Bag Mask",
         "LaunchTime":  "2026-11-02T00:00:00+00:00",
         "ExpireTime":  "2040-08-15T07:00:00+00:00",
@@ -55973,37 +55940,6 @@
         "AltCurrencyPrice":  1,
         "StoreId":  1,
         "CategoryGroupId":  110,
-        "DisplayOrder":  1,
-        "CategoryDisplayOrder":  1,
-        "DiscountType":  104,
-        "SkuId":  1,
-        "MemberDiscount":  1,
-        "MembersOnlyPrice":  1
-    },
-    {
-        "Comment":  "Toyger Whistle",
-        "LaunchTime":  "2026-11-02T00:00:00+00:00",
-        "ExpireTime":  "2040-08-15T07:00:00+00:00",
-        "Image":  {
-                      "Image":  "3195",
-                      "Tint":  "127"
-                  },
-        "Entries":  [
-                        {
-                            "Quantity":  1,
-                            "GameItemId":  2701,
-                            "MarketingItemId":  2701
-                        }
-                    ],
-        "Id":  900834,
-        "NameId":  11492,
-        "DescriptionId":  11552,
-        "Status":  1,
-        "CurrencyType":  1,
-        "Price":  1,
-        "AltCurrencyPrice":  1,
-        "StoreId":  1,
-        "CategoryGroupId":  59,
         "DisplayOrder":  1,
         "CategoryDisplayOrder":  1,
         "DiscountType":  104,
@@ -67290,36 +67226,6 @@
         "MembersOnlyPrice":  1
     },
     {
-        "Comment":  "Iggy",
-        "LaunchTime":  "2026-11-16T00:00:00+00:00",
-        "ExpireTime":  "2040-08-15T07:00:00+00:00",
-        "Image":  {
-                      "Image":  "5616"
-                  },
-        "Entries":  [
-                        {
-                            "Quantity":  1,
-                            "GameItemId":  76616,
-                            "MarketingItemId":  76616
-                        }
-                    ],
-        "Id":  901442,
-        "NameId":  4560,
-        "DescriptionId":  4625,
-        "Status":  1,
-        "CurrencyType":  1,
-        "Price":  1,
-        "AltCurrencyPrice":  1,
-        "StoreId":  1,
-        "CategoryGroupId":  59,
-        "DisplayOrder":  1,
-        "CategoryDisplayOrder":  1,
-        "DiscountType":  104,
-        "SkuId":  1,
-        "MemberDiscount":  1,
-        "MembersOnlyPrice":  1
-    },
-    {
         "Comment":  "Doggy Horizon Sweater",
         "LaunchTime":  "2026-11-16T00:00:00+00:00",
         "ExpireTime":  "2040-08-15T07:00:00+00:00",
@@ -67688,6 +67594,68 @@
         "AltCurrencyPrice":  1,
         "StoreId":  1,
         "CategoryGroupId":  110,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Chilly Surfboard",
+        "LaunchTime":  "2026-11-16T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6790",
+                      "Tint":  "92"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  16927,
+                            "MarketingItemId":  16927
+                        }
+                    ],
+        "Id":  901554,
+        "NameId":  7258,
+        "DescriptionId":  6193,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  267,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Windstorm Surfboard",
+        "LaunchTime":  "2026-11-16T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6792",
+                      "Tint":  "92"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  16913,
+                            "MarketingItemId":  16913
+                        }
+                    ],
+        "Id":  901555,
+        "NameId":  7256,
+        "DescriptionId":  6193,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  267,
         "DisplayOrder":  1,
         "CategoryDisplayOrder":  1,
         "DiscountType":  104,
