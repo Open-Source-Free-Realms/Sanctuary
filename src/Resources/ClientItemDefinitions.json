@@ -186668,13 +186668,14 @@
     "NameId": 6232,
     "DescriptionId": 6312,
     "Icon": {
-      "Id": 6819
+      "Id": 6819,
+      "TintId": 260
     },
     "Class": 9,
     "MaxStackSize": 1,
     "NoTrade": true,
     "MinProfileRank": 1,
-    "TintAlias": "skyblue",
+    "TintAlias": "dyetint",
     "TextureAlias": "icedecal",
     "Param1": 699,
     "ModelName": "hoverboard_surfboard_ice_snow_mount.adr",
@@ -186682,7 +186683,8 @@
     "MembersOnly": true,
     "NoSale": true,
     "NonMiniGame": true,
-    "Rarity": 3
+    "Rarity": 3,
+    "IsTintable": true
   },
   {
     "Comment": "Seaside Lot",
@@ -259073,13 +259075,12 @@
     "NameId": 6408,
     "DescriptionId": 6409,
     "Icon": {
-      "Id": 6854,
-      "TintId": 92
+      "Id": 6854
     },
     "Class": 172,
     "MaxStackSize": 1,
     "NoTrade": true,
-    "TintAlias": "bubblegum",
+    "TintAlias": "dyetint",
     "TextureAlias": "beach-basic",
     "Param1": 8765,
     "ModelName": "ball_m_beach.adr",
@@ -282437,20 +282438,21 @@
     "DescriptionId": 6193,
     "Icon": {
       "Id": 6658,
-      "TintId": 92
+      "TintId": 260
     },
     "Class": 9,
     "MaxStackSize": 1,
     "NoTrade": true,
     "MinProfileRank": 1,
-    "TintAlias": "bubblegum",
+    "TintAlias": "dyetint",
     "TextureAlias": "freerealmslogo",
     "Param1": 12161,
     "ModelName": "hoverboard_surfboardshort_mount.adr",
     "CategoryId": 3,
     "NoSale": true,
     "NonMiniGame": true,
-    "Rarity": 3
+    "Rarity": 3,
+    "IsTintable": true
   },
   {
     "Comment": "Surfboard",
@@ -282597,20 +282599,21 @@
     "DescriptionId": 6192,
     "Icon": {
       "Id": 6659,
-      "TintId": 92
+      "TintId": 260
     },
     "Class": 9,
     "MaxStackSize": -1,
     "NoTrade": true,
     "MinProfileRank": 1,
-    "TintAlias": "bubblegum",
+    "TintAlias": "dyetint",
     "TextureAlias": "wood",
     "Param1": 12168,
     "ModelName": "hoverboard_surfboardshort_mount.adr",
     "CategoryId": 3,
     "NoSale": true,
     "NonMiniGame": true,
-    "Rarity": 3
+    "Rarity": 3,
+    "IsTintable": true
   },
   {
     "Comment": "Wooden Surfboard",
@@ -303781,13 +303784,13 @@
     "DescriptionId": 6193,
     "Icon": {
       "Id": 6792,
-      "TintId": 92
+      "TintId": 260
     },
     "Class": 9,
     "MaxStackSize": 1,
     "NoTrade": true,
     "MinProfileRank": 1,
-    "TintAlias": "bubblegum",
+    "TintAlias": "dyetint",
     "TextureAlias": "stormclouddecal",
     "MemberDiscount": 10,
     "Param1": 12211,
@@ -303796,7 +303799,8 @@
     "MembersOnly": true,
     "NoSale": true,
     "NonMiniGame": true,
-    "Rarity": 3
+    "Rarity": 3,
+    "IsTintable": true
   },
   {
     "Comment": "Windstorm Surfboard",
@@ -303956,20 +303960,21 @@
     "DescriptionId": 6192,
     "Icon": {
       "Id": 6791,
-      "TintId": 92
+      "TintId": 260
     },
     "Class": 9,
     "MaxStackSize": 1,
     "NoTrade": true,
     "MinProfileRank": 1,
-    "TintAlias": "bubblegum",
+    "TintAlias": "dyetint",
     "TextureAlias": "lavadecal",
     "Param1": 12218,
     "ModelName": "hoverboard_surfboardshort_mount.adr",
     "CategoryId": 3,
     "NoSale": true,
     "NonMiniGame": true,
-    "Rarity": 3
+    "Rarity": 3,
+    "IsTintable": true
   },
   {
     "Comment": "Basalt Surfboard",
@@ -304117,20 +304122,21 @@
     "DescriptionId": 6193,
     "Icon": {
       "Id": 6790,
-      "TintId": 92
+      "TintId": 260
     },
     "Class": 9,
     "MaxStackSize": 1,
     "NoTrade": true,
     "MinProfileRank": 1,
-    "TintAlias": "bubblegum",
+    "TintAlias": "dyetint",
     "TextureAlias": "icedecal",
     "Param1": 12225,
     "ModelName": "hoverboard_surfboardshort_mount.adr",
     "CategoryId": 3,
     "NoSale": true,
     "NonMiniGame": true,
-    "Rarity": 3
+    "Rarity": 3,
+    "IsTintable": true
   },
   {
     "Comment": "Chilly Surfboard",
@@ -1203897,7 +1203903,8 @@
     "NameId": 5241,
     "DescriptionId": 5242,
     "Icon": {
-      "Id": 4226
+      "Id": 4226,
+      "TintId": 258
     },
     "Cost": 50,
     "Class": 1,
@@ -1234470,12 +1234477,14 @@
     "NameId": 7503,
     "DescriptionId": 7505,
     "Icon": {
-      "Id": 6996
+      "Id": 6996,
+      "TintId": 260
     },
     "Cost": 500,
     "Class": 172,
     "MaxStackSize": -1,
     "NoTrade": true,
+    "TintAlias": "dyetint",
     "TextureAlias": "wood",
     "MemberDiscount": 10,
     "Param1": 13589,
@@ -1234485,6 +1234494,7 @@
     "NoSale": true,
     "NonMiniGame": true,
     "Rarity": 3,
+    "IsTintable": true,
     "ResellValue": 50
   },
   {

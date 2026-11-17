@@ -21318,8 +21318,9 @@
         "ExpireTime":  "2090-01-01T08:00:00+00:00",
         "Image":  {
                       "Image":  "6658",
-                      "Tint":  "92"
+                      "Tint":  "260"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -21334,6 +21335,7 @@
         "CurrencyType":  1,
         "Price":  1,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  267,
         "CategoryDisplayOrder":  161000,
@@ -21348,8 +21350,9 @@
         "ExpireTime":  "2090-01-01T08:00:00+00:00",
         "Image":  {
                       "Image":  "6659",
-                      "Tint":  "92"
+                      "Tint":  "260"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -21364,6 +21367,7 @@
         "CurrencyType":  1,
         "Price":  1,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  267,
         "CategoryDisplayOrder":  161000,
@@ -21378,8 +21382,9 @@
         "ExpireTime":  "2090-01-01T08:00:00+00:00",
         "Image":  {
                       "Image":  "6791",
-                      "Tint":  "92"
+                      "Tint":  "260"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -21394,6 +21399,7 @@
         "CurrencyType":  1,
         "Price":  1,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  267,
         "CategoryDisplayOrder":  161000,
@@ -21408,8 +21414,9 @@
         "ExpireTime":  "2090-01-01T08:00:00+00:00",
         "Image":  {
                       "Image":  "6996",
-                      "Tint":  "0"
+                      "Tint":  "260"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -21424,6 +21431,7 @@
         "CurrencyType":  1,
         "Price":  500,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  267,
         "CategoryDisplayOrder":  161000,
@@ -30518,8 +30526,9 @@
         "ExpireTime":  "2090-01-01T08:00:00+00:00",
         "Image":  {
                       "Image":  "6819",
-                      "Tint":  "0"
+                      "Tint":  "260"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -30534,6 +30543,7 @@
         "CurrencyType":  1,
         "Price":  500,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  267,
         "DiscountType":  203,
@@ -58259,8 +58269,10 @@
         "LaunchTime":  "2026-11-16T00:00:00+00:00",
         "ExpireTime":  "2040-08-15T07:00:00+00:00",
         "Image":  {
-                      "Image":  "4226"
+                      "Image":  "4226",
+                      "Tint":  "258"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -58275,6 +58287,7 @@
         "CurrencyType":  1,
         "Price":  1,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  51,
         "DisplayOrder":  1,
@@ -58467,36 +58480,6 @@
         "Price":  1,
         "AltCurrencyPrice":  1,
         "IsTintable":  true,
-        "StoreId":  1,
-        "CategoryGroupId":  51,
-        "DisplayOrder":  1,
-        "CategoryDisplayOrder":  1,
-        "DiscountType":  104,
-        "SkuId":  1,
-        "MemberDiscount":  1,
-        "MembersOnlyPrice":  1
-    },
-    {
-        "Comment":  "Vintage Swimsuit",
-        "LaunchTime":  "2026-11-16T00:00:00+00:00",
-        "ExpireTime":  "2040-08-15T07:00:00+00:00",
-        "Image":  {
-                      "Image":  "3991"
-                  },
-        "Entries":  [
-                        {
-                            "Quantity":  1,
-                            "GameItemId":  79430,
-                            "MarketingItemId":  79430
-                        }
-                    ],
-        "Id":  901128,
-        "NameId":  398431,
-        "DescriptionId":  397219,
-        "Status":  1,
-        "CurrencyType":  1,
-        "Price":  1,
-        "AltCurrencyPrice":  1,
         "StoreId":  1,
         "CategoryGroupId":  51,
         "DisplayOrder":  1,
@@ -67543,8 +67526,9 @@
         "ExpireTime":  "2040-08-15T07:00:00+00:00",
         "Image":  {
                       "Image":  "6790",
-                      "Tint":  "92"
+                      "Tint":  "260"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -67559,6 +67543,7 @@
         "CurrencyType":  1,
         "Price":  1,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  267,
         "DisplayOrder":  1,
@@ -67574,8 +67559,9 @@
         "ExpireTime":  "2040-08-15T07:00:00+00:00",
         "Image":  {
                       "Image":  "6792",
-                      "Tint":  "92"
+                      "Tint":  "260"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -67590,6 +67576,7 @@
         "CurrencyType":  1,
         "Price":  1,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  267,
         "DisplayOrder":  1,
@@ -119378,6 +119365,108 @@
         "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  53,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Palm Tree Island Shirt (community colour, temporary)",
+        "LaunchTime":  "2026-11-16T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4226",
+                      "Tint":  "247"
+                  },
+        "TintGroup":  "1",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  76639,
+                            "MarketingItemId":  76639,
+                            "ImageTintOverride":  "247"
+                        }
+                    ],
+        "Id":  10901118,
+        "NameId":  5241,
+        "DescriptionId":  5242,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Palm Tree Island Shirt (community colour, temporary)",
+        "LaunchTime":  "2026-11-16T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4226",
+                      "Tint":  "264"
+                  },
+        "TintGroup":  "3",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  76639,
+                            "MarketingItemId":  76639,
+                            "ImageTintOverride":  "264"
+                        }
+                    ],
+        "Id":  30901118,
+        "NameId":  5241,
+        "DescriptionId":  5242,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Palm Tree Island Shirt (community colour, temporary)",
+        "LaunchTime":  "2026-11-16T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4226",
+                      "Tint":  "258"
+                  },
+        "TintGroup":  "14",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  76639,
+                            "MarketingItemId":  76639,
+                            "ImageTintOverride":  "258"
+                        }
+                    ],
+        "Id":  140901118,
+        "NameId":  5241,
+        "DescriptionId":  5242,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
         "DisplayOrder":  1,
         "CategoryDisplayOrder":  1,
         "DiscountType":  104,

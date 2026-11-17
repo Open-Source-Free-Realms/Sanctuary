@@ -2008,7 +2008,8 @@
   },
   {
     "Id": 2762,
-    "CategoryId": 53
+    "CategoryId": 53,
+    "TintGroupId": 1
   },
   {
     "Id": 2763,
@@ -23845,7 +23846,8 @@
   },
   {
     "Id": 77086,
-    "CategoryId": 147
+    "CategoryId": 147,
+    "TintGroupId": 5
   },
   {
     "Id": 77087,
@@ -24442,15 +24444,18 @@
   },
   {
     "Id": 77206,
-    "CategoryId": 147
+    "CategoryId": 147,
+    "TintGroupId": 5
   },
   {
     "Id": 77207,
-    "CategoryId": 147
+    "CategoryId": 147,
+    "TintGroupId": 5
   },
   {
     "Id": 77208,
-    "CategoryId": 147
+    "CategoryId": 147,
+    "TintGroupId": 5
   },
   {
     "Id": 77209,
@@ -24464,7 +24469,8 @@
   },
   {
     "Id": 77211,
-    "CategoryId": 147
+    "CategoryId": 147,
+    "TintGroupId": 5
   },
   {
     "Id": 77212,
@@ -24483,7 +24489,8 @@
   },
   {
     "Id": 77215,
-    "CategoryId": 147
+    "CategoryId": 147,
+    "TintGroupId": 3
   },
   {
     "Id": 77216,
@@ -25079,7 +25086,8 @@
   },
   {
     "Id": 77454,
-    "CategoryId": 54
+    "CategoryId": 54,
+    "TintGroupId": 3
   },
   {
     "Id": 77455,

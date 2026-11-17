@@ -647,7 +647,6 @@
     "ImageSetId": 6854,
     "TextureAlias": "beach_basic",
     "TintAlias": "dyetint",
-    "TintId": 92,
     "ModelId": 3210,
     "Stats": {
       "MaxMovementSpeed": 12.5
