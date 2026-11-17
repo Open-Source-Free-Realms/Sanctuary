@@ -31667,34 +31667,6 @@
         "MembersOnlyPrice":  1
     },
     {
-        "Comment":  "Snowman",
-        "LaunchTime":  "2010-05-28T07:00:00+00:00",
-        "ExpireTime":  "2040-08-15T07:00:00+00:00",
-        "Image":  {
-            "Image":  "6984"
-        },
-        "Entries":  [
-            {
-                "Quantity":  1,
-                "GameItemId":  17521,
-                "MarketingItemId":  17521
-            }
-        ],
-        "Id":  17521,
-        "NameId":  3956,
-        "DescriptionId":  4744,
-        "Status":  1,
-        "CurrencyType":  1,
-        "Price":  1,
-        "AltCurrencyPrice":  1,
-        "StoreId":  1,
-        "CategoryGroupId":  166,
-        "DiscountType":  504,
-        "SkuId":  1,
-        "MemberDiscount":  1,
-        "MembersOnlyPrice":  1
-    },
-    {
         "Comment":  "Cupcake",
         "LaunchTime":  "2010-05-28T07:00:00+00:00",
         "ExpireTime":  "2040-08-15T07:00:00+00:00",
@@ -56371,6 +56343,37 @@
         "StoreId":  1,
         "CategoryGroupId":  96,
         "MaxPerOrder":  50,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "USA Racer",
+        "LaunchTime":  "2026-11-16T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4132",
+                      "Tint":  "117"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  60256,
+                            "MarketingItemId":  60256
+                        }
+                    ],
+        "Id":  900849,
+        "NameId":  3600,
+        "DescriptionId":  3655,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  247,
         "DisplayOrder":  1,
         "CategoryDisplayOrder":  1,
         "DiscountType":  104,
