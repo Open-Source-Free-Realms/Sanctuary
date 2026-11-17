@@ -186991,6 +186991,7 @@
     "MemberDiscount": 10,
     "Param1": 950,
     "ModelName": "domo_m_basic.adr",
+    "CategoryId": 200,
     "NoSale": true,
     "Rarity": 3
   },
