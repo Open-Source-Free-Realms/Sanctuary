@@ -1,0 +1,22 @@
+name: Docker Build
+
+on:
+  push:
+    branches: [ "main" ]
+    paths: [ "src/Docker/**" ]
+  pull_request:
+    branches: [ "main" ]
+    paths: [ "src/Docker/**" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Build Docker images
+        working-directory: src/Docker
+        run: docker compose build
