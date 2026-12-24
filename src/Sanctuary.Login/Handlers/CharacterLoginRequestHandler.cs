@@ -206,8 +206,8 @@ public static class CharacterLoginRequestHandler
         }
     }
 
-    // Only gateways that completed their login (ServerAddress set); a dropped one may still be in the list briefly.
-    private static GatewayConnection? GetGateway() => _gatewayServer.Gateways.LastOrDefault(x => !string.IsNullOrEmpty(x.ServerAddress));
+    // The newest one; a dropped gateway may still be in the list briefly.
+    private static GatewayConnection? GetGateway() => _gatewayServer.Gateways.LastOrDefault();
 
     private static bool IsBusy(GatewayConnection gateway, ulong characterId)
     {

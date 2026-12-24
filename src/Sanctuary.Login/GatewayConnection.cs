@@ -23,6 +23,9 @@ public class GatewayConnection : LoginServerConnection
     public string ServerAddress { get; set; } = null!;
     public GameServerData ServerData { get; set; } = null!;
 
+    // The address is only set once the gateway passes the challenge.
+    public bool IsLoggedIn => !string.IsNullOrEmpty(ServerAddress);
+
     // Online character id -> the gateway session that logged it in. A logout only counts for the session it names,
     // so a dropped session's late logout can't mark a newer login offline.
     // Only touched from the login server's single loop thread, so no lock.
@@ -72,14 +75,44 @@ public class GatewayConnection : LoginServerConnection
             return;
         }
 
-        var handled = opCode switch
+        // Anyone can connect to this port, so nothing but the login is accepted until the challenge is passed.
+        if (!IsLoggedIn && opCode != GatewayLoginRequest.OpCode)
         {
-            GatewayLoginRequest.OpCode => GatewayLoginRequestHandler.HandlePacket(this, data),
-            GatewayCharacterLogin.OpCode => GatewayCharacterLoginHandler.HandlePacket(this, data),
-            GatewayCharacterLogout.OpCode => GatewayCharacterLogoutHandler.HandlePacket(this, data),
-            GatewayCharacterReleaseReply.OpCode => GatewayCharacterReleaseReplyHandler.HandlePacket(this, data),
-            _ => false
-        };
+            _logger.LogWarning("{connection} sent a packet before logging in; disconnecting it. ( OpCode: {opcode} )", this, opCode);
+
+            Disconnect();
+            return;
+        }
+
+        bool handled;
+
+        // Same as LoginConnection, a bad packet shouldn't crash the entire server in release mode.
+
+#if !DEBUG
+        try
+        {
+#endif
+            handled = opCode switch
+            {
+                GatewayLoginRequest.OpCode => GatewayLoginRequestHandler.HandlePacket(this, data),
+                GatewayCharacterLogin.OpCode => GatewayCharacterLoginHandler.HandlePacket(this, data),
+                GatewayCharacterLogout.OpCode => GatewayCharacterLogoutHandler.HandlePacket(this, data),
+                GatewayCharacterReleaseReply.OpCode => GatewayCharacterReleaseReplyHandler.HandlePacket(this, data),
+                _ => false
+            };
+#if !DEBUG
+        }
+        catch (Exception ex)
+        {
+            // The data isn't logged, it can contain the challenge.
+            _logger.LogError(ex, "{connection} threw an unhandled exception while handling packet. ( OpCode: {opcode} )", this, opCode);
+
+            if (!IsLoggedIn)
+                Disconnect();
+
+            return;
+        }
+#endif
 
 #if DEBUG
         if (!handled)
