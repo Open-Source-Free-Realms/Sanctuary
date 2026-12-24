@@ -116,6 +116,59 @@ public sealed class QueuedCallbackTests
         CollectionAssert.AreEqual(new byte[] { 9, 2, 3 }, connection.Packets[1]);
     }
 
+    [TestMethod]
+    [DataRow(0, 5)]
+    [DataRow(2, 2)]
+    public void ConnectionsPerAddress_AreLimited_WithoutAffectingOtherAddresses(int limit, int accepted)
+    {
+        using var services = new ServiceCollection().BuildServiceProvider();
+        using var manager = new ConnectManager(services, limit);
+
+        for (var port = 1; port <= 5; port++)
+            manager.Connect(IPAddress.Loopback, port);
+
+        Assert.AreEqual(accepted, manager.Count);
+
+        manager.Connect(IPAddress.Parse("127.0.0.2"), 1);
+
+        Assert.AreEqual(accepted + 1, manager.Count);
+    }
+
+    [TestMethod]
+    public void ConnectionsPerAddress_FreesTheSlot_WhenOneDisconnects()
+    {
+        using var services = new ServiceCollection().BuildServiceProvider();
+        using var manager = new ConnectManager(services, 1);
+
+        manager.Connect(IPAddress.Loopback, 1);
+        manager.DisconnectAll();
+        manager.Connect(IPAddress.Loopback, 2);
+
+        Assert.AreEqual(1, manager.Count);
+    }
+
+    private sealed class ConnectManager : UdpManager<UdpConnection>
+    {
+        public int Count => ConnectionList.Count;
+
+        public ConnectManager(IServiceProvider services, int limit)
+            : base(new UdpParams { MaxConnectionsPerAddress = limit, UdpDriver = new TestDriver(), LingerDelay = 0 }, services)
+        {
+        }
+
+        public override bool OnConnectRequest(UdpConnection udpConnection) => true;
+
+        // A connect packet: type, protocol version, connect code, max packet size and an empty protocol name.
+        public void Connect(IPAddress address, int port) =>
+            ProcessRawPacket(new IPEndPoint(address, port).Serialize(), new byte[] { 0, 1, 0, 0, 0, 3, 0, 0, 0, (byte)port, 0, 0, 2, 0, 0 });
+
+        public void DisconnectAll()
+        {
+            foreach (var connection in ConnectionList.ToArray())
+                connection.Disconnect();
+        }
+    }
+
     private sealed class CallbackManager : UdpManager<CallbackConnection>
     {
         public CallbackManager(IServiceProvider services, bool queued)
