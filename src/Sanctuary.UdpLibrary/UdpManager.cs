@@ -2,6 +2,7 @@
 using System.Collections.Concurrent;
 using System.Collections.Frozen;
 using System.Collections.Generic;
+using System.Linq;
 using System.Net;
 using System.Net.Sockets;
 using System.Runtime.InteropServices;
@@ -551,6 +552,9 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
                 if (ConnectionList.Count >= Params.MaxConnections)
                     return;
 
+                if (Params.MaxConnectionsPerAddress > 0 && AddressConnectionCount(socketAddress) >= Params.MaxConnectionsPerAddress)
+                    return;
+
                 // Skip protocol version
                 reader.Advance(4);
 
@@ -676,6 +680,17 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
         }
 
         return null;
+    }
+
+    private int AddressConnectionCount(SocketAddress socketAddress)
+    {
+        var tempEndPoint = new IPEndPoint(IPAddress.Any, 0);
+        var ipEndPoint = (IPEndPoint)tempEndPoint.Create(socketAddress);
+
+        lock (_connectionGuard)
+        {
+            return ConnectionList.Count(x => x.EndPoint.Address.Equals(ipEndPoint.Address));
+        }
     }
 
     protected int AddressHashValue(SocketAddress socketAddress)

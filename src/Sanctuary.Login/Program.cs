@@ -82,6 +82,7 @@ builder.ConfigureServices((hostBuilderContext, serviceCollection) =>
             CrcBytes = 2,
             NoDataTimeout = 90000,
             MaxConnections = 2000,
+            MaxConnectionsPerAddress = serverOptions.MaxConnectionsPerAddress,
             KeepAliveDelay = 29000,
             Port = serverOptions.Port,
             ProtocolName = "LoginUdp_6"

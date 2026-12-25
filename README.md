@@ -208,6 +208,7 @@ Each program reads its settings from a file next to it. Any setting can also be 
 | Setting | Default | Purpose |
 |---|---|---|
 | `Port` | `20042` | Port players connect to |
+| `MaxConnectionsPerAddress` | `10` | How many connections one IP address can have at once; `0` for no limit. Raise it if a proxy or Docker network makes all players share one address |
 | `LoginGatewayPort` | `20041` | Port the Gateway connects to |
 | `LoginGatewayChallenge` | | Shared secret; must match the Gateway's |
 | `IsLocked` | `false` | Locks the server |
@@ -226,6 +227,7 @@ The defaults are meant for development, so change the starting currency, unlocks
 |---|---|---|
 | `Port` | `20260` | Port players connect to |
 | `UseCompression` | `true` | Compresses packets |
+| `MaxConnectionsPerAddress` | `10` | How many connections one IP address can have at once; `0` for no limit. Raise it if a proxy or Docker network makes all players share one address |
 | `Environment` | `live` | Environment name sent to the client |
 | `ClientVersion` | `1.910.1.530630` | Client version the server expects |
 | `ServerAddress` | `127.0.0.1:20260` | Address given to clients; use your public address for a public server |
