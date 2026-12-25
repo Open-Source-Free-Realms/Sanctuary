@@ -134,7 +134,7 @@ public class Npc : IScriptableNpc, IEntity
     private static readonly ChaseSettings TargetChaseSettings = new(
         0.5f, // Minimum distance to target (u).
         1.5f, // Maximum distance to target (u).
-        MathF.PI / 2f, // Spread angle for catching (rad).
+        MathF.PI / 4f, // Spread angle for catching (rad).
         0.2f, // Stopping tolerance (u).
         2f // Replanning frequency (Hz).
     );
@@ -636,7 +636,7 @@ public class Npc : IScriptableNpc, IEntity
             return false;
 
 
-        var chaseOffset = TargetChaseSettings.GetOffset(Position.ToVector3(), target.Position.ToVector3());
+        var (angleOffset, distance) = TargetChaseSettings.RollApproach();
 
         Routines.SetRoutine(
             MovementRoutineName,
@@ -647,6 +647,7 @@ public class Npc : IScriptableNpc, IEntity
                         {
                             var position = Position.ToVector3();
                             var targetPosition = target.Position.ToVector3();
+                            var chaseOffset = ChaseSettings.GetOffset(position, targetPosition, angleOffset, distance);
 
                             if (_pathfinder.TryFindPath(position, targetPosition + chaseOffset, out var path))
                                 _pathFollower.SetPath(path, TargetChaseSettings.StopTolerance);

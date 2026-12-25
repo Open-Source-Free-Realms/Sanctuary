@@ -1,3 +1,6 @@
+using System;
+using System.Collections.Concurrent;
+using System.Collections.Generic;
 using System.Linq;
 using System.Numerics;
 
@@ -12,14 +15,18 @@ public class NpcChatCommand : IChatCommand
     private const int HostileDefinitionId = 33936;
     private const string HostileScriptName = "hostile";
     private const int HostileDisposition = 0;
-    private const float HostileSpawnDistance = 10f;
+    private const float HostileSpawnDistance = 30f;
+    private const float HostileGroupRadius = 4f;
+    private const int MaxHostileCount = 20;
+    private const string DespawnArgument = "despawn";
 
     private readonly IChatCommandManager _chatCommandManager;
     private readonly IResourceManager _resourceManager;
+    private readonly ConcurrentDictionary<ulong, List<ulong>> _hostileNpcs = new();
 
     public string KeyWord => "npc";
 
-    public string Usage => "spawn <definitionId> | hostile [definitionId] [script] | despawn [guid]";
+    public string Usage => "spawn <definitionId> | hostile [count] [definitionId] [script] | hostile despawn | despawn [guid]";
 
     public string Description => "Spawn an NPC from a definition at your location, or despawn the nearest (or specified) NPC.";
 
@@ -46,7 +53,7 @@ public class NpcChatCommand : IChatCommand
             case "spawn":
                 return Spawn(invoker, args[1..]);
             case "hostile":
-                return SpawnHostile(invoker, args[1..]);
+                return Hostile(invoker, args[1..]);
             case "despawn":
                 return Despawn(invoker, args[1..]);
             default:
@@ -79,16 +86,29 @@ public class NpcChatCommand : IChatCommand
         return true;
     }
 
-    private bool SpawnHostile(Player invoker, string[] args)
+    private bool Hostile(Player invoker, string[] args)
     {
+        if (args.Length == 1 && args[0].Equals(DespawnArgument, StringComparison.OrdinalIgnoreCase))
+            return DespawnHostiles(invoker);
+
+        return SpawnHostiles(invoker, args);
+    }
+
+    private bool SpawnHostiles(Player invoker, string[] args)
+    {
+        var count = 1;
         var definitionId = HostileDefinitionId;
         var scriptName = HostileScriptName;
 
-        if (args.Length > 2 || (args.Length > 0 && !int.TryParse(args[0], out definitionId)))
+        if (args.Length > 3
+            || (args.Length > 0 && (!int.TryParse(args[0], out count) || count < 1 || count > MaxHostileCount))
+            || (args.Length > 1 && !int.TryParse(args[1], out definitionId)))
+        {
             return false;
+        }
 
-        if (args.Length == 2)
-            scriptName = args[1];
+        if (args.Length == 3)
+            scriptName = args[2];
 
         if (!_resourceManager.Npcs.TryGetValue(definitionId, out var definition))
         {
@@ -96,22 +116,71 @@ public class NpcChatCommand : IChatCommand
             return true;
         }
 
-        if (!invoker.Zone.TryCreateNpc(null, definition, out var npc))
+        var playerPosition = invoker.Position.ToVector3();
+        var center = playerPosition + invoker.GetFacingDirection() * HostileSpawnDistance;
+        var spawned = _hostileNpcs.GetOrAdd(invoker.Guid, static _ => []);
+        var spawnedCount = 0;
+
+        for (var index = 0; index < count; index++)
         {
-            ChatHelper.SendSystemMessage(invoker, "The NPC could not be spawned.");
+            var angle = MathF.Tau * index / count;
+            var position = count == 1 ? center : center + new Vector3(MathF.Sin(angle), 0f, MathF.Cos(angle)) * HostileGroupRadius;
+            var rotation = (playerPosition - position).ToFlatRotation();
+
+            if (!invoker.Zone.TryCreateNpc(null, definition, out var npc))
+                break;
+
+            npc.Disposition = HostileDisposition;
+            npc.Notification = null;
+            npc.Notifications.Clear();
+            npc.HasCursor = false;
+            npc.CursorId = 0;
+            npc.IsInteractable = false;
+
+            if (!npc.TrySpawnNear(position, rotation))
+            {
+                npc.Dispose();
+                continue;
+            }
+
+            npc.Home = new NpcHome(npc.Position, npc.Rotation);
+            npc.TryAddScript(scriptName);
+
+            lock (spawned)
+                spawned.Add(npc.Guid);
+
+            spawnedCount++;
+        }
+
+        LogAction(invoker, "Spawn hostile NPCs", $"#{definitionId}", $"count={spawnedCount}, script={scriptName}");
+        ChatHelper.SendSystemMessage(invoker, $"Spawned {spawnedCount} hostile {definition.Name} NPC(s) {HostileSpawnDistance:0} m ahead with script {scriptName}.");
+        return true;
+    }
+
+    private bool DespawnHostiles(Player invoker)
+    {
+        if (!_hostileNpcs.TryRemove(invoker.Guid, out var spawned))
+        {
+            ChatHelper.SendSystemMessage(invoker, "You have no hostile NPCs to despawn.");
             return true;
         }
 
-        var position = (invoker.Position.ToVector3() + invoker.GetFacingDirection() * HostileSpawnDistance).ToVector4();
-        var rotation = (invoker.Position.ToVector3() - position.ToVector3()).ToFlatRotation();
+        var despawnedCount = 0;
 
-        npc.Disposition = HostileDisposition;
-        npc.UpdatePosition(position, rotation);
-        npc.Home = new NpcHome(position, rotation);
-        npc.TryAddScript(scriptName);
+        lock (spawned)
+        {
+            foreach (var guid in spawned)
+            {
+                if (!invoker.Zone.TryGetNpc(guid, out var npc))
+                    continue;
 
-        LogAction(invoker, "Spawn hostile NPC", $"#{definitionId}", $"guid={npc.Guid}, script={scriptName}, position={npc.Position}");
-        ChatHelper.SendSystemMessage(invoker, $"Spawned hostile NPC {npc.Name} (def #{definitionId} guid {npc.Guid}) with script {scriptName}.");
+                npc.Dispose();
+                despawnedCount++;
+            }
+        }
+
+        LogAction(invoker, "Despawn hostile NPCs", null, $"count={despawnedCount}");
+        ChatHelper.SendSystemMessage(invoker, $"Despawned {despawnedCount} hostile NPC(s).");
         return true;
     }
 
