@@ -31,8 +31,8 @@ public class Npc : IScriptableNpc, IEntity
     public Vector4 Position { get; private set; }
     public Quaternion Rotation { get; private set; }
 
-    public Vector4 SpawnPosition { get; set; }
-    public Quaternion SpawnRotation { get; set; }
+    public NpcHome Home { get; set; }
+    public IEntity? Focus { get; set; }
 
     public bool Visible { get; set; }
 
@@ -217,7 +217,12 @@ public class Npc : IScriptableNpc, IEntity
     public virtual void OnRemoveVisiblePlayers(params IEnumerable<Player> players)
     {
         foreach (var player in players)
+        {
             VisiblePlayers.TryRemove(player.Guid, out _);
+
+            if (ReferenceEquals(Focus, player))
+                Focus = null;
+        }
     }
 
     #endregion
@@ -230,7 +235,13 @@ public class Npc : IScriptableNpc, IEntity
 
         UpdateEveryTickAction?.Invoke();
         if (!_scripts.IsEmpty)
-            GetOrCreateScriptContext().FireEvent("tick");
+        {
+            var scriptContext = GetOrCreateScriptContext();
+            scriptContext.FireEvent("tick");
+
+            if (!VisiblePlayers.IsEmpty || IsMoving)
+                scriptContext.FireEvent("think");
+        }
 
         MovementController?.Update();
         AmbientController?.Update();
@@ -545,6 +556,18 @@ public class Npc : IScriptableNpc, IEntity
 
     (float x, float y, float z) IScriptableNpc.Position => (Position.X, Position.Y, Position.Z);
 
+    (float x, float y, float z) IScriptableNpc.HomePosition => (Home.Position.X, Home.Position.Y, Home.Position.Z);
+
+    public float HomeDistance => Home.DistanceTo(Position);
+
+    public ulong? FocusGuid => Focus?.Guid;
+
+    public ulong? GetClosestPlayerGuid(float radius) => this.GetClosest(VisiblePlayers, radius)?.Guid;
+
+    public float? GetDistanceTo(ulong guid) => VisiblePlayers.TryGetValue(guid, out var player)
+        ? Vector3.Distance(Position.ToVector3(), player.Position.ToVector3())
+        : null;
+
     public void Say(string message)
     {
         var packetChat = new PacketChat
@@ -607,10 +630,10 @@ public class Npc : IScriptableNpc, IEntity
             UpdatePosition(Position, Rotation, StoppedPositionState);
     }
 
-    public void Chase(IEntity target)
+    public bool TryChase(ulong guid)
     {
-        if (_pathfinder is null)
-            return;
+        if (_pathfinder is null || !VisiblePlayers.TryGetValue(guid, out var target))
+            return false;
 
 
         var chaseOffset = TargetChaseSettings.GetOffset(Position.ToVector3(), target.Position.ToVector3());
@@ -644,6 +667,8 @@ public class Npc : IScriptableNpc, IEntity
                 ]
             )
         );
+
+        return true;
     }
 
     private bool StepPathFollower()

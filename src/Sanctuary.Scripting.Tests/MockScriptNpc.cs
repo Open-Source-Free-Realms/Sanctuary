@@ -71,6 +71,32 @@ internal class MockScriptNpc(IScriptableZone _zone) : IScriptableNpc
 
     public bool IsMoving => false;
 
+    public (float x, float y, float z) HomePosition => (0, 0, 0);
+
+    public float HomeDistance => 0;
+
+    public ulong? FocusGuid => null;
+
+    public ulong? GetClosestPlayerGuid(float radius)
+    {
+        throw new NotImplementedException();
+    }
+
+    public float? GetDistanceTo(ulong guid)
+    {
+        throw new NotImplementedException();
+    }
+
+    public bool TryChase(ulong guid)
+    {
+        throw new NotImplementedException();
+    }
+
+    public void StopMoving()
+    {
+        throw new NotImplementedException();
+    }
+
     public void SetSpeed(float speed)
     {
         throw new NotImplementedException();

@@ -10,7 +10,16 @@ public interface IScriptableNpc : IScriptable
     IScriptableZone Zone { get; }
     (float x, float y, float z) Position { get; }
 
+    (float x, float y, float z) HomePosition { get; }
+    float HomeDistance { get; }
+    ulong? FocusGuid { get; }
+
     bool IsMoving { get; }
+
+    ulong? GetClosestPlayerGuid(float radius);
+    float? GetDistanceTo(ulong guid);
+    bool TryChase(ulong guid);
+    void StopMoving();
 
     void Say(string message);
     void SayLocalized(int stringId);

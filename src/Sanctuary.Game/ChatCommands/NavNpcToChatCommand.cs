@@ -156,7 +156,7 @@ public class NavNpcToChatCommand : IChatCommand
         var npcs = GetTestNpcs(invoker);
 
         foreach (var npc in npcs)
-            npc.Chase(invoker);
+            npc.TryChase(invoker.Guid);
 
         if (npcs.Count > 0)
             ChatHelper.SendSystemMessage(invoker, $"{npcs.Count} nav test NPC(s) are chasing you.");

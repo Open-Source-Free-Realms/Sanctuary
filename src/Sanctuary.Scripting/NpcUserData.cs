@@ -165,6 +165,46 @@ internal sealed class NpcUserData(IScriptableNpc npc) : ILuaUserData
         return new ValueTask<int>(context.Return());
     });
 
+    private static readonly LuaFunction GetClosestPlayerFunction = new("getClosestPlayer", static (context, cancellationToken) =>
+    {
+        var self = context.GetArgument<NpcUserData>(0);
+        var radius = context.GetArgument<float>(1);
+
+        var guid = self._npc.GetClosestPlayerGuid(radius);
+
+        return new ValueTask<int>(context.Return(guid is { } closestGuid ? new LuaValue(closestGuid.ToString()) : LuaValue.Nil));
+    });
+
+    private static readonly LuaFunction DistanceToFunction = new("distanceTo", static (context, cancellationToken) =>
+    {
+        var self = context.GetArgument<NpcUserData>(0);
+        var guidText = context.GetArgument<string>(1);
+
+        if (!ulong.TryParse(guidText, out var guid) || self._npc.GetDistanceTo(guid) is not { } distance)
+            return new ValueTask<int>(context.Return(LuaValue.Nil));
+
+        return new ValueTask<int>(context.Return(distance));
+    });
+
+    private static readonly LuaFunction ChaseFunction = new("chase", static (context, cancellationToken) =>
+    {
+        var self = context.GetArgument<NpcUserData>(0);
+        var guidText = context.GetArgument<string>(1);
+
+        var result = ulong.TryParse(guidText, out var guid) && self._npc.TryChase(guid);
+
+        return new ValueTask<int>(context.Return(result));
+    });
+
+    private static readonly LuaFunction StopMovingFunction = new("stopMoving", static (context, cancellationToken) =>
+    {
+        var self = context.GetArgument<NpcUserData>(0);
+
+        self._npc.StopMoving();
+
+        return new ValueTask<int>(context.Return());
+    });
+
     #endregion
 
     private static LuaTable ToGuidTable(IEnumerable<ulong> guids)
@@ -216,6 +256,18 @@ internal sealed class NpcUserData(IScriptableNpc npc) : ILuaUserData
                 "setHeading" => SetHeadingFunction,
                 "setSpeed" => SetSpeedFunction,
                 "isMoving" => new LuaValue(self._npc.IsMoving),
+                "homePosition" => new LuaValue(new LuaTable
+                {
+                    ["x"] = self._npc.HomePosition.x,
+                    ["y"] = self._npc.HomePosition.y,
+                    ["z"] = self._npc.HomePosition.z
+                }),
+                "homeDistance" => new LuaValue(self._npc.HomeDistance),
+                "focus" => self._npc.FocusGuid is { } focusGuid ? new LuaValue(focusGuid.ToString()) : LuaValue.Nil,
+                "getClosestPlayer" => GetClosestPlayerFunction,
+                "distanceTo" => DistanceToFunction,
+                "chase" => ChaseFunction,
+                "stopMoving" => StopMovingFunction,
                 "remove" => RemoveFunction,
                 _ => LuaValue.Nil
             };

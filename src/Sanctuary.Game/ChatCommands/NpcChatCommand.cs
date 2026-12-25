@@ -1,6 +1,7 @@
 using System.Linq;
 using System.Numerics;
 
+using Sanctuary.Core.Extensions;
 using Sanctuary.Game.Entities;
 using Sanctuary.Game.Helpers;
 
@@ -8,12 +9,17 @@ namespace Sanctuary.Game.ChatCommands;
 
 public class NpcChatCommand : IChatCommand
 {
+    private const int HostileDefinitionId = 33936;
+    private const string HostileScriptName = "hostile";
+    private const int HostileDisposition = 0;
+    private const float HostileSpawnDistance = 10f;
+
     private readonly IChatCommandManager _chatCommandManager;
     private readonly IResourceManager _resourceManager;
 
     public string KeyWord => "npc";
 
-    public string Usage => "spawn <definitionId> | despawn [guid]";
+    public string Usage => "spawn <definitionId> | hostile [definitionId] [script] | despawn [guid]";
 
     public string Description => "Spawn an NPC from a definition at your location, or despawn the nearest (or specified) NPC.";
 
@@ -39,6 +45,8 @@ public class NpcChatCommand : IChatCommand
         {
             case "spawn":
                 return Spawn(invoker, args[1..]);
+            case "hostile":
+                return SpawnHostile(invoker, args[1..]);
             case "despawn":
                 return Despawn(invoker, args[1..]);
             default:
@@ -64,9 +72,46 @@ public class NpcChatCommand : IChatCommand
         }
 
         npc.UpdatePosition(invoker.Position, invoker.Rotation);
+        npc.Home = new NpcHome(invoker.Position, invoker.Rotation);
 
         LogAction(invoker, "Spawn NPC", $"#{definitionId}", $"guid={npc.Guid}, position={npc.Position}");
         ChatHelper.SendSystemMessage(invoker, $"Spawned NPC {npc.Name} (def #{definitionId} guid {npc.Guid}).");
+        return true;
+    }
+
+    private bool SpawnHostile(Player invoker, string[] args)
+    {
+        var definitionId = HostileDefinitionId;
+        var scriptName = HostileScriptName;
+
+        if (args.Length > 2 || (args.Length > 0 && !int.TryParse(args[0], out definitionId)))
+            return false;
+
+        if (args.Length == 2)
+            scriptName = args[1];
+
+        if (!_resourceManager.Npcs.TryGetValue(definitionId, out var definition))
+        {
+            ChatHelper.SendSystemMessage(invoker, $"No NPC definition with id {definitionId} was found.");
+            return true;
+        }
+
+        if (!invoker.Zone.TryCreateNpc(null, definition, out var npc))
+        {
+            ChatHelper.SendSystemMessage(invoker, "The NPC could not be spawned.");
+            return true;
+        }
+
+        var position = (invoker.Position.ToVector3() + invoker.GetFacingDirection() * HostileSpawnDistance).ToVector4();
+        var rotation = (invoker.Position.ToVector3() - position.ToVector3()).ToFlatRotation();
+
+        npc.Disposition = HostileDisposition;
+        npc.UpdatePosition(position, rotation);
+        npc.Home = new NpcHome(position, rotation);
+        npc.TryAddScript(scriptName);
+
+        LogAction(invoker, "Spawn hostile NPC", $"#{definitionId}", $"guid={npc.Guid}, script={scriptName}, position={npc.Position}");
+        ChatHelper.SendSystemMessage(invoker, $"Spawned hostile NPC {npc.Name} (def #{definitionId} guid {npc.Guid}) with script {scriptName}.");
         return true;
     }
 
