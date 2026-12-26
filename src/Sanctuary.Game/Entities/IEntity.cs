@@ -3,6 +3,7 @@ using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Numerics;
 
+using Sanctuary.Game.Pathing;
 using Sanctuary.Game.Routines;
 using Sanctuary.Game.Zones;
 
@@ -18,6 +19,8 @@ public interface IEntity : IEquatable<IEntity>, IDisposable
     bool Visible { get; set; }
 
     RoutineManager Routines { get; }
+
+    ChaseSlots ChaseSlots { get; }
 
     #region Zone
 

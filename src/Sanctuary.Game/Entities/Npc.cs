@@ -45,6 +45,10 @@ public class Npc : IScriptableNpc, IEntity
     public ILogger Logger => Zone.Logger;
 
     public RoutineManager Routines { get; }
+
+    private const float ChaseSlotSpacingRadians = MathF.PI / 5f;
+
+    public ChaseSlots ChaseSlots { get; }
     public ScriptRuntime ScriptRuntime => Zone.ScriptRuntime;
 
     public int DefinitionId { get; set; }
@@ -132,11 +136,10 @@ public class Npc : IScriptableNpc, IEntity
 
     // TODO: Rename and potentially make settable per NPC.
     private static readonly ChaseSettings TargetChaseSettings = new(
-        0.5f, // Minimum distance to target (u).
-        1.5f, // Maximum distance to target (u).
-        MathF.PI / 4f, // Spread angle for catching (rad).
         0.2f, // Stopping tolerance (u).
-        2f // Replanning frequency (Hz).
+        2f, // Replanning frequency (Hz).
+        FaceToleranceRadians: MathF.PI / 18f,
+        DistanceVariation: 0.5f
     );
     private const string MovementRoutineName = "Movement";
     private const float DefaultSpawnMaxHeightOffset = 3f;
@@ -151,6 +154,7 @@ public class Npc : IScriptableNpc, IEntity
         Zone = zone;
 
         Routines = new RoutineManager(Logger, zone.TickDelta);
+        ChaseSlots = new ChaseSlots(this, ChaseSlotSpacingRadians);
 
         // TODO: these need to be rebuilt/reset on zone change in the future.
         if (zone.NavMeshQuery is not null)
@@ -630,13 +634,13 @@ public class Npc : IScriptableNpc, IEntity
             UpdatePosition(Position, Rotation, StoppedPositionState);
     }
 
-    public bool TryChase(ulong guid)
+    public bool TryChase(ulong guid, float distance)
     {
         if (_pathfinder is null || !VisiblePlayers.TryGetValue(guid, out var target))
             return false;
 
-
-        var (angleOffset, distance) = TargetChaseSettings.RollApproach();
+        var minDistance = MathF.Max(0f, distance - TargetChaseSettings.DistanceVariation);
+        var chaseDistance = minDistance + Random.Shared.NextSingle() * (distance - minDistance);
 
         Routines.SetRoutine(
             MovementRoutineName,
@@ -645,11 +649,9 @@ public class Npc : IScriptableNpc, IEntity
                     new PeriodicRoutine( // Low-frequency planning
                         new InstantRoutine(() =>
                         {
-                            var position = Position.ToVector3();
-                            var targetPosition = target.Position.ToVector3();
-                            var chaseOffset = ChaseSettings.GetOffset(position, targetPosition, angleOffset, distance);
+                            var goal = target.ChaseSlots.Claim(this, chaseDistance);
 
-                            if (_pathfinder.TryFindPath(position, targetPosition + chaseOffset, out var path))
+                            if (_pathfinder.TryFindPath(Position.ToVector3(), goal, out var path))
                                 _pathFollower.SetPath(path, TargetChaseSettings.StopTolerance);
                         }),
                         1d / TargetChaseSettings.ReplanFrequency
@@ -658,18 +660,42 @@ public class Npc : IScriptableNpc, IEntity
                         // NOTE: We force return false here to keep the NPC always chasing. 
                         onStep: () =>
                         {
-                            StepPathFollower();
+                            if (StepPathFollower())
+                                Face(target);
+
                             return false;
 
 
                         },
-                        onEnd: () => _pathFollower.Stop()
+                        onEnd: () =>
+                        {
+                            _pathFollower.Stop();
+                            target.ChaseSlots.Release(this);
+                        }
                     ),
                 ]
             )
         );
 
         return true;
+    }
+
+    private void Face(IEntity target)
+    {
+        var direction = target.Position.ToVector3() - Position.ToVector3();
+        direction.Y = 0f;
+
+        var stopTolerance = TargetChaseSettings.StopTolerance;
+
+        if (direction.LengthSquared() < stopTolerance * stopTolerance)
+            return;
+
+        var rotation = direction.ToFlatRotation();
+
+        if (Vector3.Dot(rotation.GetFacing(), Rotation.GetFacing()) >= TargetChaseSettings.FaceToleranceCosine)
+            return;
+
+        UpdatePosition(Position, rotation, StoppedPositionState);
     }
 
     private bool StepPathFollower()

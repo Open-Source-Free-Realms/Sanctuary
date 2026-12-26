@@ -18,6 +18,7 @@ using Sanctuary.Game;
 using Sanctuary.Game.ChatCommands;
 using Sanctuary.Game.Helpers;
 using Sanctuary.Game.Interactions;
+using Sanctuary.Game.Pathing;
 using Sanctuary.Game.Quests;
 using Sanctuary.Game.Resources.Definitions.Combat;
 using Sanctuary.Game.Resources.Definitions;
@@ -60,6 +61,10 @@ public sealed class Player : ClientPcData, IEntity, ITradeParticipant
     public bool Visible { get; set; }
 
     public RoutineManager Routines { get; }
+
+    private const float ChaseSlotSpacingRadians = MathF.PI / 5f;
+
+    public ChaseSlots ChaseSlots { get; }
 
     public IZone Zone { get; set; }
     public ZoneTile ZoneTile { get; private set; } = ZoneTile.Empty;
@@ -227,6 +232,7 @@ public sealed class Player : ClientPcData, IEntity, ITradeParticipant
         PlayerPet = new PlayerPet(this, resourceManager);
 
         Routines = new RoutineManager(zone.Logger, zone.TickDelta);
+        ChaseSlots = new ChaseSlots(this, ChaseSlotSpacingRadians);
     }
 
     ulong ITradeParticipant.TradeGuid => Guid;

@@ -5,5 +5,6 @@ registerCallback("think", CombatBrain.create({
     dropRange = 30,
     leashRange = 200,
     attackRange = 2,
+    chaseDistance = 1.5,
     attackRangeMargin = 0.5
 }))

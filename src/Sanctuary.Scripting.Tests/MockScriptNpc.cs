@@ -87,7 +87,7 @@ internal class MockScriptNpc(IScriptableZone _zone) : IScriptableNpc
         throw new NotImplementedException();
     }
 
-    public bool TryChase(ulong guid)
+    public bool TryChase(ulong guid, float distance)
     {
         throw new NotImplementedException();
     }

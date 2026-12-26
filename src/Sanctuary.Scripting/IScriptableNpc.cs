@@ -18,7 +18,7 @@ public interface IScriptableNpc : IScriptable
 
     ulong? GetClosestPlayerGuid(float radius);
     float? GetDistanceTo(ulong guid);
-    bool TryChase(ulong guid);
+    bool TryChase(ulong guid, float distance);
     void StopMoving();
 
     void Say(string message);

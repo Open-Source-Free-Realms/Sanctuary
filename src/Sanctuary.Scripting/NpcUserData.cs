@@ -190,11 +190,13 @@ internal sealed class NpcUserData(IScriptableNpc npc) : ILuaUserData
     {
         var self = context.GetArgument<NpcUserData>(0);
         var guidText = context.GetArgument<string>(1);
+        var distance = context.GetArgument<float>(2);
 
-        var result = ulong.TryParse(guidText, out var guid) && self._npc.TryChase(guid);
+        var result = ulong.TryParse(guidText, out var guid) && self._npc.TryChase(guid, distance);
 
         return new ValueTask<int>(context.Return(result));
     });
+
 
     private static readonly LuaFunction StopMovingFunction = new("stopMoving", static (context, cancellationToken) =>
     {

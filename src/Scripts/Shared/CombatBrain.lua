@@ -14,7 +14,7 @@ function CombatBrain.create(settings)
 
     local function chase(npc, guid)
         target = guid
-        npc:chase(guid)
+        npc:chase(guid, settings.chaseDistance)
         state = "chase"
     end
 
@@ -46,7 +46,6 @@ function CombatBrain.create(settings)
         elseif npc.homeDistance > settings.leashRange then
             goHome(npc)
         elseif distance <= settings.attackRange then
-            npc:stopMoving()
             state = "attack"
         end
     end
@@ -59,7 +58,7 @@ function CombatBrain.create(settings)
         elseif npc.homeDistance > settings.leashRange then
             goHome(npc)
         elseif distance > settings.attackRange + settings.attackRangeMargin then
-            chase(npc, target)
+            state = "chase"
         elseif settings.attack then
             settings.attack(npc, target)
         end
