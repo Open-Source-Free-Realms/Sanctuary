@@ -46,8 +46,6 @@ public class Npc : IScriptableNpc, IEntity
 
     public RoutineManager Routines { get; }
 
-    private const float ChaseSlotSpacingRadians = MathF.PI / 5f;
-
     public ChaseSlots ChaseSlots { get; }
     public ScriptRuntime ScriptRuntime => Zone.ScriptRuntime;
 
@@ -154,7 +152,7 @@ public class Npc : IScriptableNpc, IEntity
         Zone = zone;
 
         Routines = new RoutineManager(Logger, zone.TickDelta);
-        ChaseSlots = new ChaseSlots(this, ChaseSlotSpacingRadians);
+        ChaseSlots = new ChaseSlots(this, ChaseSlotLayout.Default);
 
         // TODO: these need to be rebuilt/reset on zone change in the future.
         if (zone.NavMeshQuery is not null)
@@ -649,7 +647,7 @@ public class Npc : IScriptableNpc, IEntity
                     new PeriodicRoutine( // Low-frequency planning
                         new InstantRoutine(() =>
                         {
-                            var goal = target.ChaseSlots.Claim(this, chaseDistance);
+                            var goal = target.ChaseSlots.Claim(this, distance, chaseDistance);
 
                             if (_pathfinder.TryFindPath(Position.ToVector3(), goal, out var path))
                                 _pathFollower.SetPath(path, TargetChaseSettings.StopTolerance);

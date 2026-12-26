@@ -62,8 +62,6 @@ public sealed class Player : ClientPcData, IEntity, ITradeParticipant
 
     public RoutineManager Routines { get; }
 
-    private const float ChaseSlotSpacingRadians = MathF.PI / 5f;
-
     public ChaseSlots ChaseSlots { get; }
 
     public IZone Zone { get; set; }
@@ -232,7 +230,7 @@ public sealed class Player : ClientPcData, IEntity, ITradeParticipant
         PlayerPet = new PlayerPet(this, resourceManager);
 
         Routines = new RoutineManager(zone.Logger, zone.TickDelta);
-        ChaseSlots = new ChaseSlots(this, ChaseSlotSpacingRadians);
+        ChaseSlots = new ChaseSlots(this, ChaseSlotLayout.Default);
     }
 
     ulong ITradeParticipant.TradeGuid => Guid;

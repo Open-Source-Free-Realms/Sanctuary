@@ -7,17 +7,18 @@ using Sanctuary.Game.Entities;
 
 namespace Sanctuary.Game.Pathing;
 
-public sealed class ChaseSlots(IEntity owner, float slotSpacingRadians)
+public sealed class ChaseSlots(IEntity owner, ChaseSlotLayout layout)
 {
-    private readonly Dictionary<IEntity, int> _claims = [];
+    private readonly Dictionary<IEntity, (int Ring, int Slot)> _claims = [];
 
-    public int SlotCount { get; } = Math.Max(1, (int)MathF.Round(MathF.Tau / slotSpacingRadians));
+    public int SlotCount { get; } = Math.Max(1, (int)MathF.Round(MathF.Tau / layout.SlotSpacingRadians));
 
-    public Vector3 Claim(IEntity chaser, float distance)
+    public Vector3 Claim(IEntity chaser, float ringDistance, float distance)
     {
         var ownerPosition = owner.Position.ToVector3();
         var chaserPosition = chaser.Position.ToVector3();
         var approachAngle = MathF.Atan2(chaserPosition.X - ownerPosition.X, chaserPosition.Z - ownerPosition.Z);
+        var ring = (int)(ringDistance / layout.RingWidth);
 
         int slot;
 
@@ -25,12 +26,12 @@ public sealed class ChaseSlots(IEntity owner, float slotSpacingRadians)
         {
             _claims.Remove(chaser);
 
-            slot = FindClosestSlot(approachAngle, true);
+            slot = FindClosestSlot(ring, approachAngle, true);
 
             if (slot < 0)
-                slot = FindClosestSlot(approachAngle, false);
+                slot = FindClosestSlot(ring, approachAngle, false);
 
-            _claims[chaser] = slot;
+            _claims[chaser] = (ring, slot);
         }
 
         var slotAngle = GetSlotAngle(slot);
@@ -46,14 +47,14 @@ public sealed class ChaseSlots(IEntity owner, float slotSpacingRadians)
 
     private float GetSlotAngle(int slot) => MathF.Tau * slot / SlotCount;
 
-    private int FindClosestSlot(float approachAngle, bool freeOnly)
+    private int FindClosestSlot(int ring, float approachAngle, bool freeOnly)
     {
         var closestSlot = -1;
         var closestDifference = float.MaxValue;
 
         for (var slot = 0; slot < SlotCount; slot++)
         {
-            if (freeOnly && _claims.ContainsValue(slot))
+            if (freeOnly && _claims.ContainsValue((ring, slot)))
                 continue;
 
             var difference = MathF.Abs(MathF.IEEERemainder(GetSlotAngle(slot) - approachAngle, MathF.Tau));
