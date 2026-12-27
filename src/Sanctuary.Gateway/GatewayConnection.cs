@@ -110,7 +110,14 @@ public class GatewayConnection : UdpConnection
         SendGuildMemberOffline();
 
         // Save before telling login the character is offline, so a quick re-login can't load the data from before this save.
-        SavePlayerToDatabase();
+        try
+        {
+            SavePlayerToDatabase();
+        }
+        catch (Exception ex)
+        {
+            _logger.LogError(ex, "{connection} failed to save character data to database.", this);
+        }
 
         _loginClient.SendCharacterLogout(GuidHelper.GetPlayerId(Player.Guid), _loginSession);
 
