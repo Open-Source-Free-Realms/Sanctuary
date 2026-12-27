@@ -20,6 +20,7 @@ public static class ItemDefinitionHelper
     public const int MysteryChestItem = 28;
     public const int MysteryKeyId = 78137;
     public const int CustomizationItemType = 17;
+    public const int MaxPurchaseQuantity = 100;
 
     private const int NoPurchasesLeftMaxStackSize = 0;
     private const int NoTint = 0;

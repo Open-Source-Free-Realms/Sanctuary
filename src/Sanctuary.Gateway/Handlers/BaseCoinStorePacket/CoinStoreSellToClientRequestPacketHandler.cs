@@ -54,6 +54,15 @@ public static class CoinStoreSellToClientRequestPacketHandler
             }
         };
 
+        if (coinStoreSellToClientRequestPacket.Quantity is < 1 or > ItemDefinitionHelper.MaxPurchaseQuantity)
+        {
+            coinStoreTransactionCompletePacket.Result = CoinStoreTransactionResult.InvalidQuantity;
+
+            connection.SendTunneled(coinStoreTransactionCompletePacket);
+
+            return true;
+        }
+
         if (!_resourceManager.ClientItemDefinitions.TryGetValue(coinStoreSellToClientRequestPacket.ItemRecord.Definition % ItemDefinitionHelper.CommunityColourIdStep, out var clientItemDefinition))
         {
             _logger.LogWarning("User tried to buy unknown item definition. {guid} {definition}", connection.Player.Guid, coinStoreSellToClientRequestPacket.ItemRecord.Definition);
