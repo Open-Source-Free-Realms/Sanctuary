@@ -26,7 +26,7 @@ public static class PortraitEndpoints
     private const int PortraitWidth = 180;
     private const int PortraitHeight = 330;
 
-    private static readonly DecoderOptions UploadDecoderOptions = new() { SkipMetadata = true };
+    private static readonly DecoderOptions UploadDecoderOptions = new() { SkipMetadata = true, MaxFrames = 1 };
 
     private static ILogger _logger = null!;
     private readonly static ConcurrentDictionary<string, SemaphoreSlim> _fileLocks = [];
@@ -173,6 +173,16 @@ public static class PortraitEndpoints
     {
         try
         {
+            var info = await PngDecoder.Instance.IdentifyAsync(UploadDecoderOptions, stream, cancellationToken);
+
+            if (info.Width > PortraitWidth || info.Height > PortraitHeight)
+            {
+                _logger.LogWarning("Invalid image size: {Width}x{Height}", info.Width, info.Height);
+                return null;
+            }
+
+            stream.Position = 0;
+
             return await PngDecoder.Instance.DecodeAsync<Rgba32>(UploadDecoderOptions, stream, cancellationToken);
         }
         catch (ImageFormatException ex)
