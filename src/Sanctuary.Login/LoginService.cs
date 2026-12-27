@@ -79,7 +79,14 @@ public class LoginService : BackgroundService
             hadData |= _loginServer.GiveTime();
             hadData |= _gatewayServer.GiveTime();
 
-            CharacterLoginRequestHandler.ProcessPendingLogins();
+            try
+            {
+                CharacterLoginRequestHandler.ProcessPendingLogins();
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Failed to process pending logins.");
+            }
 
             if (!hadData)
                 Thread.Sleep(1);

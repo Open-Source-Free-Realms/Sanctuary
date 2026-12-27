@@ -69,6 +69,10 @@ builder.ConfigureServices((hostBuilderContext, serviceCollection) =>
             KeepAliveDelay = 10000,
             ProtocolName = "LoginGateway",
             Port = serverOptions.LoginGatewayPort,
+            IncomingLogicalPacketMax = 1024 * 1024,
+#if !DEBUG
+            DropConnectionOnError = true,
+#endif
         };
 
         return ActivatorUtilities.CreateInstance<GatewayServer>(serviceProvider, udpParams);
@@ -85,7 +89,11 @@ builder.ConfigureServices((hostBuilderContext, serviceCollection) =>
             MaxConnectionsPerAddress = serverOptions.MaxConnectionsPerAddress,
             KeepAliveDelay = 29000,
             Port = serverOptions.Port,
-            ProtocolName = "LoginUdp_6"
+            ProtocolName = "LoginUdp_6",
+            IncomingLogicalPacketMax = 1024 * 1024,
+#if !DEBUG
+            DropConnectionOnError = true,
+#endif
         };
 
         if (serverOptions.UseCompression)

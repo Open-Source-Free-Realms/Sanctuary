@@ -67,6 +67,9 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
     // when reaching the maximum number of connections was last reported, null if it never was
     private UdpClockStamp? _maxConnectionsReportedStamp;
 
+    // when an error on a connection was last reported, null if it never was
+    private UdpClockStamp? _connectionErrorReportedStamp;
+
     protected UdpClockStamp LastEmptySocketBufferStamp;
 
     // how long the currently being processed packet could have possibly been sitting in the socket-buffer waiting for processing (which is effectively how long it has been since we last quit polling packets from the socket queue)
@@ -140,7 +143,7 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
         ArgumentOutOfRangeException.ThrowIfLessThanOrEqual(udpParams.HashTableSize, 0);
 
         // raw packet size must be at least 64 bytes
-        ArgumentOutOfRangeException.ThrowIfLessThan(udpParams.MaxRawPacketSize, 64);
+        ArgumentOutOfRangeException.ThrowIfLessThan(udpParams.MaxRawPacketSize, Constants.MinRawPacketSize);
 
         // incoming socket buffer size must be at least as big as one raw packet
         ArgumentOutOfRangeException.ThrowIfLessThan(udpParams.IncomingBufferSize, udpParams.MaxRawPacketSize);
@@ -291,8 +294,18 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
 
             if (Params.EventQueuing && EventList.Count > 0)
             {
-                // Deliver application callbacks outside ProcessRawPacket/GiveTime's connection locks.
-                DeliverEvents(maxPollingTime);
+                UdpConnection? source = null;
+
+                try
+                {
+                    // Deliver application callbacks outside ProcessRawPacket/GiveTime's connection locks.
+                    DeliverEvents(maxPollingTime, ref source);
+                }
+                catch (Exception ex) when (Params.DropConnectionOnError)
+                {
+                    HandleConnectionError(source, ex);
+                }
+
                 return true;
             }
 
@@ -347,7 +360,14 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
 
                     found = true;
 
-                    ProcessRawPacket(_socketAddress, data);
+                    try
+                    {
+                        ProcessRawPacket(_socketAddress, data);
+                    }
+                    catch (Exception ex) when (Params.DropConnectionOnError)
+                    {
+                        HandleConnectionError(AddressGetConnection(_socketAddress), ex);
+                    }
 
                     if (ClockElapsed(start) >= maxPollingTime)
                     {
@@ -399,14 +419,14 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
                         if (Params.ParallelConnectionGiveTime)
                             _dueConnections.Add(top);
                         else
-                            top.GiveTime();
+                            GiveConnectionTime(top);
 
                         processed++;
                     }
 
                     if (_dueConnections.Count > 0)
                     {
-                        Parallel.ForEach(_dueConnections, dueConnection => dueConnection.GiveTime());
+                        Parallel.ForEach(_dueConnections, GiveConnectionTime);
                         _dueConnections.Clear();
                     }
 
@@ -420,7 +440,7 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
                 {
                     foreach (var con in ConnectionList)
                     {
-                        con.GiveTime();
+                        GiveConnectionTime(con);
                     }
                 }
 
@@ -433,7 +453,33 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
         }
     }
 
-    private void DeliverEvents(int maxProcessingTime)
+    private void GiveConnectionTime(UdpConnection con)
+    {
+        try
+        {
+            con.GiveTime();
+        }
+        catch (Exception ex) when (Params.DropConnectionOnError)
+        {
+            HandleConnectionError(con, ex);
+        }
+    }
+
+    private void HandleConnectionError(UdpConnection? con, Exception exception)
+    {
+        CallbackConnectionError(con, exception);
+
+        try
+        {
+            con?.DropAfterError();
+        }
+        catch (Exception ex)
+        {
+            CallbackConnectionError(con, ex);
+        }
+    }
+
+    private void DeliverEvents(int maxProcessingTime, ref UdpConnection? source)
     {
         var start = Clock();
 
@@ -443,6 +489,8 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
 
             if (ce is null)
                 break;
+
+            source = ce.Source;
 
             switch (ce.EventType)
             {
@@ -568,7 +616,8 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
                 }
 
                 // Skip protocol version
-                reader.Advance(4);
+                if (!reader.TryReadInt32(out _))
+                    return;
 
                 if (!reader.TryReadInt32(out int connectCode))
                     return;
@@ -710,6 +759,20 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
         _limitedAddresses[address] = CachedClock;
 
         OnConnectionLimitReached(address);
+    }
+
+    private void CallbackConnectionError(UdpConnection? con, Exception exception)
+    {
+        // connections can be given time in parallel
+        lock (_statsGuard)
+        {
+            if (_connectionErrorReportedStamp is { } reportedStamp && CachedClockElapsed(reportedStamp) < Constants.ConnectionErrorReportDelay)
+                return;
+
+            _connectionErrorReportedStamp = CachedClock;
+        }
+
+        OnConnectionError(con, exception);
     }
 
     protected TConnection? AddressGetConnection(SocketAddress socketAddress)
@@ -946,6 +1009,13 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
     /// Called when a connection is ignored because of <see cref="UdpParams.MaxConnectionsPerAddress"/>, at most once a minute per address.
     /// </summary>
     public virtual void OnConnectionLimitReached(IPAddress address)
+    {
+    }
+
+    /// <summary>
+    /// Called when an error is caught because of <see cref="UdpParams.DropConnectionOnError"/>, at most once a minute.
+    /// </summary>
+    public virtual void OnConnectionError(UdpConnection? udpConnection, Exception exception)
     {
     }
 
