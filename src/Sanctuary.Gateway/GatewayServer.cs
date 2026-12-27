@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Linq;
+using System.Net;
 using System.Threading;
 
 using Microsoft.Extensions.Logging;
@@ -33,6 +34,16 @@ public class GatewayServer : UdpManager<GatewayConnection>
         _logger.LogInformation("{connection} connected.", udpConnection);
 
         return true;
+    }
+
+    public override void OnMaxConnectionsReached()
+    {
+        _logger.LogWarning("Server is full, ignoring new connections. It already has {limit} connections.", Params.MaxConnections);
+    }
+
+    public override void OnConnectionLimitReached(IPAddress address)
+    {
+        _logger.LogWarning("Ignoring connections from {address}, it already has {limit} connections.", address, Params.MaxConnectionsPerAddress);
     }
 
     public void OnStarted()

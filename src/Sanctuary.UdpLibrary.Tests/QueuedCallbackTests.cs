@@ -116,6 +116,124 @@ public sealed class QueuedCallbackTests
         CollectionAssert.AreEqual(new byte[] { 9, 2, 3 }, connection.Packets[1]);
     }
 
+    [TestMethod]
+    [DataRow(0, 5)]
+    [DataRow(2, 2)]
+    public void ConnectionsPerAddress_AreLimited_WithoutAffectingOtherAddresses(int limit, int accepted)
+    {
+        using var services = new ServiceCollection().BuildServiceProvider();
+        using var manager = new ConnectManager(services, limit);
+
+        for (var port = 1; port <= 5; port++)
+            manager.Connect(IPAddress.Loopback, port);
+
+        Assert.AreEqual(accepted, manager.Count);
+
+        manager.Connect(IPAddress.Parse("127.0.0.2"), 1);
+
+        Assert.AreEqual(accepted + 1, manager.Count);
+    }
+
+    [TestMethod]
+    public void ConnectionsPerAddress_FreesTheSlot_WhenOneDisconnects()
+    {
+        using var services = new ServiceCollection().BuildServiceProvider();
+        using var manager = new ConnectManager(services, 1);
+
+        manager.Connect(IPAddress.Loopback, 1);
+        manager.DisconnectAll();
+        manager.Connect(IPAddress.Loopback, 2);
+
+        Assert.AreEqual(1, manager.Count);
+    }
+
+    [TestMethod]
+    public void ConnectionLimitReached_IsReportedOncePerAddressEachMinute()
+    {
+        using var services = new ServiceCollection().BuildServiceProvider();
+        var driver = new TestDriver();
+        using var manager = new ConnectManager(services, 1, driver);
+        var other = IPAddress.Parse("127.0.0.2");
+
+        manager.Connect(IPAddress.Loopback, 1);
+        manager.Connect(other, 1);
+        Assert.HasCount(0, manager.LimitedAddresses);
+
+        for (var port = 2; port <= 5; port++)
+        {
+            manager.Connect(IPAddress.Loopback, port);
+            manager.Connect(other, port);
+        }
+
+        CollectionAssert.AreEqual(new[] { IPAddress.Loopback, other }, manager.LimitedAddresses);
+
+        driver.Elapsed += 30_000;
+        manager.GiveTime(50, giveConnectionsTime: false);
+        manager.Connect(IPAddress.Loopback, 6);
+        Assert.HasCount(2, manager.LimitedAddresses);
+
+        driver.Elapsed += 30_000;
+        manager.GiveTime(50, giveConnectionsTime: false);
+        manager.Connect(IPAddress.Loopback, 7);
+        manager.Connect(IPAddress.Loopback, 8);
+        Assert.HasCount(3, manager.LimitedAddresses);
+    }
+
+    [TestMethod]
+    public void MaxConnectionsReached_IsReportedOnceEachMinute()
+    {
+        using var services = new ServiceCollection().BuildServiceProvider();
+        var driver = new TestDriver();
+        using var manager = new ConnectManager(services, 0, driver);
+        manager.Params.MaxConnections = 2;
+
+        manager.Connect(IPAddress.Loopback, 1);
+        manager.Connect(IPAddress.Loopback, 2);
+        Assert.AreEqual(0, manager.MaxConnectionsReports);
+
+        manager.Connect(IPAddress.Loopback, 3);
+        manager.Connect(IPAddress.Parse("127.0.0.2"), 1);
+        Assert.AreEqual(1, manager.MaxConnectionsReports);
+
+        driver.Elapsed += 30_000;
+        manager.GiveTime(50, giveConnectionsTime: false);
+        manager.Connect(IPAddress.Loopback, 4);
+        Assert.AreEqual(1, manager.MaxConnectionsReports);
+
+        driver.Elapsed += 30_000;
+        manager.GiveTime(50, giveConnectionsTime: false);
+        manager.Connect(IPAddress.Loopback, 5);
+        manager.Connect(IPAddress.Loopback, 6);
+        Assert.AreEqual(2, manager.MaxConnectionsReports);
+        Assert.AreEqual(2, manager.Count);
+    }
+
+    private sealed class ConnectManager : UdpManager<UdpConnection>
+    {
+        public int Count => ConnectionList.Count;
+        public List<IPAddress> LimitedAddresses { get; } = [];
+        public int MaxConnectionsReports { get; private set; }
+
+        public ConnectManager(IServiceProvider services, int limit, TestDriver? driver = null)
+            : base(new UdpParams { MaxConnectionsPerAddress = limit, UdpDriver = driver ?? new TestDriver(), LingerDelay = 0 }, services)
+        {
+        }
+
+        public override bool OnConnectRequest(UdpConnection udpConnection) => true;
+        public override void OnMaxConnectionsReached() => MaxConnectionsReports++;
+        public override void OnConnectionLimitReached(IPAddress address) => LimitedAddresses.Add(address);
+
+        // A connect packet: type, protocol version, connect code, max packet size and an empty protocol name.
+        public void Connect(IPAddress address, int port) =>
+            ProcessRawPacket(new IPEndPoint(address, port).Serialize(), new byte[] { 0, 1, 0, 0, 0, 3, 0, 0, 0, (byte)port, 0, 0, 2, 0, 0 });
+
+        public void DisconnectAll()
+        {
+            foreach (var connection in ConnectionList.ToArray())
+                connection.Disconnect();
+        }
+    }
+
     private sealed class CallbackManager : UdpManager<CallbackConnection>
     {
         public CallbackManager(IServiceProvider services, bool queued)
@@ -159,6 +277,8 @@ public sealed class QueuedCallbackTests
 
     private sealed class TestDriver : IUdpDriver
     {
+        public long Elapsed { get; set; }
+
         public bool SocketOpen(int port, int incomingBufferSize, int outgoingBufferSize, string? bindIpAddress) => true;
         public void SocketClose() { }
         public int SocketReceive(Span<byte> buffer, SocketAddress socketAddress) => -1;
@@ -167,7 +287,7 @@ public sealed class QueuedCallbackTests
         public bool SocketGetLocalIp(out IPAddress ipAddress) { ipAddress = IPAddress.Loopback; return true; }
         public int SocketGetLocalPort() => 12345;
         public bool GetHostByName(out IPAddress ipAddress, string hostName) { ipAddress = IPAddress.Loopback; return true; }
-        public long Clock() => Environment.TickCount64;
+        public long Clock() => Environment.TickCount64 + Elapsed;
         public void Sleep(int lingerDelay) { }
     }
 }
