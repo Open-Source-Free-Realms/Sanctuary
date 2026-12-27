@@ -7,6 +7,7 @@ using Sanctuary.Game.Entities;
 
 namespace Sanctuary.Game.Pathing;
 
+// TODO: Increase slots for larger rings!
 public sealed class ChaseSlots(IEntity owner, ChaseSlotLayout layout)
 {
     private readonly Dictionary<IEntity, (int Ring, int Slot)> _claims = [];
