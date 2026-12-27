@@ -21,4 +21,6 @@ internal static class Constants
     internal const int UdpPacketReliableSize = 4;
 
     internal const int MaximumTimeAllowedForPortRemapping = 5000;
+
+    internal const int ConnectionLimitReportDelay = 60000;
 }

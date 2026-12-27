@@ -61,6 +61,9 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
 
     private readonly List<UdpConnection> _dueConnections = [];
 
+    // when each address over the connection limit was last reported
+    private readonly Dictionary<IPAddress, UdpClockStamp> _limitedAddresses = [];
+
     protected UdpClockStamp LastEmptySocketBufferStamp;
 
     // how long the currently being processed packet could have possibly been sitting in the socket-buffer waiting for processing (which is effectively how long it has been since we last quit polling packets from the socket queue)
@@ -553,7 +556,10 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
                     return;
 
                 if (Params.MaxConnectionsPerAddress > 0 && AddressConnectionCount(socketAddress) >= Params.MaxConnectionsPerAddress)
+                {
+                    CallbackConnectionLimitReached(socketAddress);
                     return;
+                }
 
                 // Skip protocol version
                 reader.Advance(4);
@@ -671,6 +677,25 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
         }
     }
 
+    private void CallbackConnectionLimitReached(SocketAddress socketAddress)
+    {
+        var address = GetIpAddress(socketAddress);
+
+        if (_limitedAddresses.TryGetValue(address, out var reportedStamp) && CachedClockElapsed(reportedStamp) < Constants.ConnectionLimitReportDelay)
+            return;
+
+        // forget old addresses so the list doesn't keep growing
+        foreach (var (limitedAddress, stamp) in _limitedAddresses)
+        {
+            if (CachedClockElapsed(stamp) >= Constants.ConnectionLimitReportDelay)
+                _limitedAddresses.Remove(limitedAddress);
+        }
+
+        _limitedAddresses[address] = CachedClock;
+
+        OnConnectionLimitReached(address);
+    }
+
     protected TConnection? AddressGetConnection(SocketAddress socketAddress)
     {
         lock (_connectionGuard)
@@ -684,13 +709,19 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
 
     private int AddressConnectionCount(SocketAddress socketAddress)
     {
-        var tempEndPoint = new IPEndPoint(IPAddress.Any, 0);
-        var ipEndPoint = (IPEndPoint)tempEndPoint.Create(socketAddress);
+        var address = GetIpAddress(socketAddress);
 
         lock (_connectionGuard)
         {
-            return ConnectionList.Count(x => x.EndPoint.Address.Equals(ipEndPoint.Address));
+            return ConnectionList.Count(x => x.EndPoint.Address.Equals(address));
         }
+    }
+
+    private static IPAddress GetIpAddress(SocketAddress socketAddress)
+    {
+        var tempEndPoint = new IPEndPoint(IPAddress.Any, 0);
+
+        return ((IPEndPoint)tempEndPoint.Create(socketAddress)).Address;
     }
 
     protected int AddressHashValue(SocketAddress socketAddress)
@@ -886,6 +917,13 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
     public virtual bool OnConnectRequest(UdpConnection udpConnection)
     {
         return false;
+    }
+
+    /// <summary>
+    /// Called when a connection is ignored because of <see cref="UdpParams.MaxConnectionsPerAddress"/>, at most once a minute per address.
+    /// </summary>
+    public virtual void OnConnectionLimitReached(IPAddress address)
+    {
     }
 
     private CallbackEvent AvailableEventBorrow()
