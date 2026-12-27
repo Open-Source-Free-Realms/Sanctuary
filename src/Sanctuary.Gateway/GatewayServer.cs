@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 using System.Linq;
 using System.Threading;
 
@@ -17,6 +18,8 @@ public class GatewayServer : UdpManager<GatewayConnection>
 {
     private readonly ILogger _logger;
     private readonly IResourceManager _resourceManager;
+
+    public IReadOnlyCollection<GatewayConnection> Connections => ConnectionList;
 
     public GatewayServer(ILogger<GatewayServer> logger, IResourceManager resourceManager, UdpParams udpParams, IServiceProvider serviceProvider) : base(udpParams, serviceProvider)
     {
