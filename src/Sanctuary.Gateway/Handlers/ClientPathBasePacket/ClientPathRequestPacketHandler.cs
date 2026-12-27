@@ -21,6 +21,9 @@ public static class ClientPathRequestPacketHandler
     private const float RaisedPointHeight = 1f;
     private const int SearchIterations = 4096;
 
+    // TODO: In the future for readability, just make an enum that gets converted from the incoming int (1, 2 or 3).
+    private const int MaxRequestType = 4;
+
     public static void ConfigureServices(IServiceProvider serviceProvider)
     {
         var loggerFactory = serviceProvider.GetRequiredService<ILoggerFactory>();
@@ -39,7 +42,7 @@ public static class ClientPathRequestPacketHandler
 
         var player = connection.Player;
 
-        if (clientPathRequestPacket.Guid != player.Guid)
+        if (clientPathRequestPacket.Guid != player.Guid || clientPathRequestPacket.Type is < 0 or > MaxRequestType)
             return true;
 
         // TODO: This is a temporary "hacky" fix for marshalling logic to the tick thread. This needs to be changed
