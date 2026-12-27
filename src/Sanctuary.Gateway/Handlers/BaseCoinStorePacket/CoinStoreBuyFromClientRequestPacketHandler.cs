@@ -60,7 +60,7 @@ public static class CoinStoreBuyFromClientRequestPacketHandler
             return true;
         }
 
-        if (clientItem.Count < coinStoreBuyFromClientRequestPacket.Quantity)
+        if (coinStoreBuyFromClientRequestPacket.Quantity < 1 || clientItem.Count < coinStoreBuyFromClientRequestPacket.Quantity)
         {
             coinStoreTransactionCompletePacket.Result = CoinStoreTransactionResult.InvalidQuantity;
 

@@ -52,7 +52,7 @@ public static class PacketInGamePurchasePlaceOrderPacketHandler
 
         var orderDetail = packetInGamePurchasePlaceOrderPacket.Order.Details.FirstOrDefault();
 
-        if (orderDetail is null || orderDetail.Quantity <= 0)
+        if (orderDetail is null || orderDetail.Quantity is < 1 or > ItemDefinitionHelper.MaxPurchaseQuantity)
         {
             return SendOrderResult(connection, packetInGamePurchasePlaceOrderResponse, InGamePurchaseOrderResult.OrderFailure);
         }
