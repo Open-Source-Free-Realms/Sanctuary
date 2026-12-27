@@ -64,6 +64,9 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
     // when each address over the connection limit was last reported
     private readonly Dictionary<IPAddress, UdpClockStamp> _limitedAddresses = [];
 
+    // when reaching the maximum number of connections was last reported, null if it never was
+    private UdpClockStamp? _maxConnectionsReportedStamp;
+
     protected UdpClockStamp LastEmptySocketBufferStamp;
 
     // how long the currently being processed packet could have possibly been sitting in the socket-buffer waiting for processing (which is effectively how long it has been since we last quit polling packets from the socket queue)
@@ -553,7 +556,10 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
             if (zeroByte == 0 && packetType == (byte)UdpPacketType.Connect)
             {
                 if (ConnectionList.Count >= Params.MaxConnections)
+                {
+                    CallbackMaxConnectionsReached();
                     return;
+                }
 
                 if (Params.MaxConnectionsPerAddress > 0 && AddressConnectionCount(socketAddress) >= Params.MaxConnectionsPerAddress)
                 {
@@ -675,6 +681,16 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
             if (!OnConnectRequest(con))
                 con.InternalDisconnect(0, DisconnectReason.ConnectionRefused);
         }
+    }
+
+    private void CallbackMaxConnectionsReached()
+    {
+        if (_maxConnectionsReportedStamp is { } reportedStamp && CachedClockElapsed(reportedStamp) < Constants.ConnectionLimitReportDelay)
+            return;
+
+        _maxConnectionsReportedStamp = CachedClock;
+
+        OnMaxConnectionsReached();
     }
 
     private void CallbackConnectionLimitReached(SocketAddress socketAddress)
@@ -917,6 +933,13 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
     public virtual bool OnConnectRequest(UdpConnection udpConnection)
     {
         return false;
+    }
+
+    /// <summary>
+    /// Called when a connection is ignored because of <see cref="UdpParams.MaxConnections"/>, at most once a minute.
+    /// </summary>
+    public virtual void OnMaxConnectionsReached()
+    {
     }
 
     /// <summary>

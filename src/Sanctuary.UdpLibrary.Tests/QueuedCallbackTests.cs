@@ -179,10 +179,40 @@ public sealed class QueuedCallbackTests
         Assert.HasCount(3, manager.LimitedAddresses);
     }
 
+    [TestMethod]
+    public void MaxConnectionsReached_IsReportedOnceEachMinute()
+    {
+        using var services = new ServiceCollection().BuildServiceProvider();
+        var driver = new TestDriver();
+        using var manager = new ConnectManager(services, 0, driver);
+        manager.Params.MaxConnections = 2;
+
+        manager.Connect(IPAddress.Loopback, 1);
+        manager.Connect(IPAddress.Loopback, 2);
+        Assert.AreEqual(0, manager.MaxConnectionsReports);
+
+        manager.Connect(IPAddress.Loopback, 3);
+        manager.Connect(IPAddress.Parse("127.0.0.2"), 1);
+        Assert.AreEqual(1, manager.MaxConnectionsReports);
+
+        driver.Elapsed += 30_000;
+        manager.GiveTime(50, giveConnectionsTime: false);
+        manager.Connect(IPAddress.Loopback, 4);
+        Assert.AreEqual(1, manager.MaxConnectionsReports);
+
+        driver.Elapsed += 30_000;
+        manager.GiveTime(50, giveConnectionsTime: false);
+        manager.Connect(IPAddress.Loopback, 5);
+        manager.Connect(IPAddress.Loopback, 6);
+        Assert.AreEqual(2, manager.MaxConnectionsReports);
+        Assert.AreEqual(2, manager.Count);
+    }
+
     private sealed class ConnectManager : UdpManager<UdpConnection>
     {
         public int Count => ConnectionList.Count;
         public List<IPAddress> LimitedAddresses { get; } = [];
+        public int MaxConnectionsReports { get; private set; }
 
         public ConnectManager(IServiceProvider services, int limit, TestDriver? driver = null)
             : base(new UdpParams { MaxConnectionsPerAddress = limit, UdpDriver = driver ?? new TestDriver(), LingerDelay = 0 }, services)
@@ -190,6 +220,7 @@ public sealed class QueuedCallbackTests
         }
 
         public override bool OnConnectRequest(UdpConnection udpConnection) => true;
+        public override void OnMaxConnectionsReached() => MaxConnectionsReports++;
         public override void OnConnectionLimitReached(IPAddress address) => LimitedAddresses.Add(address);
 
         // A connect packet: type, protocol version, connect code, max packet size and an empty protocol name.
