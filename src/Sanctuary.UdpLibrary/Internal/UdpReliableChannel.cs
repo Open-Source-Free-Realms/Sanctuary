@@ -840,7 +840,8 @@ internal class UdpReliableChannel
                     return;
                 }
 
-                BigDataPtr = new byte[BigDataTargetLen];
+                // grown as the data arrives, the length is only what the other side says it will send
+                BigDataPtr = [];
                 BigDataLen = 0;
             }
 
@@ -850,6 +851,11 @@ internal class UdpReliableChannel
                 UdpConnection.CallbackCorruptPacket(data, UdpCorruptionReason.FragmentBad);
                 return;
             }
+
+            var neededLen = BigDataLen + reader.RemainingLength;
+
+            if (neededLen > BigDataPtr.Length)
+                Array.Resize(ref BigDataPtr, Math.Min(BigDataTargetLen, Math.Max(neededLen, BigDataPtr.Length * 2)));
 
             reader.RemainingSpan.CopyTo(BigDataPtr.AsSpan(BigDataLen));
             BigDataLen += reader.RemainingLength;
