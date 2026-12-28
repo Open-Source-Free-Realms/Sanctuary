@@ -3,6 +3,7 @@
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
 
+using Sanctuary.Core.IO;
 using Sanctuary.Packet;
 using Sanctuary.Packet.Common.Attributes;
 
@@ -23,7 +24,7 @@ public static class PlayerUpdatePacketRequestStripEffectHandler
     {
         if (!PlayerUpdatePacketRequestStripEffect.TryDeserialize(data, out var packet))
         {
-            _logger.LogError("Failed to deserialize {packet}. ( Data: {data} )", nameof(PlayerUpdatePacketRequestStripEffect), Convert.ToHexString(data));
+            _logger.LogError("Failed to deserialize {packet}. ( Data: {data} )", nameof(PlayerUpdatePacketRequestStripEffect), PacketUtils.ToLogString(data));
             return false;
         }
 

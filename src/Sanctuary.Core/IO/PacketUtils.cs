@@ -9,6 +9,30 @@ public class PacketUtils
 {
     private const uint Magic = 0xF3D4A5C9;
 
+    private const int MaxLogLength = 256;
+
+    /// <summary>
+    /// Packet data for the logs, cut short so a large packet can't fill them.
+    /// </summary>
+    public static string ToLogString(ReadOnlySpan<byte> data)
+    {
+        if (data.Length <= MaxLogLength)
+            return Convert.ToHexString(data);
+
+        return $"{Convert.ToHexString(data[..MaxLogLength])}... {data.Length} bytes";
+    }
+
+    /// <summary>
+    /// Text from a packet for the logs, cut short so a long text can't fill them.
+    /// </summary>
+    public static string? ToLogString(string? text)
+    {
+        if (text is null || text.Length <= MaxLogLength)
+            return text;
+
+        return $"{text[..MaxLogLength]}... {text.Length} characters";
+    }
+
     public static bool WrapPacket(Span<byte> data, PacketWriter writer, bool encrypt, ICipher? cipher)
     {
         if (encrypt)

@@ -6,6 +6,7 @@ using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 
 using Sanctuary.Core.Configuration;
+using Sanctuary.Core.IO;
 using Sanctuary.Packet;
 using Sanctuary.Packet.Common.Attributes;
 
@@ -47,7 +48,7 @@ public static class GatewayLoginRequestHandler
             connection.Send(gatewayLoginReply);
             connection.Disconnect();
 
-            _logger.LogWarning("Gateway tried to connect but failed the challenge, \"{challenge}\".", packet.Challenge);
+            _logger.LogWarning("Gateway tried to connect but failed the challenge, \"{challenge}\".", PacketUtils.ToLogString(packet.Challenge));
 
             return true;
         }

@@ -8,6 +8,7 @@ using Microsoft.Extensions.Options;
 
 using Sanctuary.Core.Configuration;
 using Sanctuary.Core.Helpers;
+using Sanctuary.Core.IO;
 using Sanctuary.Database;
 using Sanctuary.Game;
 using Sanctuary.Game.Helpers;
@@ -54,7 +55,7 @@ public static class PacketLoginHandler
 
         if (packetLogin.Version != _options.ClientVersion)
         {
-            _logger.LogError("{connection} connected with a different client version. ( Guid: {guid}, ClientVersion: \"{version}\" )", connection, packetLogin.Guid, packetLogin.Version);
+            _logger.LogError("{connection} connected with a different client version. ( Guid: {guid}, ClientVersion: \"{version}\" )", connection, packetLogin.Guid, PacketUtils.ToLogString(packetLogin.Version));
 
             connection.Send(packetLoginReply);
 
@@ -65,7 +66,7 @@ public static class PacketLoginHandler
 
         if (!Guid.TryParse(packetLogin.Ticket, out var ticket))
         {
-            _logger.LogError("{connection} connected with an invalid ticket. ( Guid: {guid}, Ticket: \"{ticket}\" )", connection, packetLogin.Guid, packetLogin.Ticket);
+            _logger.LogError("{connection} connected with an invalid ticket. ( Guid: {guid}, Ticket: \"{ticket}\" )", connection, packetLogin.Guid, PacketUtils.ToLogString(packetLogin.Ticket));
 
             connection.Send(packetLoginReply);
 
@@ -120,7 +121,7 @@ public static class PacketLoginHandler
 
         if (character is null)
         {
-            _logger.LogWarning("{connection} connected with an invalid guid or ticket. ( Guid: {guid}, Ticket: \"{ticket}\" )", connection, packetLogin.Guid, packetLogin.Ticket);
+            _logger.LogWarning("{connection} connected with an invalid guid or ticket. ( Guid: {guid}, Ticket: \"{ticket}\" )", connection, packetLogin.Guid, ticket);
 
             connection.Send(packetLoginReply);
 
@@ -142,7 +143,7 @@ public static class PacketLoginHandler
             }
             else
             {
-                _logger.LogWarning("{connection} connected with a banned account. ( Guid: {guid}, Ticket: \"{ticket}\" )", connection, packetLogin.Guid, packetLogin.Ticket);
+                _logger.LogWarning("{connection} connected with a banned account. ( Guid: {guid}, Ticket: \"{ticket}\" )", connection, packetLogin.Guid, ticket);
 
                 connection.Send(packetLoginReply);
 
