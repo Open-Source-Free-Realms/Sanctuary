@@ -414,6 +414,12 @@ public class UdpParams
     public bool EventQueuing;
 
     /// <summary>
+    /// Whether an error while processing a connection only drops that connection, instead of being thrown out of GiveTime.
+    /// </summary>
+    /// <remarks>default = false</remarks>
+    public bool DropConnectionOnError;
+
+    /// <summary>
     /// Largest application packet to expect incoming on the wire.  This should generally be set liberally as it will
     /// disconnect any connection that tries to send a larger packet than this.  The purpose of this setting it to
     /// prevent hackers from fiddling with the packet-stream and make the server think it has an enormous (gigabytes)
@@ -480,6 +486,7 @@ public class UdpParams
         UdpDriver = null;
         CallbackEventPoolMax = 5000;
         EventQueuing = false;
+        DropConnectionOnError = false;
         ThreadSleepTime = 20;
         ParallelConnectionGiveTime = false;
         IncomingLogicalPacketMax = 20 * 1024 * 1024;

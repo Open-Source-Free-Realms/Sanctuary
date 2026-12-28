@@ -49,6 +49,11 @@ public class GatewayServer : UdpManager<GatewayConnection>
         _logger.LogWarning("Ignoring connections from {address}, it already has {limit} connections.", address, Params.MaxConnectionsPerAddress);
     }
 
+    public override void OnConnectionError(UdpConnection? udpConnection, Exception exception)
+    {
+        _logger.LogError(exception, "Dropping {connection} because of an error.", udpConnection);
+    }
+
     public void OnStarted()
     {
         _resourceManager.Zones.CollectionChanged -= Zones_CollectionChanged;

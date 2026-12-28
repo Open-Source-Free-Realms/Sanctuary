@@ -45,6 +45,11 @@ public class LoginServer : UdpManager<LoginConnection>
         _logger.LogWarning("Ignoring connections from {address}, it already has {limit} connections.", address, Params.MaxConnectionsPerAddress);
     }
 
+    public override void OnConnectionError(UdpConnection? udpConnection, Exception exception)
+    {
+        _logger.LogError(exception, "Dropping {connection} because of an error.", udpConnection);
+    }
+
     public override void OnServerStatusRequest(SocketAddress socketAddress)
     {
         // 1 - Is Online

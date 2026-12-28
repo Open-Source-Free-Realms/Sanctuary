@@ -23,4 +23,12 @@ internal static class Constants
     internal const int MaximumTimeAllowedForPortRemapping = 5000;
 
     internal const int ConnectionLimitReportDelay = 60000;
+    internal const int ConnectionErrorReportDelay = 60000;
+
+    internal const int MinRawPacketSize = 64;
+
+    /// <summary>
+    /// How deep packets can be nested inside each other. Real ones are only a few levels deep.
+    /// </summary>
+    internal const int MaxNestedPackets = 16;
 }

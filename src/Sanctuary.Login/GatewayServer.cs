@@ -25,4 +25,9 @@ public class GatewayServer : UdpManager<GatewayConnection>
 
         return true;
     }
+
+    public override void OnConnectionError(UdpConnection? udpConnection, Exception exception)
+    {
+        _logger.LogError(exception, "Dropping {connection} because of an error.", udpConnection);
+    }
 }

@@ -84,7 +84,11 @@ builder.ConfigureServices((hostBuilderContext, serviceCollection) =>
             KeepAliveDelay = 29000,
             Port = serverOptions.Port,
             ProtocolName = "CGAPI_527",
-            ParallelConnectionGiveTime = true
+            ParallelConnectionGiveTime = true,
+            IncomingLogicalPacketMax = 1024 * 1024,
+#if !DEBUG
+            DropConnectionOnError = true,
+#endif
         };
 
         if (serverOptions.UseCompression)

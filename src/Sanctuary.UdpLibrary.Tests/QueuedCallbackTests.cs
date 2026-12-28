@@ -208,6 +208,101 @@ public sealed class QueuedCallbackTests
         Assert.AreEqual(2, manager.Count);
     }
 
+    [TestMethod]
+    [DataRow(false)]
+    [DataRow(true)]
+    public void ConnectionError_OnlyDropsThatConnection(bool queued)
+    {
+        using var services = new ServiceCollection().BuildServiceProvider();
+        var driver = new TestDriver();
+        using var manager = new CallbackManager(services, queued, driver);
+        manager.Params.DropConnectionOnError = true;
+        var failing = manager.CreateConnection(1);
+        var other = manager.CreateConnection(2);
+        failing.PacketAction = _ => throw new InvalidOperationException();
+
+        driver.Incoming.Enqueue((failing.SocketAddress, [1, 2, 3]));
+        driver.Incoming.Enqueue((other.SocketAddress, [4, 5, 6]));
+
+        for (var i = 0; i < 5; i++)
+            manager.GiveTime(50, giveConnectionsTime: false);
+
+        Assert.AreEqual(Status.Disconnected, failing.Status);
+        Assert.AreEqual(1, failing.TerminatedCallbacks);
+        Assert.AreEqual(Status.Connected, other.Status);
+        Assert.HasCount(1, other.Packets);
+        Assert.HasCount(1, manager.Errors);
+    }
+
+    [TestMethod]
+    [DataRow(false)]
+    [DataRow(true)]
+    public void ConnectionError_IsThrown_ByDefault(bool queued)
+    {
+        using var services = new ServiceCollection().BuildServiceProvider();
+        using var manager = new CallbackManager(services, queued);
+        var connection = manager.CreateConnection();
+        connection.TerminatedAction = () => throw new InvalidOperationException();
+
+        Assert.ThrowsExactly<InvalidOperationException>(() =>
+        {
+            connection.Disconnect();
+            manager.GiveTime(50);
+        });
+    }
+
+    [TestMethod]
+    [DataRow(false, false)]
+    [DataRow(false, true)]
+    [DataRow(true, false)]
+    public void ErrorWhileTimingOut_IsNotRepeated(bool queued, bool parallel)
+    {
+        using var services = new ServiceCollection().BuildServiceProvider();
+        var driver = new TestDriver();
+        using var manager = new CallbackManager(services, queued, driver);
+        manager.Params.DropConnectionOnError = true;
+        manager.Params.ParallelConnectionGiveTime = parallel;
+        var connection = manager.CreateConnection();
+        connection.NoDataTimeout = 1000;
+        connection.TerminatedAction = () => throw new InvalidOperationException();
+        connection.GiveTime();
+
+        driver.Elapsed += 2000;
+
+        for (var i = 0; i < 5; i++)
+            manager.GiveTime(50);
+
+        Assert.AreEqual(Status.Disconnected, connection.Status);
+        Assert.AreEqual(1, connection.TerminatedCallbacks);
+        Assert.HasCount(1, manager.Errors);
+    }
+
+    [TestMethod]
+    public void ConnectionErrors_AreReportedOnceEachMinute()
+    {
+        using var services = new ServiceCollection().BuildServiceProvider();
+        var driver = new TestDriver();
+        using var manager = new CallbackManager(services, false, driver);
+        manager.Params.DropConnectionOnError = true;
+
+        for (var port = 1; port <= 5; port++)
+        {
+            var connection = manager.CreateConnection(port);
+            connection.PacketAction = _ => throw new InvalidOperationException();
+            driver.Incoming.Enqueue((connection.SocketAddress, [1, 2, 3]));
+        }
+
+        manager.GiveTime(50, giveConnectionsTime: false);
+        Assert.HasCount(1, manager.Errors);
+
+        driver.Elapsed += 60_000;
+        var late = manager.CreateConnection(6);
+        late.PacketAction = _ => throw new InvalidOperationException();
+        driver.Incoming.Enqueue((late.SocketAddress, [1, 2, 3]));
+        manager.GiveTime(50, giveConnectionsTime: false);
+        Assert.HasCount(2, manager.Errors);
+    }
+
     private sealed class ConnectManager : UdpManager<UdpConnection>
     {
         public int Count => ConnectionList.Count;
@@ -236,14 +331,18 @@ public sealed class QueuedCallbackTests
 
     private sealed class CallbackManager : UdpManager<CallbackConnection>
     {
-        public CallbackManager(IServiceProvider services, bool queued)
-            : base(new UdpParams { EventQueuing = queued, UdpDriver = new TestDriver(), LingerDelay = 0 }, services)
+        public List<Exception> Errors { get; } = [];
+
+        public CallbackManager(IServiceProvider services, bool queued, TestDriver? driver = null)
+            : base(new UdpParams { EventQueuing = queued, UdpDriver = driver ?? new TestDriver(), LingerDelay = 0 }, services)
         {
         }
 
-        public CallbackConnection CreateConnection()
+        public override void OnConnectionError(UdpConnection? udpConnection, Exception exception) => Errors.Add(exception);
+
+        public CallbackConnection CreateConnection(int port = 12345)
         {
-            var connection = new CallbackConnection(this);
+            var connection = new CallbackConnection(this, port);
             AddConnection(connection);
             return connection;
         }
@@ -256,11 +355,12 @@ public sealed class QueuedCallbackTests
     {
         public List<byte[]> Packets { get; } = [];
         public Action<byte[]>? PacketAction { get; set; }
+        public Action? TerminatedAction { get; set; }
         public int ConnectedCallbacks { get; private set; }
         public int TerminatedCallbacks { get; private set; }
 
-        public CallbackConnection(CallbackManager manager)
-            : base(manager, new IPEndPoint(IPAddress.Loopback, 12345).Serialize(), 1)
+        public CallbackConnection(CallbackManager manager, int port)
+            : base(manager, new IPEndPoint(IPAddress.Loopback, port).Serialize(), port)
         {
         }
 
@@ -272,16 +372,32 @@ public sealed class QueuedCallbackTests
         }
 
         public override void OnConnectComplete() => ConnectedCallbacks++;
-        public override void OnTerminated() => TerminatedCallbacks++;
+
+        public override void OnTerminated()
+        {
+            TerminatedCallbacks++;
+            TerminatedAction?.Invoke();
+        }
     }
 
     private sealed class TestDriver : IUdpDriver
     {
         public long Elapsed { get; set; }
+        public Queue<(SocketAddress From, byte[] Data)> Incoming { get; } = [];
 
         public bool SocketOpen(int port, int incomingBufferSize, int outgoingBufferSize, string? bindIpAddress) => true;
         public void SocketClose() { }
-        public int SocketReceive(Span<byte> buffer, SocketAddress socketAddress) => -1;
+
+        public int SocketReceive(Span<byte> buffer, SocketAddress socketAddress)
+        {
+            if (!Incoming.TryDequeue(out var packet))
+                return -1;
+
+            packet.From.Buffer.CopyTo(socketAddress.Buffer);
+            packet.Data.CopyTo(buffer);
+            return packet.Data.Length;
+        }
+
         public bool SocketSend(ReadOnlySpan<byte> data, SocketAddress socketAddress) => true;
         public void SocketSendPortAlive(ReadOnlySpan<byte> data, SocketAddress socketAddress) { }
         public bool SocketGetLocalIp(out IPAddress ipAddress) { ipAddress = IPAddress.Loopback; return true; }

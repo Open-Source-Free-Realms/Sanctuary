@@ -838,6 +838,9 @@ public class GatewayConnection : UdpConnection
         if (!_options.UseCompression)
             return base.DecryptUserSupplied(destData, sourceData);
 
+        if (sourceData.IsEmpty)
+            return -1;
+
         if (sourceData[0] == 1)
         {
             return ZLib.Decompress(sourceData.Slice(1), destData);
