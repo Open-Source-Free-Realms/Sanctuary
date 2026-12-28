@@ -48,7 +48,7 @@ public static class ClientPathRequestPacketHandler
         if (!clientPathRequestPacket.FromPosition.IsValidPosition() || !clientPathRequestPacket.ToPosition.IsValidPosition())
             return true;
 
-        if (!player.ClientPathLimiter.TryAcquire(Environment.TickCount64))
+        if (!connection.IsWithinLimit(player.ClientPathLimiter, "paths"))
             return true;
 
         // TODO: This is a temporary "hacky" fix for marshalling logic to the tick thread. This needs to be changed

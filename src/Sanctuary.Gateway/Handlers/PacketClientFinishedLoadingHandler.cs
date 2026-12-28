@@ -24,7 +24,7 @@ public static class PacketClientFinishedLoadingHandler
     {
         _logger.LogTrace("Received {name} packet.", nameof(PacketClientFinishedLoading));
 
-        if (!connection.Player.ZoneLoadingLimiter.TryAcquire(Environment.TickCount64))
+        if (!connection.IsWithinLimit(connection.Player.ZoneLoadingLimiter, "zone loading"))
             return true;
 
         connection.Player.Visible = true;

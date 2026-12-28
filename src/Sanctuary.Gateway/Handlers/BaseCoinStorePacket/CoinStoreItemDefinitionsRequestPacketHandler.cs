@@ -43,7 +43,7 @@ public static class CoinStoreItemDefinitionsRequestPacketHandler
             return true;
         }
 
-        if (!connection.Player.CoinStoreItemDefinitionLimiter.TryAcquire(Environment.TickCount64, packet.ItemDefinitions.Count))
+        if (!connection.IsWithinLimit(connection.Player.CoinStoreItemDefinitionLimiter, "shop items", packet.ItemDefinitions.Count))
             return true;
 
         List<ClientItemDefinition> clientItemDefinitions = [];

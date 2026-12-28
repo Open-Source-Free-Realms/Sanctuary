@@ -46,6 +46,9 @@ public class GatewayConnection : UdpConnection
 
     private bool _zoneAreasReloaded;
 
+    private const int LimitLogDelayMilliseconds = 60_000;
+    private long _nextLimitLog;
+
     private ICipher _cipher;
 #pragma warning disable CS0649
     private bool _useEncryption; // Hardcoded in the client.
@@ -86,6 +89,23 @@ public class GatewayConnection : UdpConnection
     public void InitializeCipher(string key)
     {
         _cipher.Initialize(Encoding.ASCII.GetBytes(key));
+    }
+
+    // Logs who went over a limit, at most once a minute.
+    public bool IsWithinLimit(RateLimiter limiter, string name, int amount = 1)
+    {
+        var now = Environment.TickCount64;
+
+        if (limiter.TryAcquire(now, amount))
+            return true;
+
+        if (now >= _nextLimitLog)
+        {
+            _nextLimitLog = now + LimitLogDelayMilliseconds;
+            _logger.LogWarning("{name} went over the limit for {limit}.", Player.Name.FullName, name);
+        }
+
+        return false;
     }
 
     public override void OnTerminated()

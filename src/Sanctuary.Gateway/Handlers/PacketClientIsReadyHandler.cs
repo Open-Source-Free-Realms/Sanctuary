@@ -24,7 +24,7 @@ public static class PacketClientIsReadyHandler
     {
         _logger.LogTrace("Received {name} packet.", nameof(PacketClientIsReady));
 
-        if (!connection.Player.ZoneLoadingLimiter.TryAcquire(Environment.TickCount64))
+        if (!connection.IsWithinLimit(connection.Player.ZoneLoadingLimiter, "zone loading"))
             return true;
 
         connection.Player.Zone.OnClientIsReady(connection.Player);
