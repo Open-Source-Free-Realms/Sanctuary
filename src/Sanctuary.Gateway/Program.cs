@@ -65,7 +65,10 @@ builder.ConfigureServices((hostBuilderContext, serviceCollection) =>
         var udpParams = new UdpParams(ManagerRole.ExternalClient)
         {
             KeepAliveDelay = 10000,
-            ProtocolName = "LoginGateway"
+            ProtocolName = "LoginGateway",
+#if !DEBUG
+            DropConnectionOnError = true,
+#endif
         };
 
         return ActivatorUtilities.CreateInstance<LoginClient>(serviceProvider, udpParams);

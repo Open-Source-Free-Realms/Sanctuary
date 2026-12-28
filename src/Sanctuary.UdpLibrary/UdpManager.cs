@@ -603,6 +603,9 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
 
             if (zeroByte == 0 && packetType == (byte)UdpPacketType.Connect)
             {
+                if (!Params.AcceptConnections)
+                    return;
+
                 if (ConnectionList.Count >= Params.MaxConnections)
                 {
                     CallbackMaxConnectionsReached();

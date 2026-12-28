@@ -22,6 +22,12 @@ public class UdpParams
     public int MaxConnectionsPerAddress;
 
     /// <summary>
+    /// Whether other sides can connect to this manager. The client roles turn this off, they only make outgoing connections.
+    /// </summary>
+    /// <remarks>default = true</remarks>
+    public bool AcceptConnections;
+
+    /// <summary>
     /// This is the port number that this manager will use for all incoming and outgoing data. On the client side
     /// this is typically set to 0, which causes the manager object to randomly pick an available port.  On the server
     /// side, this port should be set to a specific value as it will represent the port number that clients will use
@@ -467,6 +473,7 @@ public class UdpParams
         NoDataTimeout = 0;
         MaxConnections = 10;
         MaxConnectionsPerAddress = 0;
+        AcceptConnections = true;
         Port = 0;
         PortRange = 0;
         PooledPacketMax = 1000;
@@ -543,6 +550,7 @@ public class UdpParams
                 KeepAliveDelay = 30000;
                 NoDataTimeout = 90000;
                 MaxConnections = 2;
+                AcceptConnections = false;
                 PooledPacketMax = 2000;
                 PooledPacketInitial = 100;
                 AllowPortRemapping = false;
@@ -574,6 +582,7 @@ public class UdpParams
                 KeepAliveDelay = 30000;
                 NoDataTimeout = 90000;
                 MaxConnections = 2;
+                AcceptConnections = false;
                 PooledPacketMax = 2000;
                 PooledPacketInitial = 10;
                 break;

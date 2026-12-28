@@ -148,6 +148,21 @@ public sealed class QueuedCallbackTests
     }
 
     [TestMethod]
+    [DataRow(ManagerRole.ExternalServer, 1)]
+    [DataRow(ManagerRole.ExternalClient, 0)]
+    [DataRow(ManagerRole.InternalClient, 0)]
+    public void ClientRoles_DontAcceptConnections(ManagerRole role, int expected)
+    {
+        using var services = new ServiceCollection().BuildServiceProvider();
+        using var manager = new ConnectManager(services, 0);
+        manager.Params.AcceptConnections = new UdpParams(role).AcceptConnections;
+
+        manager.Connect(IPAddress.Loopback, 1);
+
+        Assert.AreEqual(expected, manager.Count);
+    }
+
+    [TestMethod]
     public void ConnectionLimitReached_IsReportedOncePerAddressEachMinute()
     {
         using var services = new ServiceCollection().BuildServiceProvider();
