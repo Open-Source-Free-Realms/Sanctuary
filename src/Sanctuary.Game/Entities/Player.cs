@@ -217,6 +217,9 @@ public sealed class Player : ClientPcData, IEntity, ITradeParticipant
     public bool ShopDataSent { get; set; }
     public ConcurrentSet<int> SentCoinStoreItemDefinitionIds { get; } = [];
 
+    // The client sends two of these each time it loads a zone.
+    public RateLimiter ZoneLoadingLimiter { get; } = new(10, 1);
+
     // Counts items. The client only asks for the ones it doesn't have yet, so one full shop search is normal.
     public RateLimiter CoinStoreItemDefinitionLimiter { get; } = new(100_000, 2_000);
 
