@@ -149,7 +149,7 @@ public class GatewayConnection : UdpConnection
         if ((!_useEncryption || !_cipher.Decrypt(data, out var finalLength))
             && (_useEncryption || !PacketUtils.UnwrapPacket(data, out finalLength, _cipher)))
         {
-            _logger.LogError("{connection} failed to unwrap/decrypt packet. ( Data: {data} )", this, Convert.ToHexString(data));
+            _logger.LogError("{connection} failed to unwrap/decrypt packet. ( Data: {data} )", this, PacketUtils.ToLogString(data));
             return;
         }
 
@@ -184,7 +184,7 @@ public class GatewayConnection : UdpConnection
         }
         catch (Exception ex)
         {
-            _logger.LogError(ex, "{connection} threw an unhandled exception while handling packet. ( OpCode: {opcode}, Data: {data} )", this, opCode, Convert.ToHexString(data));
+            _logger.LogError(ex, "{connection} threw an unhandled exception while handling packet. ( OpCode: {opcode}, Data: {data} )", this, opCode, PacketUtils.ToLogString(data));
             return;
         }
 #endif
@@ -199,12 +199,12 @@ public class GatewayConnection : UdpConnection
 
     public override void OnCrcReject(Span<byte> data)
     {
-        _logger.LogError("[CrcReject] Guid: {guid}, Data: {data}", Player?.Guid, Convert.ToHexString(data));
+        _logger.LogError("[CrcReject] Guid: {guid}, Data: {data}", Player?.Guid, PacketUtils.ToLogString(data));
     }
 
     public override void OnPacketCorrupt(Span<byte> data, UdpCorruptionReason reason)
     {
-        _logger.LogError("[PacketCorrupt] Guid: {guid}, Reason: {reason}, Data: {data}", Player?.Guid, reason, Convert.ToHexString(data));
+        _logger.LogError("[PacketCorrupt] Guid: {guid}, Reason: {reason}, Data: {data}", Player?.Guid, reason, PacketUtils.ToLogString(data));
     }
 
     public void SendTunneled(ISerializablePacket serializablePacket, bool reliable = true, bool secure = false)

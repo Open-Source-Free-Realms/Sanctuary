@@ -51,7 +51,7 @@ public class LoginConnection : LoginServerConnection
         if ((!_useEncryption || !_cipher.Decrypt(data, out var finalLength))
             && (_useEncryption || !PacketUtils.UnwrapPacket(data, out finalLength, _cipher)))
         {
-            _logger.LogError("{connection} failed to unwrap/decrypt packet. ( Data: {data} )", this, Convert.ToHexString(data));
+            _logger.LogError("{connection} failed to unwrap/decrypt packet. ( Data: {data} )", this, PacketUtils.ToLogString(data));
             return;
         }
 
@@ -93,7 +93,7 @@ public class LoginConnection : LoginServerConnection
         }
         catch (Exception ex)
         {
-            _logger.LogError(ex, "{connection} threw an unhandled exception while handling packet. ( OpCode: {opcode}, Data: {data} )", this, opCode, Convert.ToHexString(data));
+            _logger.LogError(ex, "{connection} threw an unhandled exception while handling packet. ( OpCode: {opcode}, Data: {data} )", this, opCode, PacketUtils.ToLogString(data));
             return;
         }
 #endif
@@ -111,12 +111,12 @@ public class LoginConnection : LoginServerConnection
 
     public override void OnCrcReject(Span<byte> data)
     {
-        _logger.LogError("[CrcReject] UserId: {userid}, Data: {data}", UserId, Convert.ToHexString(data));
+        _logger.LogError("[CrcReject] UserId: {userid}, Data: {data}", UserId, PacketUtils.ToLogString(data));
     }
 
     public override void OnPacketCorrupt(Span<byte> data, UdpCorruptionReason reason)
     {
-        _logger.LogError("[PacketCorrupt] UserId: {userid}, Reason: {reason}, Data: {data}", UserId, reason, Convert.ToHexString(data));
+        _logger.LogError("[PacketCorrupt] UserId: {userid}, Reason: {reason}, Data: {data}", UserId, reason, PacketUtils.ToLogString(data));
     }
 
     public void SendTunneled(ISerializablePacket packet, bool reliable = true, bool secure = false)

@@ -7,6 +7,7 @@ using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 
 using Sanctuary.Core.Configuration;
+using Sanctuary.Core.IO;
 using Sanctuary.Database;
 using Sanctuary.Packet;
 using Sanctuary.Packet.Common;
@@ -50,7 +51,7 @@ public static class LoginRequestHandler
         {
             connection.Send(loginReply);
 
-            _logger.LogWarning("User tried to login twice. ( UserId: {UserId}, Session: {session} )", connection.UserId, packet.Session);
+            _logger.LogWarning("User tried to login twice. ( UserId: {UserId}, Session: {session} )", connection.UserId, PacketUtils.ToLogString(packet.Session));
 
             return true;
         }
@@ -67,7 +68,7 @@ public static class LoginRequestHandler
         {
             connection.Send(loginReply);
 
-            _logger.LogWarning("User tried to login with an invalid session. ( Session: {session} )", packet.Session);
+            _logger.LogWarning("User tried to login with an invalid session. ( Session: {session} )", PacketUtils.ToLogString(packet.Session));
 
             return true;
         }
