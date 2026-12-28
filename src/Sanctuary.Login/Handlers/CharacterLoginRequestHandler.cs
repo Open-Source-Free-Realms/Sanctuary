@@ -118,6 +118,17 @@ public static class CharacterLoginRequestHandler
             return true;
         }
 
+        // Hold one login per connection, so asking again and again can't fill the list.
+        var pendingLogin = _pendingLogins.Find(x => x.Connection == connection);
+
+        if (pendingLogin is not null)
+        {
+            if (pendingLogin.CharacterId == character.Id)
+                return true;
+
+            _pendingLogins.Remove(pendingLogin);
+        }
+
         // Still online: hold the login until the old session is released (gone quiet, a crash) or logs out on its own.
         if (IsBusy(gatewayServer, character.Id))
         {
