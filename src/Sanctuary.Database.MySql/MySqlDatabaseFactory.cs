@@ -8,6 +8,10 @@ namespace Sanctuary.Database.MySql;
 
 public sealed class MySqlDatabaseFactory : IDbContextFactory<DatabaseContext>, IDesignTimeDbContextFactory<MySqlDatabaseContext>
 {
+    // Queries run on the thread every player shares, so give up quickly when the database is down.
+    private const int MaxRetryCount = 3;
+    private static readonly TimeSpan MaxRetryDelay = TimeSpan.FromSeconds(2);
+
     private readonly DbContextOptions<DatabaseContext> _options = null!;
 
     public MySqlDatabaseFactory()
@@ -47,7 +51,7 @@ public sealed class MySqlDatabaseFactory : IDbContextFactory<DatabaseContext>, I
             ServerVersion.Parse(databaseOptions.VersionString),
             options =>
             {
-                options.EnableRetryOnFailure();
+                options.EnableRetryOnFailure(MaxRetryCount, MaxRetryDelay, null);
             });
     }
 }
