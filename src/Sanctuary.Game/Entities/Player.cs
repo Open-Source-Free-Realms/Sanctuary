@@ -217,6 +217,19 @@ public sealed class Player : ClientPcData, IEntity, ITradeParticipant
     public bool ShopDataSent { get; set; }
     public ConcurrentSet<int> SentCoinStoreItemDefinitionIds { get; } = [];
 
+    // The client sends two of these each time it loads a zone.
+    public RateLimiter ZoneLoadingLimiter { get; } = new(10, 1);
+
+    // Counts items. The client only asks for the ones it doesn't have yet, so one full shop search is normal.
+    public RateLimiter CoinStoreItemDefinitionLimiter { get; } = new(100_000, 2_000);
+
+    // The client asks once per click, and every 5 seconds while it shows a path.
+    public RateLimiter ClientPathLimiter { get; } = new(20, 5);
+
+    // Searches the whole coin shop for more items to send. The client can ask for over a hundred items in a second,
+    // so past this limit it only gets the item it asked for.
+    public RateLimiter CoinStoreItemSearchLimiter { get; } = new(20, 5);
+
     public Player(BaseZone zone, UdpConnection connection, IResourceManager resourceManager, IZoneManager zoneManager)
     {
         Zone = zone;

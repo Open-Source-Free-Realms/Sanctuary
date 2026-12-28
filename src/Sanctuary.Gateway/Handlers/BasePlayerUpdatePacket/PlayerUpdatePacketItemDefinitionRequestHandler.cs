@@ -47,7 +47,8 @@ public static class PlayerUpdatePacketItemDefinitionRequestHandler
             return true;
         }
 
-        if (_resourceManager.CoinStoreItems.TryGetValue(clientItemDefinition.Id, out var itemDefinitionMetaData))
+        if (_resourceManager.CoinStoreItems.TryGetValue(clientItemDefinition.Id, out var itemDefinitionMetaData)
+            && connection.Player.CoinStoreItemSearchLimiter.TryAcquire(Environment.TickCount64))
         {
             SendCoinStoreItemDefinitions(connection.Player, itemDefinitionMetaData);
             return true;
