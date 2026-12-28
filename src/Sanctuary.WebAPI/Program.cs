@@ -21,6 +21,9 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.WebHost.UseUrls();
 
+// The portrait upload is the biggest request, and it's well under this.
+builder.WebHost.ConfigureKestrel(options => options.Limits.MaxRequestBodySize = 1024 * 1024);
+
 // Proxy Server / Load Balancer
 var forwardedHeaderSection = builder.Configuration.GetSection("ForwardedHeadersOptions");
 
