@@ -7,6 +7,10 @@ on:
     branches: [ "main" ]
   workflow_dispatch:
 
+env:
+  Database__Provider: Sqlite
+  Database__ConnectionString: Data Source=/tmp/sanctuary-ci.db
+
 jobs:
   build:
 
@@ -52,3 +56,27 @@ jobs:
 
     - name: Test
       run: dotnet test --no-build --verbosity normal
+
+    - name: Verify Login
+      timeout-minutes: 2
+      run: |
+        dotnet run --no-build --project Sanctuary.Login > /tmp/login.log 2>&1 &
+        until grep -q 'LoginServer started and is listening' /tmp/login.log; do
+          sleep 1
+        done
+
+    - name: Verify Gateway
+      timeout-minutes: 2
+      run: |
+        dotnet run --no-build --project Sanctuary.Gateway > /tmp/gateway.log 2>&1 &
+        until grep -q 'GatewayServer started and is listening' /tmp/gateway.log; do
+          sleep 1
+        done
+
+    - name: Verify WebAPI
+      timeout-minutes: 2
+      run: |
+        dotnet run --no-build --project Sanctuary.WebAPI &
+        until curl -s -o /dev/null http://127.0.0.1:20040/; do
+          sleep 1
+        done
