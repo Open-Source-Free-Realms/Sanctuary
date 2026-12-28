@@ -49,7 +49,6 @@ public class GatewayConnection : UdpConnection
     private Task _workTail = Task.CompletedTask;
     private int _queuedWork;
 
-    private readonly ServerTimeLimit _serverTimeLimit = new();
     private bool _isOverLimit;
 
     private bool _zoneAreasReloaded;
@@ -181,7 +180,7 @@ public class GatewayConnection : UdpConnection
 
         RoutePacket(data);
 
-        if (!_serverTimeLimit.TryUse(startedAt, _options.MaxServerTimeSeconds))
+        if (!_gatewayServer.ServerTimeLimit.TryUse(EndPoint.Address, startedAt, _options.MaxServerTimeSeconds))
             DisconnectOverLimit("server time");
     }
 

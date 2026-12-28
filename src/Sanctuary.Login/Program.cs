@@ -85,6 +85,7 @@ builder.ConfigureServices((hostBuilderContext, serviceCollection) =>
         {
             CrcBytes = 2,
             NoDataTimeout = 90000,
+            IncomingBufferSize = 4 * 1024 * 1024,
             MaxConnections = 2000,
             MaxConnectionsPerAddress = serverOptions.MaxConnectionsPerAddress,
             KeepAliveDelay = 29000,

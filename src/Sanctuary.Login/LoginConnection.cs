@@ -24,13 +24,14 @@ public class LoginConnection : LoginServerConnection
     private ICipher _cipher;
     private bool _useEncryption = true; // Hardcoded in the client.
 
-    private readonly ServerTimeLimit _serverTimeLimit = new();
+    private readonly LoginServer _loginServer;
 
     public ulong UserId { get; set; }
 
     public LoginConnection(ILogger<LoginConnection> logger, IOptionsMonitor<LoginServerOptions> options, LoginServer loginServer, SocketAddress socketAddress, int connectCode) : base(options, loginServer, socketAddress, connectCode)
     {
         _logger = logger;
+        _loginServer = loginServer;
 
         _cipher = new CipherRC4();
 
@@ -56,7 +57,7 @@ public class LoginConnection : LoginServerConnection
 
         RoutePacket(data);
 
-        if (Status != Status.Connected || _serverTimeLimit.TryUse(startedAt, Options.MaxServerTimeSeconds))
+        if (Status != Status.Connected || _loginServer.ServerTimeLimit.TryUse(EndPoint.Address, startedAt, Options.MaxServerTimeSeconds))
             return;
 
         _logger.LogWarning("{connection} used too much server time; disconnecting it. ( UserId: {userid} )", this, UserId);
