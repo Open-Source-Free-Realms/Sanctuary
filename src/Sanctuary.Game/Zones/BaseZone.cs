@@ -1529,15 +1529,23 @@ public abstract class BaseZone : IZone, IDisposable
                 ProcessCollectionNodeRefills();
 
                 Routines.OnTick();
-
-                foreach (var entity in _entities)
-                {
-                    entity.Value.UpdateEveryTick();
-                }
             }
             catch (Exception ex)
             {
                 _logger.LogCritical(ex, $"{Name} ({Id}) - Zone Exception");
+            }
+
+            foreach (var entity in _entities)
+            {
+                // One broken entity shouldn't stop the rest of the zone.
+                try
+                {
+                    entity.Value.UpdateEveryTick();
+                }
+                catch (Exception ex)
+                {
+                    _logger.LogCritical(ex, $"{Name} ({Id}) - Zone Exception, Entity: {entity.Key}");
+                }
             }
         }
     }
@@ -1546,13 +1554,20 @@ public abstract class BaseZone : IZone, IDisposable
     {
         while (await _updateEverySecondTimer.WaitForNextTickAsync() && !_cancellationTokenSource.Token.IsCancellationRequested)
         {
-            try
+            foreach (var entity in _entities)
             {
-                foreach (var entity in _entities)
+                try
                 {
                     entity.Value.UpdateEverySecond();
                 }
+                catch (Exception ex)
+                {
+                    _logger.LogCritical(ex, $"{Name} ({Id}) - Zone Exception, Entity: {entity.Key}");
+                }
+            }
 
+            try
+            {
                 UpdateEverySecond();
             }
             catch (Exception ex)

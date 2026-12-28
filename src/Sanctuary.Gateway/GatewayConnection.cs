@@ -103,27 +103,35 @@ public class GatewayConnection : UdpConnection
             return;
         }
 
-        _serviceProvider.GetRequiredService<TradeManager>().Disconnect(Player);
+        // Each step runs on its own, so one that fails can't leave the character stuck in the zone.
+        RunDisconnectStep("cancel the trade", () => _serviceProvider.GetRequiredService<TradeManager>().Disconnect(Player));
 
-        SendFriendOffline();
+        // The login only gets a session once the character has fully loaded; saving a half loaded one would overwrite its data.
+        if (_loginSession != 0)
+        {
+            RunDisconnectStep("tell friends", SendFriendOffline);
+            RunDisconnectStep("tell guild members", SendGuildMemberOffline);
 
-        SendGuildMemberOffline();
+            // Save before telling login the character is offline, so a quick re-login can't load the data from before this save.
+            RunDisconnectStep("save character data to database", SavePlayerToDatabase);
+            RunDisconnectStep("tell login", () => _loginClient.SendCharacterLogout(GuidHelper.GetPlayerId(Player.Guid), _loginSession));
+        }
 
-        // Save before telling login the character is offline, so a quick re-login can't load the data from before this save.
+        RunDisconnectStep("remove the player", Player.Dispose);
+
+        OnReleased?.Invoke();
+    }
+
+    private void RunDisconnectStep(string name, Action step)
+    {
         try
         {
-            SavePlayerToDatabase();
+            step();
         }
         catch (Exception ex)
         {
-            _logger.LogError(ex, "{connection} failed to save character data to database.", this);
+            _logger.LogError(ex, "{connection} failed to {step} while disconnecting.", this, name);
         }
-
-        _loginClient.SendCharacterLogout(GuidHelper.GetPlayerId(Player.Guid), _loginSession);
-
-        Player.Dispose();
-
-        OnReleased?.Invoke();
     }
 
     public void QueueWork(Action work)
@@ -198,6 +206,11 @@ public class GatewayConnection : UdpConnection
         catch (Exception ex)
         {
             _logger.LogError(ex, "{connection} threw an unhandled exception while handling packet. ( OpCode: {opcode}, Data: {data} )", this, opCode, Convert.ToHexString(data));
+
+            // The login failed partway, so don't let them play with a half loaded character.
+            if (_loginSession == 0)
+                Disconnect();
+
             return;
         }
 #endif
