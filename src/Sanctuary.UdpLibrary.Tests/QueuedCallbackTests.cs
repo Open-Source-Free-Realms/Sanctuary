@@ -303,6 +303,68 @@ public sealed class QueuedCallbackTests
         Assert.HasCount(2, manager.Errors);
     }
 
+    [TestMethod]
+    [DataRow(1)]
+    [DataRow(484)]
+    [DataRow(485)]
+    [DataRow(100_000)]
+    public void FragmentedPackets_AreReassembled(int length)
+    {
+        using var services = new ServiceCollection().BuildServiceProvider();
+        using var manager = new CallbackManager(services, true);
+        var connection = manager.CreateConnection();
+        var expected = new List<byte[]>();
+        ushort id = 0;
+
+        // Twice, so the second one starts from a clean buffer.
+        for (var i = 0; i < 2; i++)
+        {
+            var packet = new byte[length];
+            new Random(i).NextBytes(packet);
+            packet[0] = 1;
+            expected.Add(packet);
+
+            for (var offset = 0; offset < length; offset += 484)
+                manager.Receive(connection, CreateFragment(id++, offset == 0 ? length : null, packet.AsSpan(offset, Math.Min(484, length - offset))));
+        }
+
+        while (manager.GiveTime(50, giveConnectionsTime: false)) { }
+
+        Assert.HasCount(2, connection.Packets);
+        CollectionAssert.AreEqual(expected[0], connection.Packets[0]);
+        CollectionAssert.AreEqual(expected[1], connection.Packets[1]);
+        Assert.AreEqual(Status.Connected, connection.Status);
+    }
+
+    [TestMethod]
+    public void FragmentedPackets_OnlyUseMemoryForReceivedData()
+    {
+        using var services = new ServiceCollection().BuildServiceProvider();
+        using var manager = new CallbackManager(services, true);
+        var connection = manager.CreateConnection();
+        manager.Receive(connection, CreateFragment(0, 10, [1, 2, 3]));
+        manager.Receive(connection, CreateFragment(1, null, [4, 5, 6, 7, 8, 9, 10]));
+
+        var before = GC.GetAllocatedBytesForCurrentThread();
+        manager.Receive(connection, CreateFragment(2, 1024 * 1024, [1, 2, 3]));
+
+        Assert.IsLessThan(64 * 1024, GC.GetAllocatedBytesForCurrentThread() - before);
+        Assert.AreEqual(Status.Connected, connection.Status);
+    }
+
+    // The first fragment starts with the length of the whole packet.
+    private static byte[] CreateFragment(ushort id, int? totalLength, ReadOnlySpan<byte> data)
+    {
+        var packet = new List<byte> { 0, 13, (byte)(id >> 8), (byte)id };
+
+        if (totalLength is { } length)
+            packet.AddRange([(byte)(length >> 24), (byte)(length >> 16), (byte)(length >> 8), (byte)length]);
+
+        packet.AddRange(data);
+
+        return [.. packet];
+    }
+
     private sealed class ConnectManager : UdpManager<UdpConnection>
     {
         public int Count => ConnectionList.Count;
