@@ -18,6 +18,9 @@ namespace Sanctuary.Gateway.Handlers;
 [PacketHandler]
 public static class PacketChatHandler
 {
+    // Far more than anyone types; every message is sent to everyone nearby.
+    private const int MaxMessageLength = 1024;
+
     private static ILogger _logger = null!;
     private static ILogger _chatLogger = null!;
     private static IZoneManager _zoneManager = null!;
@@ -66,6 +69,12 @@ public static class PacketChatHandler
             return false;
         }
         
+        if (packet.Message.Length > MaxMessageLength)
+        {
+            _logger.LogWarning("{name} sent a chat message that is too long. ( Length: {length} )", connection.Player.Name.FullName, packet.Message.Length);
+            return true;
+        }
+
         if (packet.Message.StartsWith(_chatCommandManager.Prefix))
         {
             if (!_chatCommandManager.TryHandle(connection.Player, packet.Message))

@@ -30,7 +30,7 @@ public static class CommandPacketChatChannelOffHandler
 
         _logger.LogTrace("Received {name} packet. ( {packet} )", nameof(CommandPacketChatChannelOff), packet);
 
-        if (Enum.TryParse<ChatChannel>(packet.Name, out var chatChannel))
+        if (Enum.TryParse<ChatChannel>(packet.Name, out var chatChannel) && Enum.IsDefined(chatChannel))
             connection.Player.ChatChannelStatus.AddOrUpdate(chatChannel, false, (_, _) => false);
 
         return true;

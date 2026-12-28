@@ -74,6 +74,17 @@ public static class CoinStoreSellToClientRequestPacketHandler
             return true;
         }
 
+        if (!_resourceManager.CoinStoreItems.TryGetValue(coinStoreSellToClientRequestPacket.ItemRecord.Definition, out var coinStoreItem))
+        {
+            _logger.LogWarning("User tried to buy an item that isn't in the coin store. {guid} {definition}", connection.Player.Guid, coinStoreSellToClientRequestPacket.ItemRecord.Definition);
+
+            coinStoreTransactionCompletePacket.Result = CoinStoreTransactionResult.InvalidItem;
+
+            connection.SendTunneled(coinStoreTransactionCompletePacket);
+
+            return true;
+        }
+
         // TODO: Implement other item types
         if (clientItemDefinition.Type != 1 &&
             clientItemDefinition.Type != ItemDefinitionHelper.PetItemType &&
@@ -107,10 +118,10 @@ public static class CoinStoreSellToClientRequestPacketHandler
 
         var tint = coinStoreSellToClientRequestPacket.ItemRecord.Tint;
 
-        var hasTintGroup = _resourceManager.CoinStoreItems.TryGetValue(clientItemDefinition.Id, out var coinStoreItem)
-            && coinStoreItem.TintGroupId != NoTintGroupId;
+        var hasTintGroup = coinStoreItem.TintGroupId != NoTintGroupId;
 
-        if (!hasTintGroup)
+        // Every new tint makes a new item, so only take the ones the shop offers.
+        if (!hasTintGroup || !_resourceManager.TintGroups.TryGetValue(coinStoreItem.TintGroupId, out var tints) || !tints.Contains(tint))
             tint = clientItemDefinition.Icon.TintId;
 
         if (clientItemDefinition.Type == ItemDefinitionHelper.PetItemType)

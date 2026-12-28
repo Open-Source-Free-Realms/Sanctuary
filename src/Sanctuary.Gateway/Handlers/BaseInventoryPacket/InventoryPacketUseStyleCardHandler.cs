@@ -8,6 +8,7 @@ using Microsoft.Extensions.Logging;
 using Sanctuary.Core.Helpers;
 using Sanctuary.Database;
 using Sanctuary.Game;
+using Sanctuary.Game.Helpers;
 using Sanctuary.Packet;
 using Sanctuary.Packet.Common;
 using Sanctuary.Packet.Common.Attributes;
@@ -58,6 +59,12 @@ public static class InventoryPacketUseStyleCardHandler
         if (!_resourceManager.ClientItemDefinitions.TryGetValue(clientItem.Definition, out var clientItemDefinition))
         {
             _logger.LogWarning("Unknown item definition. {id}", clientItem.Definition);
+            return;
+        }
+
+        if (clientItemDefinition.Type != ItemDefinitionHelper.CustomizationItemType)
+        {
+            _logger.LogWarning("User tried to use an item that isn't a style card. {guid} {definition}", connection.Player.Guid, clientItem.Definition);
             return;
         }
 
