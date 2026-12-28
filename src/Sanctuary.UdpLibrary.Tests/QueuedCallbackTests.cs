@@ -278,6 +278,26 @@ public sealed class QueuedCallbackTests
     }
 
     [TestMethod]
+    public void ReliableOverflow_DisconnectsOnlyTheConnectionAtTheLimit()
+    {
+        using var services = new ServiceCollection().BuildServiceProvider();
+        using var manager = new CallbackManager(services, false);
+        manager.Params.Reliable[0].Coalesce = false;
+        manager.Params.ReliableOverflowBytes = 4;
+        var full = manager.CreateConnection(1);
+        var other = manager.CreateConnection(2);
+
+        full.Send(UdpChannel.Reliable1, new byte[] { 1, 2, 3, 4 });
+        other.Send(UdpChannel.Reliable1, new byte[] { 1, 2, 3 });
+        full.GiveTime();
+        other.GiveTime();
+
+        Assert.AreEqual(Status.Disconnected, full.Status);
+        Assert.AreEqual(DisconnectReason.ReliableOverflow, full.DisconnectReason);
+        Assert.AreEqual(Status.Connected, other.Status);
+    }
+
+    [TestMethod]
     public void ConnectionErrors_AreReportedOnceEachMinute()
     {
         using var services = new ServiceCollection().BuildServiceProvider();
