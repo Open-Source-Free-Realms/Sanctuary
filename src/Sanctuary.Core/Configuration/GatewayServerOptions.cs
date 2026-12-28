@@ -29,10 +29,4 @@ public sealed class GatewayServerOptions : ServerOptions
     public required string LoginGatewayChallenge { get; set; }
 
     public bool ShowMemberNagScreen { get; set; }
-
-    /// <summary>
-    /// How many seconds of server time one player can use at once before being disconnected. Set to 0 for no limit.
-    /// </summary>
-    [Range(0, int.MaxValue)]
-    public int MaxServerTimeSeconds { get; set; } = 3;
 }

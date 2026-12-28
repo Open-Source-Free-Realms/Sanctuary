@@ -209,6 +209,7 @@ Each program reads its settings from a file next to it. Any setting can also be 
 |---|---|---|
 | `Port` | `20042` | Port players connect to |
 | `MaxConnectionsPerAddress` | `10` | How many connections one IP address can have at once; `0` for no limit. Raise it if a proxy or Docker network makes all players share one address |
+| `MaxServerTimeSeconds` | `3` | How many seconds of server time one player can use at once before being disconnected; `0` for no limit. Raise it if normal players get disconnected on a slow server |
 | `LoginGatewayPort` | `20041` | Port the Gateway connects to |
 | `LoginGatewayChallenge` | | Shared secret; must match the Gateway's |
 | `IsLocked` | `false` | Locks the server |

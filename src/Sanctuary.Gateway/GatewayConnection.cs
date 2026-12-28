@@ -33,12 +33,6 @@ namespace Sanctuary.Gateway;
 
 public class GatewayConnection : UdpConnection
 {
-    // The share of real time a connection gets back after using server time.
-    private const double ServerTimeRecovery = 0.05;
-
-    // One packet never counts for more than this, so a slow database can't disconnect normal players.
-    private static readonly TimeSpan MaxPacketTime = TimeSpan.FromMilliseconds(50);
-
     private const int MaxQueuedWork = 500;
 
     private readonly ILogger _logger;
@@ -55,8 +49,7 @@ public class GatewayConnection : UdpConnection
     private Task _workTail = Task.CompletedTask;
     private int _queuedWork;
 
-    private TimeSpan _usedServerTime;
-    private long _serverTimeUpdatedAt = Stopwatch.GetTimestamp();
+    private readonly ServerTimeLimit _serverTimeLimit = new();
     private bool _isOverLimit;
 
     private bool _zoneAreasReloaded;
@@ -181,33 +174,14 @@ public class GatewayConnection : UdpConnection
     public override void OnRoutePacket(Span<byte> data)
     {
         // Packets that were already waiting when it was disconnected.
-        if (_isOverLimit)
+        if (_isOverLimit || (Player is null && Status != Status.Connected))
             return;
 
         var startedAt = Stopwatch.GetTimestamp();
 
         RoutePacket(data);
 
-        UseServerTime(startedAt);
-    }
-
-    // Every player shares one thread, so a client that keeps it busy would freeze the server for everyone.
-    private void UseServerTime(long startedAt)
-    {
-        if (_options.MaxServerTimeSeconds == 0)
-            return;
-
-        var packetTime = Stopwatch.GetElapsedTime(startedAt);
-
-        _usedServerTime -= Stopwatch.GetElapsedTime(_serverTimeUpdatedAt, startedAt) * ServerTimeRecovery;
-        _serverTimeUpdatedAt = startedAt;
-
-        if (_usedServerTime < TimeSpan.Zero)
-            _usedServerTime = TimeSpan.Zero;
-
-        _usedServerTime += packetTime < MaxPacketTime ? packetTime : MaxPacketTime;
-
-        if (_usedServerTime > TimeSpan.FromSeconds(_options.MaxServerTimeSeconds))
+        if (!_serverTimeLimit.TryUse(startedAt, _options.MaxServerTimeSeconds))
             DisconnectOverLimit("server time");
     }
 
@@ -226,6 +200,7 @@ public class GatewayConnection : UdpConnection
             && (_useEncryption || !PacketUtils.UnwrapPacket(data, out finalLength, _cipher)))
         {
             _logger.LogError("{connection} failed to unwrap/decrypt packet. ( Data: {data} )", this, Convert.ToHexString(data));
+            Disconnect();
             return;
         }
 

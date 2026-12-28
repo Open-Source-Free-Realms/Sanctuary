@@ -13,7 +13,6 @@ using Sanctuary.Game;
 using Sanctuary.Game.Helpers;
 using Sanctuary.Packet;
 using Sanctuary.Packet.Common.Attributes;
-using Sanctuary.UdpLibrary.Enumerations;
 
 namespace Sanctuary.Gateway.Handlers;
 
@@ -46,14 +45,11 @@ public static class PacketLoginHandler
         if (!PacketLogin.TryDeserialize(data, out var packetLogin))
         {
             _logger.LogError("Failed to deserialize {packet}.", nameof(PacketLogin));
+            connection.Disconnect();
             return false;
         }
 
         _logger.LogTrace("Received {name} packet. ( {packet} )", nameof(PacketLogin), packetLogin);
-
-        // A login that was refused is already being disconnected.
-        if (connection.Status != Status.Connected)
-            return true;
 
         var packetLoginReply = new PacketLoginReply();
 
