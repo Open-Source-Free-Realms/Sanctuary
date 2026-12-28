@@ -133,6 +133,11 @@ public static class PacketInGamePurchasePlaceOrderPacketHandler
                 var dbItem = dbCharacter.Items.SingleOrDefault(i =>
                     i.Definition == clientItemDefinition.Id && i.Tint == orderDetailTint);
 
+                if (dbItem is null && dbCharacter.Items.Count >= ItemDefinitionHelper.MaxItems)
+                {
+                    return SendOrderResult(connection, packetInGamePurchasePlaceOrderResponse, InGamePurchaseOrderResult.OrderFailure);
+                }
+
                 if (dbItem is not null)
                 {
                     dbItem.Count += totalQuantity;

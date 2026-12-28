@@ -150,6 +150,15 @@ public static class CoinStoreSellToClientRequestPacketHandler
 
         var dbItem = dbQuery.Item;
 
+        if (dbItem is null && connection.Player.Items.Count >= ItemDefinitionHelper.MaxItems)
+        {
+            coinStoreTransactionCompletePacket.Result = CoinStoreTransactionResult.InvalidQuantity;
+
+            connection.SendTunneled(coinStoreTransactionCompletePacket);
+
+            return true;
+        }
+
         if (dbItem is not null)
         {
             dbItem.Tint = tint;
