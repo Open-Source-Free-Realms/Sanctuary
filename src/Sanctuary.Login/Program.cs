@@ -91,6 +91,7 @@ builder.ConfigureServices((hostBuilderContext, serviceCollection) =>
             Port = serverOptions.Port,
             ProtocolName = "LoginUdp_6",
             IncomingLogicalPacketMax = 1024 * 1024,
+            ReliableOverflowBytes = 32 * 1024 * 1024,
 #if !DEBUG
             DropConnectionOnError = true,
 #endif
