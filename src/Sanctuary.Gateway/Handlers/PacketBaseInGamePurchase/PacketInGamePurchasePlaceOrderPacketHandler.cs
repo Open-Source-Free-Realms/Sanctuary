@@ -72,6 +72,14 @@ public static class PacketInGamePurchasePlaceOrderPacketHandler
             return SendOrderResult(connection, packetInGamePurchasePlaceOrderResponse, InGamePurchaseOrderResult.OrderFailure);
         }
 
+        // Every new tint makes a new item, so only take tints that exist.
+        if (orderDetailTint != 0 && !_resourceManager.TintGroups.Values.Any(tints => tints.Contains(orderDetailTint))
+            && !appStoreBundleDefinition.Entries.Any(entry => _resourceManager.ClientItemDefinitions.TryGetValue(entry.MarketingItemId, out var entryDefinition) && entryDefinition.Icon.TintId == orderDetailTint))
+        {
+            _logger.LogWarning("User tried to buy an unknown tint. {guid} {bundle} {tint}", connection.Player.Guid, orderDetail.StoreBundleId, orderDetailTint);
+            return SendOrderResult(connection, packetInGamePurchasePlaceOrderResponse, InGamePurchaseOrderResult.OrderFailure);
+        }
+
         var cost = connection.Player.MembershipStatus == 0
             ? appStoreBundleDefinition.Price
             : appStoreBundleDefinition.MemberDiscount;

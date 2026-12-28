@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Linq;
 
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
@@ -45,7 +46,7 @@ public static class CoinStoreItemDefinitionsRequestPacketHandler
 
         List<ClientItemDefinition> clientItemDefinitions = [];
 
-        foreach (var itemDefinitionId in packet.ItemDefinitions)
+        foreach (var itemDefinitionId in packet.ItemDefinitions.Distinct())
         {
             if (!_resourceManager.ClientItemDefinitions.TryGetValue(itemDefinitionId, out var clientItemDefinition))
                 continue;
