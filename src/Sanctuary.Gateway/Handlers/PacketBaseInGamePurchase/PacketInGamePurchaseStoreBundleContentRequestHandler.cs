@@ -48,6 +48,9 @@ public static class PacketInGamePurchaseStoreBundleContentRequestHandler
             return true;
         }
 
+        if (!connection.Player.CoinStoreItemDefinitionLimiter.TryAcquire(Environment.TickCount64, Math.Max(1, itemDefinitionCount)))
+            return true;
+
         List<ClientItemDefinition> clientItemDefinitions = [];
 
         foreach (var request in packet.Requests)
