@@ -77,6 +77,7 @@ public static class ItemDefinitionHelper
     public static void SendItemDefinitions(Player player, IResourceManager resourceManager, IEnumerable<ClientItemDefinition> clientItemDefinitions)
     {
         var playerItemDefinitions = clientItemDefinitions
+            .DistinctBy(clientItemDefinition => clientItemDefinition.Id)
             .Select(clientItemDefinition => GetPlayerItemDefinition(player, resourceManager, clientItemDefinition))
             .ToList();
 
