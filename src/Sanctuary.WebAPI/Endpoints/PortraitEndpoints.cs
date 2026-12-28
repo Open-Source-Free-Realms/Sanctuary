@@ -16,6 +16,7 @@ using SixLabors.ImageSharp.Formats.Png;
 using SixLabors.ImageSharp.PixelFormats;
 
 using Sanctuary.Core.Helpers;
+using Sanctuary.Core.IO;
 
 namespace Sanctuary.WebAPI.Endpoints;
 
@@ -58,7 +59,7 @@ public static class PortraitEndpoints
         // ImageType is hardcoded in the client.
         if (imageType != "portrait")
         {
-            _logger.LogWarning("Invalid imageType: {ImageType}", imageType);
+            _logger.LogWarning("Invalid imageType: {ImageType}", PacketUtils.ToLogString(imageType));
 
             return Results.BadRequest("Invalid imageType.");
         }
