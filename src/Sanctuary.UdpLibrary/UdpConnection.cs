@@ -234,6 +234,10 @@ public class UdpConnection : PriorityQueueMember
     {
         lock (_guard)
         {
+            // already disconnected, don't run the callbacks again
+            if (Status == Status.Disconnected)
+                return;
+
             if (DisconnectReason == DisconnectReason.None)
                 DisconnectReason = reason;
 

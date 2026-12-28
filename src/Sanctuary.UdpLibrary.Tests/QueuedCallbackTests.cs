@@ -97,6 +97,24 @@ public sealed class QueuedCallbackTests
     }
 
     [TestMethod]
+    public void DisconnectedConnection_IsNotTerminatedOrGivenTimeAgain()
+    {
+        using var services = new ServiceCollection().BuildServiceProvider();
+        using var manager = new CallbackManager(services, false);
+        var connection = manager.CreateConnection();
+        connection.Disconnect();
+        connection.GetStats(out var before);
+
+        connection.Disconnect();
+        manager.SetPriority(connection, 0);
+        manager.GiveTime();
+
+        connection.GetStats(out var after);
+        Assert.AreEqual(1, connection.TerminatedCallbacks);
+        Assert.AreEqual(before.Iterations, after.Iterations);
+    }
+
+    [TestMethod]
     public void QueuedPackets_OwnTheirDataAndPreserveOrderAndLength()
     {
         using var services = new ServiceCollection().BuildServiceProvider();

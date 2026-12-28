@@ -859,6 +859,10 @@ public class UdpManager<TConnection> : IUdpManager, IDisposable where TConnectio
             if (stamp < MinimumScheduledStamp)
                 stamp = MinimumScheduledStamp;
 
+            // disconnected connections don't need processing time anymore
+            if (con.Status == Status.Disconnected)
+                return;
+
             PriorityQueue?.Add(con, stamp);
         }
     }
