@@ -29,6 +29,11 @@ public class GatewayServer : UdpManager<GatewayConnection>
         return true;
     }
 
+    public override void OnMaxConnectionsReached()
+    {
+        _logger.LogWarning("Server is full, ignoring new connections. It already has {limit} connections.", Params.MaxConnections);
+    }
+
     public override void OnConnectionLimitReached(IPAddress address)
     {
         _logger.LogWarning("Ignoring connections from {address}, it already has {limit} connections.", address, Params.MaxConnectionsPerAddress);
