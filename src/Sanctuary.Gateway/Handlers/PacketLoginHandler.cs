@@ -13,6 +13,7 @@ using Sanctuary.Game;
 using Sanctuary.Game.Helpers;
 using Sanctuary.Packet;
 using Sanctuary.Packet.Common.Attributes;
+using Sanctuary.UdpLibrary.Enumerations;
 
 namespace Sanctuary.Gateway.Handlers;
 
@@ -49,6 +50,10 @@ public static class PacketLoginHandler
         }
 
         _logger.LogTrace("Received {name} packet. ( {packet} )", nameof(PacketLogin), packetLogin);
+
+        // A login that was refused is already being disconnected.
+        if (connection.Status != Status.Connected)
+            return true;
 
         var packetLoginReply = new PacketLoginReply();
 

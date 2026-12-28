@@ -163,6 +163,19 @@ public class GatewayConnection : UdpConnection
         if (!reader.TryRead(out short opCode))
             return;
 
+        // Nothing but the login is accepted until the player is loaded.
+        if (Player is null && opCode != PacketLogin.OpCode)
+            return;
+
+        // Logging in twice would leave the first character behind in the zone.
+        if (Player is not null && opCode == PacketLogin.OpCode)
+        {
+            _logger.LogWarning("{connection} tried to log in twice.", this);
+
+            Disconnect();
+            return;
+        }
+
         bool handled;
 
         // The try-catch here only applies to release mode, where we don't want an unhandled
