@@ -66,6 +66,7 @@ builder.ConfigureServices((hostBuilderContext, serviceCollection) =>
 #if DEBUG
             NoDataTimeout = 0,
 #endif
+            MaxConnectionsPerAddress = serverOptions.MaxConnectionsPerAddress,
             KeepAliveDelay = 10000,
             ProtocolName = "LoginGateway",
             Port = serverOptions.LoginGatewayPort,
