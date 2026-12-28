@@ -14,6 +14,8 @@ namespace Sanctuary.Gateway.Handlers;
 [PacketHandler]
 public static class InventoryPacketItemActionBarAssignHandler
 {
+    private const int ItemActionBarSlotCount = 4;
+
     private static ILogger _logger = null!;
     private static IResourceManager _resourceManager = null!;
 
@@ -34,6 +36,9 @@ public static class InventoryPacketItemActionBarAssignHandler
         }
 
         _logger.LogTrace("Received {name} packet. ( {packet} )", nameof(InventoryPacketItemActionBarAssign), packet);
+
+        if (packet.Slot is < 0 or >= ItemActionBarSlotCount)
+            return true;
 
         var clientUpdatePacketUpdateActionBarSlot = new ClientUpdatePacketUpdateActionBarSlot
         {
