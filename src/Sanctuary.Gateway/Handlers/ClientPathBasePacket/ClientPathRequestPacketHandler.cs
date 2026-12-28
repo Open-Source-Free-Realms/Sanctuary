@@ -45,6 +45,9 @@ public static class ClientPathRequestPacketHandler
         if (clientPathRequestPacket.Guid != player.Guid || clientPathRequestPacket.Type is < 0 or > MaxRequestType)
             return true;
 
+        if (!clientPathRequestPacket.FromPosition.IsValidPosition() || !clientPathRequestPacket.ToPosition.IsValidPosition())
+            return true;
+
         // TODO: This is a temporary "hacky" fix for marshalling logic to the tick thread. This needs to be changed
         // to a proper marshalling system.
         player.Routines.SetRoutine($"ClientPath{clientPathRequestPacket.Type}", () =>

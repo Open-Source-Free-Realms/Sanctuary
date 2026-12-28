@@ -3,6 +3,7 @@
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
 
+using Sanctuary.Core.Extensions;
 using Sanctuary.Packet;
 using Sanctuary.Packet.Common.Attributes;
 
@@ -28,6 +29,9 @@ public static class PlayerUpdatePacketJumpHandler
         }
 
         // _logger.LogTrace("Received {name} packet. ( {packet} )", nameof(PlayerUpdatePacketJump), packet);
+
+        if (!packet.Position.IsValidPosition() || !packet.Rotation.IsValidRotation() || !float.IsFinite(packet.VerticalVelocity))
+            return true;
 
         if (!connection.Player.TryAcceptTeleportSequence(packet.TeleportSequence))
             return true;
