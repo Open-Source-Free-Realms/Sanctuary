@@ -221,6 +221,11 @@ public static class PacketInGamePurchasePlaceOrderPacketHandler
 
                 var totalQuantity = (int)totalQuantityValue;
 
+                if (totalQuantity > PetHelper.MaxPets - dbCharacter.Pets.Count)
+                {
+                    return SendOrderResult(connection, packetInGamePurchasePlaceOrderResponse, InGamePurchaseOrderResult.OrderFailure);
+                }
+
                 if (clientItemDefinition.MaxStackSize > 0
                     && dbCharacter.Pets.Count(pet => pet.Definition == clientItemDefinition.Id && (!appStoreBundleDefinition.IsTintable || pet.Tint == orderDetailTint))
                         + totalQuantity > clientItemDefinition.MaxStackSize)

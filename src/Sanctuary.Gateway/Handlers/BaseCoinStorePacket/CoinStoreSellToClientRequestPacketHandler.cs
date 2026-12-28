@@ -298,6 +298,13 @@ public static class CoinStoreSellToClientRequestPacketHandler
             return true;
         }
 
+        if (dbContext.Pets.Count(pet => pet.CharacterId == characterId) + coinStoreSellToClientRequestPacket.Quantity > PetHelper.MaxPets)
+        {
+            coinStoreTransactionCompletePacket.Result = CoinStoreTransactionResult.InvalidQuantity;
+            connection.SendTunneled(coinStoreTransactionCompletePacket);
+            return true;
+        }
+
         var lastPetId = dbContext.Pets.Where(pet => pet.CharacterId == characterId)
             .Max(pet => (int?)pet.Id) ?? 0;
 
