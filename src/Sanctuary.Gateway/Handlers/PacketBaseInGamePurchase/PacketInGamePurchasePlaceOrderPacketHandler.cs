@@ -133,6 +133,11 @@ public static class PacketInGamePurchasePlaceOrderPacketHandler
                 var dbItem = dbCharacter.Items.SingleOrDefault(i =>
                     i.Definition == clientItemDefinition.Id && i.Tint == orderDetailTint);
 
+                if (dbItem is null && dbCharacter.Items.Count >= ItemDefinitionHelper.MaxItems)
+                {
+                    return SendOrderResult(connection, packetInGamePurchasePlaceOrderResponse, InGamePurchaseOrderResult.OrderFailure);
+                }
+
                 if (dbItem is not null)
                 {
                     dbItem.Count += totalQuantity;
@@ -220,6 +225,11 @@ public static class PacketInGamePurchasePlaceOrderPacketHandler
                 }
 
                 var totalQuantity = (int)totalQuantityValue;
+
+                if (totalQuantity > PetHelper.MaxPets - dbCharacter.Pets.Count)
+                {
+                    return SendOrderResult(connection, packetInGamePurchasePlaceOrderResponse, InGamePurchaseOrderResult.OrderFailure);
+                }
 
                 if (clientItemDefinition.MaxStackSize > 0
                     && dbCharacter.Pets.Count(pet => pet.Definition == clientItemDefinition.Id && (!appStoreBundleDefinition.IsTintable || pet.Tint == orderDetailTint))

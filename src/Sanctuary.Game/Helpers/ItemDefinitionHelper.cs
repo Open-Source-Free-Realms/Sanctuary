@@ -22,6 +22,9 @@ public static class ItemDefinitionHelper
     public const int CustomizationItemType = 17;
     public const int MaxPurchaseQuantity = 100;
 
+    // How many different items a character can own; every one is loaded at login.
+    public const int MaxItems = 20_000;
+
     private const int NoPurchasesLeftMaxStackSize = 0;
     private const int NoTint = 0;
 

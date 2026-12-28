@@ -150,6 +150,15 @@ public static class CoinStoreSellToClientRequestPacketHandler
 
         var dbItem = dbQuery.Item;
 
+        if (dbItem is null && connection.Player.Items.Count >= ItemDefinitionHelper.MaxItems)
+        {
+            coinStoreTransactionCompletePacket.Result = CoinStoreTransactionResult.InvalidQuantity;
+
+            connection.SendTunneled(coinStoreTransactionCompletePacket);
+
+            return true;
+        }
+
         if (dbItem is not null)
         {
             dbItem.Tint = tint;
@@ -292,6 +301,13 @@ public static class CoinStoreSellToClientRequestPacketHandler
         if (clientItemDefinition.MaxStackSize > 0
             && dbContext.Pets.Count(pet => pet.CharacterId == characterId && pet.Definition == clientItemDefinition.Id && (!hasTintGroup || pet.Tint == tint))
                 + coinStoreSellToClientRequestPacket.Quantity > clientItemDefinition.MaxStackSize)
+        {
+            coinStoreTransactionCompletePacket.Result = CoinStoreTransactionResult.InvalidQuantity;
+            connection.SendTunneled(coinStoreTransactionCompletePacket);
+            return true;
+        }
+
+        if (dbContext.Pets.Count(pet => pet.CharacterId == characterId) + coinStoreSellToClientRequestPacket.Quantity > PetHelper.MaxPets)
         {
             coinStoreTransactionCompletePacket.Result = CoinStoreTransactionResult.InvalidQuantity;
             connection.SendTunneled(coinStoreTransactionCompletePacket);
