@@ -283,13 +283,23 @@ public class UdpConnection : PriorityQueueMember
         }
     }
 
-    // silent, since sending could fail again
     internal void DropAfterError()
     {
         lock (_guard)
         {
             if (Status == Status.Disconnected)
                 return;
+
+            // tell the other side, otherwise it keeps this connection and ignores new ones
+            try
+            {
+                if (Status != Status.Negotiating)
+                    SendTerminatePacket(ConnectCode, DisconnectReason.CorruptPacket);
+            }
+            catch (Exception)
+            {
+                // dropping it anyway
+            }
 
             SilentDisconnect = true;
             InternalDisconnect(0, DisconnectReason.CorruptPacket);

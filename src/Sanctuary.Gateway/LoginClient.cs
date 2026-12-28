@@ -20,6 +20,11 @@ public class LoginClient : UdpManager<LoginConnection>
         _logger = logger;
     }
 
+    public override void OnConnectionError(UdpConnection? udpConnection, Exception exception)
+    {
+        _logger.LogError(exception, "Dropping {connection} because of an error.", udpConnection);
+    }
+
     public void SendCharacterLogin(ulong id, ulong session)
     {
         foreach (var connection in Connections)

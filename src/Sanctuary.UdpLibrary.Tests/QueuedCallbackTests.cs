@@ -148,6 +148,21 @@ public sealed class QueuedCallbackTests
     }
 
     [TestMethod]
+    [DataRow(ManagerRole.ExternalServer, 1)]
+    [DataRow(ManagerRole.ExternalClient, 0)]
+    [DataRow(ManagerRole.InternalClient, 0)]
+    public void ClientRoles_DontAcceptConnections(ManagerRole role, int expected)
+    {
+        using var services = new ServiceCollection().BuildServiceProvider();
+        using var manager = new ConnectManager(services, 0);
+        manager.Params.AcceptConnections = new UdpParams(role).AcceptConnections;
+
+        manager.Connect(IPAddress.Loopback, 1);
+
+        Assert.AreEqual(expected, manager.Count);
+    }
+
+    [TestMethod]
     public void ConnectionLimitReached_IsReportedOncePerAddressEachMinute()
     {
         using var services = new ServiceCollection().BuildServiceProvider();
@@ -232,6 +247,11 @@ public sealed class QueuedCallbackTests
         Assert.AreEqual(Status.Connected, other.Status);
         Assert.HasCount(1, other.Packets);
         Assert.HasCount(1, manager.Errors);
+
+        // The other side is told, otherwise it keeps the old connection and ignores new ones.
+        Assert.HasCount(1, driver.Sent);
+        Assert.AreEqual(failing.SocketAddress, driver.Sent[0].To);
+        CollectionAssert.AreEqual(new byte[] { 0, 5 }, driver.Sent[0].Data[..2]);
     }
 
     [TestMethod]
@@ -384,6 +404,7 @@ public sealed class QueuedCallbackTests
     {
         public long Elapsed { get; set; }
         public Queue<(SocketAddress From, byte[] Data)> Incoming { get; } = [];
+        public List<(SocketAddress To, byte[] Data)> Sent { get; } = [];
 
         public bool SocketOpen(int port, int incomingBufferSize, int outgoingBufferSize, string? bindIpAddress) => true;
         public void SocketClose() { }
@@ -398,7 +419,7 @@ public sealed class QueuedCallbackTests
             return packet.Data.Length;
         }
 
-        public bool SocketSend(ReadOnlySpan<byte> data, SocketAddress socketAddress) => true;
+        public bool SocketSend(ReadOnlySpan<byte> data, SocketAddress socketAddress) { Sent.Add((socketAddress, data.ToArray())); return true; }
         public void SocketSendPortAlive(ReadOnlySpan<byte> data, SocketAddress socketAddress) { }
         public bool SocketGetLocalIp(out IPAddress ipAddress) { ipAddress = IPAddress.Loopback; return true; }
         public int SocketGetLocalPort() => 12345;
