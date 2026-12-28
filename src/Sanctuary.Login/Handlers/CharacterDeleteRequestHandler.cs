@@ -7,6 +7,7 @@ using Microsoft.Extensions.Logging;
 
 using Sanctuary.Core.Helpers;
 using Sanctuary.Database;
+using Sanctuary.Game.Helpers;
 using Sanctuary.Packet;
 using Sanctuary.Packet.Common;
 using Sanctuary.Packet.Common.Attributes;
@@ -54,6 +55,17 @@ public static class CharacterDeleteRequestHandler
 
         if (character is null)
         {
+            characterDeleteReply.Status = 2;
+
+            connection.Send(characterDeleteReply);
+
+            return true;
+        }
+
+        if (CharacterHelper.IsTooLarge(dbContext, character.Id))
+        {
+            _logger.LogError("Can't delete character {name} ({id}), it has too many pets or items.", character.FullName, character.Id);
+
             characterDeleteReply.Status = 2;
 
             connection.Send(characterDeleteReply);
