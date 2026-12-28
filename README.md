@@ -228,7 +228,7 @@ The defaults are meant for development, so change the starting currency, unlocks
 | `Port` | `20260` | Port players connect to |
 | `UseCompression` | `true` | Compresses packets |
 | `MaxConnectionsPerAddress` | `10` | How many connections one IP address can have at once; `0` for no limit. Raise it if a proxy or Docker network makes all players share one address |
-| `MaxServerTimeSeconds` | `5` | How many seconds of server time one player can use at once before being disconnected; `0` for no limit. Raise it if normal players get disconnected on a slow server |
+| `MaxServerTimeSeconds` | `3` | How many seconds of server time one player can use at once before being disconnected; `0` for no limit. Raise it if normal players get disconnected on a slow server |
 | `Environment` | `live` | Environment name sent to the client |
 | `ClientVersion` | `1.910.1.530630` | Client version the server expects |
 | `ServerAddress` | `127.0.0.1:20260` | Address given to clients; use your public address for a public server |
