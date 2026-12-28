@@ -650,12 +650,12 @@ public class GatewayConnection : UdpConnection
             rotation = Player.StartingZoneRotation;
         }
 
-        dbCharacter.PositionX = float.IsNaN(position.X) ? null : position.X;
-        dbCharacter.PositionY = float.IsNaN(position.Y) ? null : position.Y;
-        dbCharacter.PositionZ = float.IsNaN(position.Z) ? null : position.Z;
+        dbCharacter.PositionX = float.IsFinite(position.X) ? position.X : null;
+        dbCharacter.PositionY = float.IsFinite(position.Y) ? position.Y : null;
+        dbCharacter.PositionZ = float.IsFinite(position.Z) ? position.Z : null;
 
-        dbCharacter.RotationX = float.IsNaN(rotation.X) ? null : rotation.X;
-        dbCharacter.RotationZ = float.IsNaN(rotation.Z) ? null : rotation.Z;
+        dbCharacter.RotationX = float.IsFinite(rotation.X) ? rotation.X : null;
+        dbCharacter.RotationZ = float.IsFinite(rotation.Z) ? rotation.Z : null;
 
         dbCharacter.ActiveProfileId = Player.ActiveProfileId;
 
