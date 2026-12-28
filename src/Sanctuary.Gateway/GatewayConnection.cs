@@ -1,9 +1,11 @@
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Linq;
 using System.Net;
 using System.Numerics;
 using System.Text;
+using System.Threading;
 using System.Threading.Tasks;
 
 using Microsoft.EntityFrameworkCore;
@@ -31,6 +33,14 @@ namespace Sanctuary.Gateway;
 
 public class GatewayConnection : UdpConnection
 {
+    // The share of real time a connection gets back after using server time.
+    private const double ServerTimeRecovery = 0.05;
+
+    // One packet never counts for more than this, so a slow database can't disconnect normal players.
+    private static readonly TimeSpan MaxPacketTime = TimeSpan.FromMilliseconds(50);
+
+    private const int MaxQueuedWork = 500;
+
     private readonly ILogger _logger;
     private readonly LoginClient _loginClient;
     private ulong _loginSession;
@@ -43,6 +53,11 @@ public class GatewayConnection : UdpConnection
 
     private readonly object _workLock = new();
     private Task _workTail = Task.CompletedTask;
+    private int _queuedWork;
+
+    private TimeSpan _usedServerTime;
+    private long _serverTimeUpdatedAt = Stopwatch.GetTimestamp();
+    private bool _isOverLimit;
 
     private bool _zoneAreasReloaded;
 
@@ -136,6 +151,13 @@ public class GatewayConnection : UdpConnection
 
     public void QueueWork(Action work)
     {
+        if (Interlocked.Increment(ref _queuedWork) > MaxQueuedWork)
+        {
+            Interlocked.Decrement(ref _queuedWork);
+            DisconnectOverLimit("queued work");
+            return;
+        }
+
         lock (_workLock)
         {
             _workTail = _workTail.ContinueWith(_ =>
@@ -148,11 +170,57 @@ public class GatewayConnection : UdpConnection
                 {
                     _logger.LogError(ex, "{connection} queued work failed.", this);
                 }
+                finally
+                {
+                    Interlocked.Decrement(ref _queuedWork);
+                }
             }, TaskScheduler.Default);
         }
     }
 
     public override void OnRoutePacket(Span<byte> data)
+    {
+        // Packets that were already waiting when it was disconnected.
+        if (_isOverLimit)
+            return;
+
+        var startedAt = Stopwatch.GetTimestamp();
+
+        RoutePacket(data);
+
+        UseServerTime(startedAt);
+    }
+
+    // Every player shares one thread, so a client that keeps it busy would freeze the server for everyone.
+    private void UseServerTime(long startedAt)
+    {
+        if (_options.MaxServerTimeSeconds == 0)
+            return;
+
+        var packetTime = Stopwatch.GetElapsedTime(startedAt);
+
+        _usedServerTime -= Stopwatch.GetElapsedTime(_serverTimeUpdatedAt, startedAt) * ServerTimeRecovery;
+        _serverTimeUpdatedAt = startedAt;
+
+        if (_usedServerTime < TimeSpan.Zero)
+            _usedServerTime = TimeSpan.Zero;
+
+        _usedServerTime += packetTime < MaxPacketTime ? packetTime : MaxPacketTime;
+
+        if (_usedServerTime > TimeSpan.FromSeconds(_options.MaxServerTimeSeconds))
+            DisconnectOverLimit("server time");
+    }
+
+    private void DisconnectOverLimit(string limit)
+    {
+        _isOverLimit = true;
+
+        _logger.LogWarning("{connection} used too much {limit}; disconnecting it. ( Name: {name} )", this, limit, Player?.Name.FullName);
+
+        Disconnect();
+    }
+
+    private void RoutePacket(Span<byte> data)
     {
         if ((!_useEncryption || !_cipher.Decrypt(data, out var finalLength))
             && (_useEncryption || !PacketUtils.UnwrapPacket(data, out finalLength, _cipher)))
