@@ -739,6 +739,7 @@ public abstract class BaseZone : IZone, IDisposable
             spawnedNpc.Tilt = new Vector4(heading, pitch, roll, 0f);
 
         spawnedNpc.UpdatePosition(position, rotation);
+        spawnedNpc.Home = new NpcHome(position, rotation);
 
         if (_resourceManager.NpcMovements.TryGetForNpc(definition.Id, definition.ModelFileName, out var npcMovementDefinition))
             spawnedNpc.MovementController = new NpcMovementController(spawnedNpc, npcMovementDefinition);
