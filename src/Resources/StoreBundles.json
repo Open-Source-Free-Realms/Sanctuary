@@ -133688,5 +133688,65 @@
         "SkuId":  1,
         "MemberDiscount":  1,
         "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Thundercats Poster",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7496"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950292,
+                            "MarketingItemId":  950292
+                        }
+                    ],
+        "Id":  950241,
+        "NameId":  435935,
+        "DescriptionId":  435938,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  120,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Toxic Barrel",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8578"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950293,
+                            "MarketingItemId":  950293
+                        }
+                    ],
+        "Id":  950242,
+        "NameId":  5102546,
+        "DescriptionId":  1114,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  120,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
     }
 ]

@@ -1468707,5 +1468707,42 @@
     "CategoryId": 53,
     "ForceDisablePreview": true,
     "IsTintable": true
+  },
+  {
+    "Comment": "Thundercats Poster",
+    "Id": 950292,
+    "Type": 29,
+    "NameId": 435935,
+    "DescriptionId": 435938,
+    "Icon": {
+      "Id": 7496
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "MemberDiscount": 10,
+    "ModelName": "hsg_painting_thundercats_01.adr",
+    "CategoryId": 52,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Toxic Barrel",
+    "Id": 950293,
+    "Type": 29,
+    "NameId": 5102546,
+    "DescriptionId": 1114,
+    "Icon": {
+      "Id": 8578
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "toxic-ooze",
+    "MemberDiscount": 10,
+    "ModelName": "mkt_toxic_barrel_01.adr",
+    "CategoryId": 52,
+    "NoSale": true,
+    "Rarity": 3
   }
 ]
