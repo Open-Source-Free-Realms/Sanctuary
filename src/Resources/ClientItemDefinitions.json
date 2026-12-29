@@ -1457389,5 +1457389,4176 @@
     "PowerRating": 5,
     "CompositeEffectId": 5701,
     "IsTintable": true
+  },
+  {
+    "Comment": "Freewheelers Lamp",
+    "Id": 38803,
+    "Type": 29,
+    "NameId": 33916,
+    "DescriptionId": 33917,
+    "Icon": {
+      "Id": 7996,
+      "TintId": 237
+    },
+    "Cost": 50,
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "lamp-biker-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_floor_lamp_biker_01.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Brick Floor",
+    "Id": 35791,
+    "Type": 29,
+    "NameId": 148393,
+    "DescriptionId": 13202,
+    "Icon": {
+      "Id": 7093,
+      "TintId": 227
+    },
+    "Cost": 20,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-brick-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_floor_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Cobblestone Floor",
+    "Id": 35792,
+    "Type": 29,
+    "NameId": 148394,
+    "DescriptionId": 13203,
+    "Icon": {
+      "Id": 7094,
+      "TintId": 261
+    },
+    "Cost": 20,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-cobblestone-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_floor_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Toy Floor",
+    "Id": 35793,
+    "Type": 29,
+    "NameId": 148395,
+    "DescriptionId": 13204,
+    "Icon": {
+      "Id": 7095,
+      "TintId": 249
+    },
+    "Cost": 20,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-colors-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_floor_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Marble Floor",
+    "Id": 35794,
+    "Type": 29,
+    "NameId": 148396,
+    "DescriptionId": 13205,
+    "Icon": {
+      "Id": 7096,
+      "TintId": 237
+    },
+    "Cost": 20,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-marble-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_floor_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Wood Floor",
+    "Id": 35795,
+    "Type": 29,
+    "NameId": 148397,
+    "DescriptionId": 13206,
+    "Icon": {
+      "Id": 7097,
+      "TintId": 234
+    },
+    "Cost": 20,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-wood-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_floor_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Brick Pillar",
+    "Id": 35796,
+    "Type": 29,
+    "NameId": 148398,
+    "DescriptionId": 13207,
+    "Icon": {
+      "Id": 7098,
+      "TintId": 227
+    },
+    "Cost": 10,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-brick-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_pilar_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Cobblestone Pillar",
+    "Id": 35797,
+    "Type": 29,
+    "NameId": 148399,
+    "DescriptionId": 13208,
+    "Icon": {
+      "Id": 7099,
+      "TintId": 261
+    },
+    "Cost": 10,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-cobblestone-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_pilar_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Toy Pillar",
+    "Id": 35798,
+    "Type": 29,
+    "NameId": 148400,
+    "DescriptionId": 13209,
+    "Icon": {
+      "Id": 7100,
+      "TintId": 249
+    },
+    "Cost": 10,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-colors-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_pilar_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Marble Pillar",
+    "Id": 35799,
+    "Type": 29,
+    "NameId": 148401,
+    "DescriptionId": 13210,
+    "Icon": {
+      "Id": 7101,
+      "TintId": 237
+    },
+    "Cost": 10,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-marble-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_pilar_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Wood Pillar",
+    "Id": 35800,
+    "Type": 29,
+    "NameId": 148402,
+    "DescriptionId": 13211,
+    "Icon": {
+      "Id": 7102,
+      "TintId": 234
+    },
+    "Cost": 10,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-wood-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_pilar_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Brick Wall",
+    "Id": 35801,
+    "Type": 29,
+    "NameId": 148403,
+    "DescriptionId": 13212,
+    "Icon": {
+      "Id": 7103,
+      "TintId": 227
+    },
+    "Cost": 20,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-brick-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_wall_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Cobblestone Wall",
+    "Id": 35802,
+    "Type": 29,
+    "NameId": 148404,
+    "DescriptionId": 13213,
+    "Icon": {
+      "Id": 7104,
+      "TintId": 261
+    },
+    "Cost": 20,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-cobblestone-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_wall_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Toy Wall",
+    "Id": 35803,
+    "Type": 29,
+    "NameId": 148405,
+    "DescriptionId": 13214,
+    "Icon": {
+      "Id": 7105,
+      "TintId": 249
+    },
+    "Cost": 20,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-colors-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_wall_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Marble Wall",
+    "Id": 35804,
+    "Type": 29,
+    "NameId": 148406,
+    "DescriptionId": 13215,
+    "Icon": {
+      "Id": 7106,
+      "TintId": 237
+    },
+    "Cost": 20,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-marble-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_wall_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Wood Wall",
+    "Id": 35805,
+    "Type": 29,
+    "NameId": 148407,
+    "DescriptionId": 13216,
+    "Icon": {
+      "Id": 7107,
+      "TintId": 234
+    },
+    "Cost": 20,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-wood-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_wall_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Brick Ramp",
+    "Id": 35806,
+    "Type": 29,
+    "NameId": 148409,
+    "DescriptionId": 13217,
+    "Icon": {
+      "Id": 7108,
+      "TintId": 227
+    },
+    "Cost": 10,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-brick-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_ramp_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Cobblestone Ramp",
+    "Id": 35807,
+    "Type": 29,
+    "NameId": 148410,
+    "DescriptionId": 13218,
+    "Icon": {
+      "Id": 7109,
+      "TintId": 261
+    },
+    "Cost": 10,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-cobblestone-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_ramp_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Toy Ramp",
+    "Id": 35808,
+    "Type": 29,
+    "NameId": 148411,
+    "DescriptionId": 13219,
+    "Icon": {
+      "Id": 7110,
+      "TintId": 249
+    },
+    "Cost": 10,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-colors-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_ramp_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Marble Ramp",
+    "Id": 35809,
+    "Type": 29,
+    "NameId": 148412,
+    "DescriptionId": 13220,
+    "Icon": {
+      "Id": 7111,
+      "TintId": 237
+    },
+    "Cost": 10,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-marble-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_ramp_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Wood Ramp",
+    "Id": 35810,
+    "Type": 29,
+    "NameId": 148413,
+    "DescriptionId": 13221,
+    "Icon": {
+      "Id": 7112,
+      "TintId": 234
+    },
+    "Cost": 10,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-wood-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_ramp_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Brick Small Floor",
+    "Id": 35811,
+    "Type": 29,
+    "NameId": 148414,
+    "DescriptionId": 13222,
+    "Icon": {
+      "Id": 7113,
+      "TintId": 227
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-brick-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_floor_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Cobblestone Small Floor",
+    "Id": 35812,
+    "Type": 29,
+    "NameId": 148415,
+    "DescriptionId": 13223,
+    "Icon": {
+      "Id": 7114,
+      "TintId": 261
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-cobblestone-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_floor_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Toy Small Floor",
+    "Id": 35813,
+    "Type": 29,
+    "NameId": 148416,
+    "DescriptionId": 13224,
+    "Icon": {
+      "Id": 7115,
+      "TintId": 249
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-colors-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_floor_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Marble Small Floor",
+    "Id": 35814,
+    "Type": 29,
+    "NameId": 148417,
+    "DescriptionId": 13225,
+    "Icon": {
+      "Id": 7116,
+      "TintId": 237
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-marble-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_floor_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Wood Small Floor",
+    "Id": 35815,
+    "Type": 29,
+    "NameId": 148418,
+    "DescriptionId": 13226,
+    "Icon": {
+      "Id": 7117,
+      "TintId": 234
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-wood-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_floor_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Brick Small Pillar",
+    "Id": 35816,
+    "Type": 29,
+    "NameId": 148419,
+    "DescriptionId": 13227,
+    "Icon": {
+      "Id": 7118,
+      "TintId": 227
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-brick-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_pilar_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Cobblestone Small Pillar",
+    "Id": 35817,
+    "Type": 29,
+    "NameId": 148420,
+    "DescriptionId": 13228,
+    "Icon": {
+      "Id": 7119,
+      "TintId": 261
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-cobblestone-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_pilar_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Toy Small Pillar",
+    "Id": 35818,
+    "Type": 29,
+    "NameId": 148421,
+    "DescriptionId": 13229,
+    "Icon": {
+      "Id": 7120,
+      "TintId": 249
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-colors-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_pilar_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Marble Small Pillar",
+    "Id": 35819,
+    "Type": 29,
+    "NameId": 148422,
+    "DescriptionId": 13230,
+    "Icon": {
+      "Id": 7121,
+      "TintId": 237
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-marble-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_pilar_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Wood Small Pillar",
+    "Id": 35820,
+    "Type": 29,
+    "NameId": 148423,
+    "DescriptionId": 13231,
+    "Icon": {
+      "Id": 7122,
+      "TintId": 234
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-wood-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_pilar_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Brick Small Wall",
+    "Id": 35821,
+    "Type": 29,
+    "NameId": 148424,
+    "DescriptionId": 13232,
+    "Icon": {
+      "Id": 7123,
+      "TintId": 227
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-brick-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_wall_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Cobblestone Small Wall",
+    "Id": 35822,
+    "Type": 29,
+    "NameId": 148425,
+    "DescriptionId": 13233,
+    "Icon": {
+      "Id": 7124,
+      "TintId": 261
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-cobblestone-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_wall_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Toy Small Wall",
+    "Id": 35823,
+    "Type": 29,
+    "NameId": 148426,
+    "DescriptionId": 13234,
+    "Icon": {
+      "Id": 7125,
+      "TintId": 249
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-colors-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_wall_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Marble Small Wall",
+    "Id": 35824,
+    "Type": 29,
+    "NameId": 148427,
+    "DescriptionId": 13235,
+    "Icon": {
+      "Id": 7126,
+      "TintId": 237
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-marble-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_wall_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Wood Small Wall",
+    "Id": 35825,
+    "Type": 29,
+    "NameId": 148428,
+    "DescriptionId": 13236,
+    "Icon": {
+      "Id": 7127,
+      "TintId": 234
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-wood-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_wall_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Brick Cube",
+    "Id": 35826,
+    "Type": 29,
+    "NameId": 148429,
+    "DescriptionId": 13237,
+    "Icon": {
+      "Id": 7128,
+      "TintId": 227
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-brick-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_square_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Cobblestone Cube",
+    "Id": 35827,
+    "Type": 29,
+    "NameId": 148430,
+    "DescriptionId": 13238,
+    "Icon": {
+      "Id": 7129,
+      "TintId": 261
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-cobblestone-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_square_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Toy Cube",
+    "Id": 35828,
+    "Type": 29,
+    "NameId": 148431,
+    "DescriptionId": 13239,
+    "Icon": {
+      "Id": 7130,
+      "TintId": 249
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-colors-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_square_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Marble Cube",
+    "Id": 35829,
+    "Type": 29,
+    "NameId": 148432,
+    "DescriptionId": 13240,
+    "Icon": {
+      "Id": 7131,
+      "TintId": 237
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-marble-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_square_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Wood Cube",
+    "Id": 35830,
+    "Type": 29,
+    "NameId": 148433,
+    "DescriptionId": 13241,
+    "Icon": {
+      "Id": 7132,
+      "TintId": 234
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-wood-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_square_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Brick Wedge",
+    "Id": 35831,
+    "Type": 29,
+    "NameId": 148449,
+    "DescriptionId": 13242,
+    "Icon": {
+      "Id": 7133,
+      "TintId": 227
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-brick-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wedge_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Cobblestone Wedge",
+    "Id": 35832,
+    "Type": 29,
+    "NameId": 148450,
+    "DescriptionId": 13243,
+    "Icon": {
+      "Id": 7134,
+      "TintId": 261
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-cobblestone-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wedge_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Toy Wedge",
+    "Id": 35833,
+    "Type": 29,
+    "NameId": 148451,
+    "DescriptionId": 13244,
+    "Icon": {
+      "Id": 7135,
+      "TintId": 249
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-colors-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wedge_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Marble Wedge",
+    "Id": 35834,
+    "Type": 29,
+    "NameId": 148452,
+    "DescriptionId": 13245,
+    "Icon": {
+      "Id": 7136,
+      "TintId": 237
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-marble-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wedge_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Wood Wedge",
+    "Id": 35835,
+    "Type": 29,
+    "NameId": 148453,
+    "DescriptionId": 13246,
+    "Icon": {
+      "Id": 7137,
+      "TintId": 234
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "block-wood-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wedge_block_v2_01.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Brick Large Floor",
+    "Id": 36369,
+    "Type": 29,
+    "NameId": 30769,
+    "DescriptionId": 30770,
+    "Icon": {
+      "Id": 8096,
+      "TintId": 227
+    },
+    "Cost": 100,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "brick",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_floor_9x9.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Cobblestone Large Floor",
+    "Id": 36370,
+    "Type": 29,
+    "NameId": 30773,
+    "DescriptionId": 30774,
+    "Icon": {
+      "Id": 8097,
+      "TintId": 261
+    },
+    "Cost": 100,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "cobblestone",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_floor_9x9.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Toy Large Floor",
+    "Id": 36371,
+    "Type": 29,
+    "NameId": 30777,
+    "DescriptionId": 30778,
+    "Icon": {
+      "Id": 8098,
+      "TintId": 249
+    },
+    "Cost": 100,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "colors",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_floor_9x9.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Marble Large Floor",
+    "Id": 36372,
+    "Type": 29,
+    "NameId": 30781,
+    "DescriptionId": 30782,
+    "Icon": {
+      "Id": 8099,
+      "TintId": 237
+    },
+    "Cost": 100,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "marble",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_floor_9x9.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Wood Large Floor",
+    "Id": 36373,
+    "Type": 29,
+    "NameId": 30785,
+    "DescriptionId": 30786,
+    "Icon": {
+      "Id": 8100,
+      "TintId": 234
+    },
+    "Cost": 100,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "wood",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_floor_9x9.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Brick Wood-Frame Door",
+    "Id": 36374,
+    "Type": 29,
+    "NameId": 30789,
+    "DescriptionId": 30790,
+    "Icon": {
+      "Id": 8101,
+      "TintId": 227
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "brick-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_singledoor_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Cobblestone Wood-Frame Door",
+    "Id": 36375,
+    "Type": 29,
+    "NameId": 30793,
+    "DescriptionId": 30794,
+    "Icon": {
+      "Id": 8102,
+      "TintId": 261
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "cobblestone-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_singledoor_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Toy Wood-Frame Door",
+    "Id": 36376,
+    "Type": 29,
+    "NameId": 30797,
+    "DescriptionId": 30798,
+    "Icon": {
+      "Id": 8103,
+      "TintId": 249
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "colors-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_singledoor_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Marble Wood-Frame Door",
+    "Id": 36377,
+    "Type": 29,
+    "NameId": 30801,
+    "DescriptionId": 30802,
+    "Icon": {
+      "Id": 8104,
+      "TintId": 237
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "marble-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_singledoor_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Wood Wood-Frame Door",
+    "Id": 36378,
+    "Type": 29,
+    "NameId": 30805,
+    "DescriptionId": 30806,
+    "Icon": {
+      "Id": 8105,
+      "TintId": 234
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "wood-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_singledoor_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Brick Wood-Frame Double Doors",
+    "Id": 36379,
+    "Type": 29,
+    "NameId": 30809,
+    "DescriptionId": 30810,
+    "Icon": {
+      "Id": 8091,
+      "TintId": 227
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "brick-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_doubledoor_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Cobblestone Wood-Frame Double Doors",
+    "Id": 36380,
+    "Type": 29,
+    "NameId": 30813,
+    "DescriptionId": 30814,
+    "Icon": {
+      "Id": 8092,
+      "TintId": 261
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "cobblestone-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_doubledoor_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Toy Wood-Frame Double Doors",
+    "Id": 36381,
+    "Type": 29,
+    "NameId": 30817,
+    "DescriptionId": 30818,
+    "Icon": {
+      "Id": 8093,
+      "TintId": 249
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "colors-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_doubledoor_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Marble Wood-Frame Double Doors",
+    "Id": 36382,
+    "Type": 29,
+    "NameId": 30821,
+    "DescriptionId": 30822,
+    "Icon": {
+      "Id": 8094,
+      "TintId": 237
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "marble-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_doubledoor_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Wood Wood-Frame Double Doors",
+    "Id": 36383,
+    "Type": 29,
+    "NameId": 30825,
+    "DescriptionId": 30826,
+    "Icon": {
+      "Id": 8095,
+      "TintId": 234
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "wood-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_doubledoor_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Brick Wide Wall",
+    "Id": 36384,
+    "Type": 29,
+    "NameId": 30829,
+    "DescriptionId": 30830,
+    "Icon": {
+      "Id": 8111,
+      "TintId": 227
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "brick",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wall_3x9.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Cobblestone Wide Wall",
+    "Id": 36385,
+    "Type": 29,
+    "NameId": 30833,
+    "DescriptionId": 30834,
+    "Icon": {
+      "Id": 8112,
+      "TintId": 261
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "cobblestone",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wall_3x9.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Toy Wide Wall",
+    "Id": 36386,
+    "Type": 29,
+    "NameId": 30837,
+    "DescriptionId": 30838,
+    "Icon": {
+      "Id": 8113,
+      "TintId": 249
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "colors",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wall_3x9.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Marble Wide Wall",
+    "Id": 36387,
+    "Type": 29,
+    "NameId": 30841,
+    "DescriptionId": 30842,
+    "Icon": {
+      "Id": 8114,
+      "TintId": 237
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "marble",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wall_3x9.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Wood Wide Wall",
+    "Id": 36388,
+    "Type": 29,
+    "NameId": 30845,
+    "DescriptionId": 30846,
+    "Icon": {
+      "Id": 8115,
+      "TintId": 234
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "wood",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wall_3x9.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Brick Tall Wall",
+    "Id": 36389,
+    "Type": 29,
+    "NameId": 30849,
+    "DescriptionId": 30850,
+    "Icon": {
+      "Id": 8116,
+      "TintId": 227
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "brick",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wall_9x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Cobblestone Tall Wall",
+    "Id": 36390,
+    "Type": 29,
+    "NameId": 30853,
+    "DescriptionId": 30854,
+    "Icon": {
+      "Id": 8117,
+      "TintId": 261
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "cobblestone",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wall_9x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Toy Tall Wall",
+    "Id": 36391,
+    "Type": 29,
+    "NameId": 30857,
+    "DescriptionId": 30858,
+    "Icon": {
+      "Id": 8118,
+      "TintId": 249
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "colors",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wall_9x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Marble Tall Wall",
+    "Id": 36392,
+    "Type": 29,
+    "NameId": 30861,
+    "DescriptionId": 30862,
+    "Icon": {
+      "Id": 8119,
+      "TintId": 237
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "marble",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wall_9x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Wood Tall Wall",
+    "Id": 36393,
+    "Type": 29,
+    "NameId": 30865,
+    "DescriptionId": 30866,
+    "Icon": {
+      "Id": 8120,
+      "TintId": 234
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "wood",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wall_9x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Brick Wood-Frame Square Window",
+    "Id": 36394,
+    "Type": 29,
+    "NameId": 30869,
+    "DescriptionId": 30870,
+    "Icon": {
+      "Id": 8106,
+      "TintId": 227
+    },
+    "Cost": 40,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "brick-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_squarewindow_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Cobblestone Wood-Frame Square Window",
+    "Id": 36395,
+    "Type": 29,
+    "NameId": 30873,
+    "DescriptionId": 30874,
+    "Icon": {
+      "Id": 8107,
+      "TintId": 261
+    },
+    "Cost": 40,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "cobblestone-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_squarewindow_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Toy Wood-Frame Square Window",
+    "Id": 36396,
+    "Type": 29,
+    "NameId": 30877,
+    "DescriptionId": 30878,
+    "Icon": {
+      "Id": 8108,
+      "TintId": 249
+    },
+    "Cost": 40,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "colors-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_squarewindow_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Marble Wood-Frame Square Window",
+    "Id": 36397,
+    "Type": 29,
+    "NameId": 30881,
+    "DescriptionId": 30882,
+    "Icon": {
+      "Id": 8109,
+      "TintId": 237
+    },
+    "Cost": 40,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "marble-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_squarewindow_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Wood Wood-Frame Square Window",
+    "Id": 36398,
+    "Type": 29,
+    "NameId": 30885,
+    "DescriptionId": 30886,
+    "Icon": {
+      "Id": 8110,
+      "TintId": 234
+    },
+    "Cost": 40,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "wood-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_squarewindow_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Brick Wood-Frame Circle Window",
+    "Id": 36399,
+    "Type": 29,
+    "NameId": 30889,
+    "DescriptionId": 30890,
+    "Icon": {
+      "Id": 8086,
+      "TintId": 227
+    },
+    "Cost": 40,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "brick-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_circlewindow_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Cobblestone Wood-Frame Circle Window",
+    "Id": 36400,
+    "Type": 29,
+    "NameId": 30893,
+    "DescriptionId": 30894,
+    "Icon": {
+      "Id": 8087,
+      "TintId": 261
+    },
+    "Cost": 40,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "cobblestone-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_circlewindow_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Toy Wood-Frame Circle Window",
+    "Id": 36401,
+    "Type": 29,
+    "NameId": 30897,
+    "DescriptionId": 30898,
+    "Icon": {
+      "Id": 8088,
+      "TintId": 249
+    },
+    "Cost": 40,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "colors-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_circlewindow_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Marble Wood-Frame Circle Window",
+    "Id": 36402,
+    "Type": 29,
+    "NameId": 30901,
+    "DescriptionId": 30902,
+    "Icon": {
+      "Id": 8089,
+      "TintId": 237
+    },
+    "Cost": 40,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "marble-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_circlewindow_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Wood Wood-Frame Circle Window",
+    "Id": 36403,
+    "Type": 29,
+    "NameId": 30905,
+    "DescriptionId": 30906,
+    "Icon": {
+      "Id": 8090,
+      "TintId": 234
+    },
+    "Cost": 40,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "wood-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_circlewindow_3x3.adr",
+    "CategoryId": 4,
+    "IsTintable": true,
+    "NoTrade": true,
+    "NoSale": true
+  },
+  {
+    "Comment": "Love Struck Armoire",
+    "Id": 950117,
+    "Type": 29,
+    "NameId": 3544,
+    "DescriptionId": 3545,
+    "Icon": {
+      "Id": 7735
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-heartsarmoire-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_valentines_armoire_01.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Love Struck Bed",
+    "Id": 950118,
+    "Type": 29,
+    "NameId": 3546,
+    "DescriptionId": 3547,
+    "Icon": {
+      "Id": 7737
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "bed-valentines-heart-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_valentines_bed_01.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Love Struck Coffee Table",
+    "Id": 950119,
+    "Type": 29,
+    "NameId": 3548,
+    "DescriptionId": 3549,
+    "Icon": {
+      "Id": 7744
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "table-valentines-heart-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_valentines_table_01.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Love Struck Floor Lamp",
+    "Id": 950120,
+    "Type": 29,
+    "NameId": 3550,
+    "DescriptionId": 3551,
+    "Icon": {
+      "Id": 7727
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-heartslamp-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_valentines_lamp_01.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Love Struck Loveseat",
+    "Id": 950121,
+    "Type": 29,
+    "NameId": 3552,
+    "DescriptionId": 3553,
+    "Icon": {
+      "Id": 7741
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-heartsloveseat-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_valentines_loveseat_01.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Love Struck Wall Lamp",
+    "Id": 950122,
+    "Type": 29,
+    "NameId": 3556,
+    "DescriptionId": 3557,
+    "Icon": {
+      "Id": 7728
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-heartssconces-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_valentines_sconces_01.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Stone Hearted Armoire",
+    "Id": 950123,
+    "Type": 29,
+    "NameId": 3558,
+    "DescriptionId": 3559,
+    "Icon": {
+      "Id": 7736
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-heartsemoarmoire-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_valentines_armoire_02.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Stone Hearted Bed",
+    "Id": 950124,
+    "Type": 29,
+    "NameId": 3560,
+    "DescriptionId": 3561,
+    "Icon": {
+      "Id": 7738
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "bed-valentines-noheart-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_valentines_bed_01.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Stone Hearted Coffee Table",
+    "Id": 950125,
+    "Type": 29,
+    "NameId": 3562,
+    "DescriptionId": 3563,
+    "Icon": {
+      "Id": 7745
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "table-valentines-noheart-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_valentines_table_01.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Stone Hearted Floor Lamp",
+    "Id": 950126,
+    "Type": 29,
+    "NameId": 3564,
+    "DescriptionId": 3565,
+    "Icon": {
+      "Id": 7740
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-noheartslamp-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_valentines_lamp_02.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Stone Hearted Hateseat",
+    "Id": 950127,
+    "Type": 29,
+    "NameId": 3566,
+    "DescriptionId": 3567,
+    "Icon": {
+      "Id": 7742
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-heartsloveseatemo-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_valentines_loveseat_02.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Stone Hearted Wall Lamp",
+    "Id": 950128,
+    "Type": 29,
+    "NameId": 3570,
+    "DescriptionId": 3571,
+    "Icon": {
+      "Id": 7743
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-noheartssconces-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_valentines_sconces_02.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Birthday Bash Dining Table",
+    "Id": 950129,
+    "Type": 29,
+    "NameId": 436980,
+    "DescriptionId": 436984,
+    "Icon": {
+      "Id": 7747
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-birthday-M",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_dining_table_birthday_01.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Birthday Bash Bed",
+    "Id": 950130,
+    "Type": 29,
+    "NameId": 436981,
+    "DescriptionId": 436984,
+    "Icon": {
+      "Id": 7778
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-birthday-M",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_bed_small_birthday_01.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Birthday Bash Chair",
+    "Id": 950131,
+    "Type": 29,
+    "NameId": 436982,
+    "DescriptionId": 436984,
+    "Icon": {
+      "Id": 7746
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-birthday-M",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_dining_chair_birthday_01.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Birthday Bash Sofa",
+    "Id": 950132,
+    "Type": 29,
+    "NameId": 436983,
+    "DescriptionId": 436984,
+    "Icon": {
+      "Id": 7795
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-birthday-M",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_sofa_birthday_01.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Birthday Bash Floor Lamp",
+    "Id": 950133,
+    "Type": 29,
+    "NameId": 437014,
+    "DescriptionId": 437015,
+    "Icon": {
+      "Id": 7780
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-birthday-M",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_floor_lamp_birthday_01.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Birthday Bash Wall Sconce",
+    "Id": 950134,
+    "Type": 29,
+    "NameId": 666,
+    "DescriptionId": 667,
+    "Icon": {
+      "Id": 7804
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-birthday-M",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_birthday_sconces_01.adr",
+    "CategoryId": 53,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Snow Days Large Floor",
+    "Id": 950135,
+    "Type": 29,
+    "NameId": 441318,
+    "DescriptionId": 30770,
+    "Icon": {
+      "Id": 8156
+    },
+    "Cost": 100,
+    "MaxStackSize": -1,
+    "TextureAlias": "block-snowflake-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_floor_9x9_snowflake.adr",
+    "CategoryId": 4,
+    "ResellValue": 10
+  },
+  {
+    "Comment": "Snow Days Wood-Frame Square Window",
+    "Id": 950136,
+    "Type": 29,
+    "NameId": 441323,
+    "DescriptionId": 30870,
+    "Icon": {
+      "Id": 8183
+    },
+    "Cost": 40,
+    "MaxStackSize": -1,
+    "TextureAlias": "snowflake-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_squarewindow_3x3_snowflake.adr",
+    "CategoryId": 4,
+    "ResellValue": 4
+  },
+  {
+    "Comment": "Snow Days Wood-Frame Circle Window",
+    "Id": 950137,
+    "Type": 29,
+    "NameId": 441324,
+    "DescriptionId": 30890,
+    "Icon": {
+      "Id": 8183
+    },
+    "Cost": 40,
+    "MaxStackSize": -1,
+    "TextureAlias": "block-snowflake-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_circlewindow_3x3_snowflake.adr",
+    "CategoryId": 4,
+    "ResellValue": 4
+  },
+  {
+    "Comment": "Snow Days Floor",
+    "Id": 950138,
+    "Type": 29,
+    "NameId": 441325,
+    "DescriptionId": 13202,
+    "Icon": {
+      "Id": 8157
+    },
+    "Cost": 20,
+    "MaxStackSize": -1,
+    "TextureAlias": "block-snowflake-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_floor_block_v2_01_snowflake.adr",
+    "CategoryId": 4,
+    "ResellValue": 2
+  },
+  {
+    "Comment": "Snow Days Pillar",
+    "Id": 950139,
+    "Type": 29,
+    "NameId": 441326,
+    "DescriptionId": 13207,
+    "Icon": {
+      "Id": 8158
+    },
+    "Cost": 10,
+    "MaxStackSize": -1,
+    "TextureAlias": "block-snowflake-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_pilar_block_v2_01_snowflake.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Snow Days Wall",
+    "Id": 950140,
+    "Type": 29,
+    "NameId": 441327,
+    "DescriptionId": 13212,
+    "Icon": {
+      "Id": 8159
+    },
+    "Cost": 20,
+    "MaxStackSize": -1,
+    "TextureAlias": "block-snowflake-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_wall_block_v2_01_snowflake.adr",
+    "CategoryId": 4,
+    "ResellValue": 2
+  },
+  {
+    "Comment": "Snow Days Ramp",
+    "Id": 950141,
+    "Type": 29,
+    "NameId": 441328,
+    "DescriptionId": 13217,
+    "Icon": {
+      "Id": 8168
+    },
+    "Cost": 10,
+    "MaxStackSize": -1,
+    "TextureAlias": "block-snowflake-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_ramp_block_v2_01_snowflake.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Snow Days Small Floor",
+    "Id": 950142,
+    "Type": 29,
+    "NameId": 441329,
+    "DescriptionId": 13222,
+    "Icon": {
+      "Id": 8179
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TextureAlias": "block-snowflake-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_floor_block_v2_01_snowflake.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Snow Days Small Pillar",
+    "Id": 950143,
+    "Type": 29,
+    "NameId": 441330,
+    "DescriptionId": 13227,
+    "Icon": {
+      "Id": 8180
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TextureAlias": "block-snowflake-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_pilar_block_v2_01_snowflake.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Snow Days Small Wall",
+    "Id": 950144,
+    "Type": 29,
+    "NameId": 441331,
+    "DescriptionId": 13232,
+    "Icon": {
+      "Id": 8181
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TextureAlias": "block-snowflake-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_wall_block_v2_01_snowflake.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Snow Days Cube",
+    "Id": 950145,
+    "Type": 29,
+    "NameId": 441332,
+    "DescriptionId": 13237,
+    "Icon": {
+      "Id": 8182
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TextureAlias": "block-snowflake-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_square_block_v2_01_snowflake.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Snow Days Wedge",
+    "Id": 950146,
+    "Type": 29,
+    "NameId": 441333,
+    "DescriptionId": 13242,
+    "Icon": {
+      "Id": 8194
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TextureAlias": "block-snowflake-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wedge_block_v2_01_snowflake.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Snow Days Wood-Frame Door",
+    "Id": 950147,
+    "Type": 29,
+    "NameId": 441538,
+    "DescriptionId": 30790,
+    "Icon": {
+      "Id": 8178
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TextureAlias": "snowflake-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_singledoor_3x3_snowflake.adr",
+    "CategoryId": 4,
+    "ResellValue": 6
+  },
+  {
+    "Comment": "Snow Days Wood-Frame Double Doors",
+    "Id": 950148,
+    "Type": 29,
+    "NameId": 441539,
+    "DescriptionId": 30810,
+    "Icon": {
+      "Id": 8147
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TextureAlias": "snowflake-woodframe",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_doubledoor_3x3_snowflake.adr",
+    "CategoryId": 4,
+    "ResellValue": 6
+  },
+  {
+    "Comment": "Snow Days Wide Wall",
+    "Id": 950149,
+    "Type": 29,
+    "NameId": 441540,
+    "DescriptionId": 30830,
+    "Icon": {
+      "Id": 8192
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TextureAlias": "block-snowflake-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wall_3x9_snowflake.adr",
+    "CategoryId": 4,
+    "ResellValue": 6
+  },
+  {
+    "Comment": "Snow Days Tall Wall",
+    "Id": 950150,
+    "Type": 29,
+    "NameId": 441541,
+    "DescriptionId": 30850,
+    "Icon": {
+      "Id": 8193
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TextureAlias": "block-snowflake-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wall_9x3_snowflake.adr",
+    "CategoryId": 4,
+    "ResellValue": 6
+  },
+  {
+    "Comment": "Wilds Large Floor",
+    "Id": 950151,
+    "Type": 29,
+    "NameId": 442059,
+    "DescriptionId": 30770,
+    "Icon": {
+      "Id": 8372
+    },
+    "Cost": 100,
+    "MaxStackSize": -1,
+    "TextureAlias": "camo",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_floor_9x9.adr",
+    "CategoryId": 4,
+    "ResellValue": 10
+  },
+  {
+    "Comment": "Wilds Wood-Frame Square Window",
+    "Id": 950152,
+    "Type": 29,
+    "NameId": 442060,
+    "DescriptionId": 30870,
+    "Icon": {
+      "Id": 8394
+    },
+    "Cost": 40,
+    "MaxStackSize": -1,
+    "TextureAlias": "camo",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_squarewindow_3x3.adr",
+    "CategoryId": 4,
+    "ResellValue": 4
+  },
+  {
+    "Comment": "Wilds Wood-Frame Circle Window",
+    "Id": 950153,
+    "Type": 29,
+    "NameId": 442061,
+    "DescriptionId": 30890,
+    "Icon": {
+      "Id": 8439
+    },
+    "Cost": 40,
+    "MaxStackSize": -1,
+    "TextureAlias": "camo",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_circlewindow_3x3.adr",
+    "CategoryId": 4,
+    "ResellValue": 4
+  },
+  {
+    "Comment": "Wilds Floor",
+    "Id": 950154,
+    "Type": 29,
+    "NameId": 442062,
+    "DescriptionId": 13202,
+    "Icon": {
+      "Id": 8374
+    },
+    "Cost": 20,
+    "MaxStackSize": -1,
+    "TextureAlias": "camo",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_floor_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 2
+  },
+  {
+    "Comment": "Wilds Pillar",
+    "Id": 950155,
+    "Type": 29,
+    "NameId": 442063,
+    "DescriptionId": 13207,
+    "Icon": {
+      "Id": 8376
+    },
+    "Cost": 10,
+    "MaxStackSize": -1,
+    "TextureAlias": "camo",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_pilar_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Wilds Wall",
+    "Id": 950156,
+    "Type": 29,
+    "NameId": 442064,
+    "DescriptionId": 13212,
+    "Icon": {
+      "Id": 8378
+    },
+    "Cost": 20,
+    "MaxStackSize": -1,
+    "TextureAlias": "camo",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_wall_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 2
+  },
+  {
+    "Comment": "Wilds Ramp",
+    "Id": 950157,
+    "Type": 29,
+    "NameId": 442065,
+    "DescriptionId": 13217,
+    "Icon": {
+      "Id": 8380
+    },
+    "Cost": 10,
+    "MaxStackSize": -1,
+    "TextureAlias": "camo",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_ramp_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Wilds Small Floor",
+    "Id": 950158,
+    "Type": 29,
+    "NameId": 442066,
+    "DescriptionId": 13222,
+    "Icon": {
+      "Id": 8386
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TextureAlias": "camo",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_floor_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Wilds Small Pillar",
+    "Id": 950159,
+    "Type": 29,
+    "NameId": 442067,
+    "DescriptionId": 13227,
+    "Icon": {
+      "Id": 8388
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TextureAlias": "camo",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_pilar_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Wilds Small Wall",
+    "Id": 950160,
+    "Type": 29,
+    "NameId": 442068,
+    "DescriptionId": 13232,
+    "Icon": {
+      "Id": 8390
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TextureAlias": "camo",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_wall_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Wilds Cube",
+    "Id": 950161,
+    "Type": 29,
+    "NameId": 442069,
+    "DescriptionId": 13237,
+    "Icon": {
+      "Id": 8392
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TextureAlias": "camo",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_square_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Wilds Wedge",
+    "Id": 950162,
+    "Type": 29,
+    "NameId": 442070,
+    "DescriptionId": 13242,
+    "Icon": {
+      "Id": 8403
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TextureAlias": "camo",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wedge_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Wilds Wood-Frame Door",
+    "Id": 950163,
+    "Type": 29,
+    "NameId": 442071,
+    "DescriptionId": 30790,
+    "Icon": {
+      "Id": 8384
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TextureAlias": "camo",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_singledoor_3x3.adr",
+    "CategoryId": 4,
+    "ResellValue": 6
+  },
+  {
+    "Comment": "Wilds Wood-Frame Double Doors",
+    "Id": 950164,
+    "Type": 29,
+    "NameId": 442072,
+    "DescriptionId": 30810,
+    "Icon": {
+      "Id": 8370
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TextureAlias": "camo",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_doubledoor_3x3.adr",
+    "CategoryId": 4,
+    "ResellValue": 6
+  },
+  {
+    "Comment": "Wilds Wide Wall",
+    "Id": 950165,
+    "Type": 29,
+    "NameId": 442073,
+    "DescriptionId": 30830,
+    "Icon": {
+      "Id": 8399
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TextureAlias": "camo",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wall_3x9.adr",
+    "CategoryId": 4,
+    "ResellValue": 6
+  },
+  {
+    "Comment": "Wilds Tall Wall",
+    "Id": 950166,
+    "Type": 29,
+    "NameId": 442074,
+    "DescriptionId": 30850,
+    "Icon": {
+      "Id": 8401
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TextureAlias": "camo",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wall_9x3.adr",
+    "CategoryId": 4,
+    "ResellValue": 6
+  },
+  {
+    "Comment": "Scrapyard Circle Window",
+    "Id": 950167,
+    "Type": 29,
+    "NameId": 442347,
+    "DescriptionId": 442393,
+    "Icon": {
+      "Id": 8369
+    },
+    "Cost": 40,
+    "MaxStackSize": -1,
+    "TextureAlias": "junkyard",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_circlewindow_3x3.adr",
+    "CategoryId": 4,
+    "ResellValue": 4
+  },
+  {
+    "Comment": "Scrapyard Double Door",
+    "Id": 950168,
+    "Type": 29,
+    "NameId": 442348,
+    "DescriptionId": 442394,
+    "Icon": {
+      "Id": 8371
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TextureAlias": "junkyard",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_doubledoor_3x3.adr",
+    "CategoryId": 4,
+    "ResellValue": 6
+  },
+  {
+    "Comment": "Scrapyard Huge Flooring",
+    "Id": 950169,
+    "Type": 29,
+    "NameId": 442349,
+    "DescriptionId": 442395,
+    "Icon": {
+      "Id": 8373
+    },
+    "Cost": 100,
+    "MaxStackSize": -1,
+    "TextureAlias": "junkyard",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_floor_9x9.adr",
+    "CategoryId": 4,
+    "ResellValue": 10
+  },
+  {
+    "Comment": "Scrapyard Large Flooring",
+    "Id": 950170,
+    "Type": 29,
+    "NameId": 442350,
+    "DescriptionId": 442396,
+    "Icon": {
+      "Id": 8375
+    },
+    "Cost": 20,
+    "MaxStackSize": -1,
+    "TextureAlias": "junkyard",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_floor_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 2
+  },
+  {
+    "Comment": "Scrapyard Pillar",
+    "Id": 950171,
+    "Type": 29,
+    "NameId": 442351,
+    "DescriptionId": 442397,
+    "Icon": {
+      "Id": 8377
+    },
+    "Cost": 10,
+    "MaxStackSize": -1,
+    "TextureAlias": "junkyard",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_pilar_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Scrapyard Large Wall",
+    "Id": 950172,
+    "Type": 29,
+    "NameId": 442352,
+    "DescriptionId": 442398,
+    "Icon": {
+      "Id": 8379
+    },
+    "Cost": 20,
+    "MaxStackSize": -1,
+    "TextureAlias": "junkyard",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_large_wall_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 2
+  },
+  {
+    "Comment": "Scrapyard Tall Wall",
+    "Id": 950173,
+    "Type": 29,
+    "NameId": 442353,
+    "DescriptionId": 442399,
+    "Icon": {
+      "Id": 8402
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TextureAlias": "junkyard",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wall_9x3.adr",
+    "CategoryId": 4,
+    "ResellValue": 6
+  },
+  {
+    "Comment": "Scrapyard Small Pillar",
+    "Id": 950174,
+    "Type": 29,
+    "NameId": 442354,
+    "DescriptionId": 442400,
+    "Icon": {
+      "Id": 8389
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TextureAlias": "junkyard",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_pilar_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Scrapyard Ramp",
+    "Id": 950175,
+    "Type": 29,
+    "NameId": 442355,
+    "DescriptionId": 442401,
+    "Icon": {
+      "Id": 8381
+    },
+    "Cost": 10,
+    "MaxStackSize": -1,
+    "TextureAlias": "junkyard",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_ramp_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Scrapyard Single Door",
+    "Id": 950176,
+    "Type": 29,
+    "NameId": 442357,
+    "DescriptionId": 442403,
+    "Icon": {
+      "Id": 8385
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TextureAlias": "junkyard",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_singledoor_3x3.adr",
+    "CategoryId": 4,
+    "ResellValue": 6
+  },
+  {
+    "Comment": "Scrapyard Small Floor",
+    "Id": 950177,
+    "Type": 29,
+    "NameId": 442358,
+    "DescriptionId": 442404,
+    "Icon": {
+      "Id": 8387
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TextureAlias": "junkyard",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_floor_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Scrapyard Square Block",
+    "Id": 950178,
+    "Type": 29,
+    "NameId": 442359,
+    "DescriptionId": 442405,
+    "Icon": {
+      "Id": 8393
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TextureAlias": "junkyard",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_square_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Scrapyard Square Window",
+    "Id": 950179,
+    "Type": 29,
+    "NameId": 442360,
+    "DescriptionId": 442406,
+    "Icon": {
+      "Id": 8395
+    },
+    "Cost": 40,
+    "MaxStackSize": -1,
+    "TextureAlias": "junkyard",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_squarewindow_3x3.adr",
+    "CategoryId": 4,
+    "ResellValue": 4
+  },
+  {
+    "Comment": "Scrapyard Long Wall",
+    "Id": 950180,
+    "Type": 29,
+    "NameId": 442361,
+    "DescriptionId": 442407,
+    "Icon": {
+      "Id": 8400
+    },
+    "Cost": 60,
+    "MaxStackSize": -1,
+    "TextureAlias": "junkyard",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wall_3x9.adr",
+    "CategoryId": 4,
+    "ResellValue": 6
+  },
+  {
+    "Comment": "Scrapyard Wall",
+    "Id": 950181,
+    "Type": 29,
+    "NameId": 442362,
+    "DescriptionId": 442408,
+    "Icon": {
+      "Id": 8391
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TextureAlias": "junkyard",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_small_wall_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Scrapyard Wedge Block",
+    "Id": 950182,
+    "Type": 29,
+    "NameId": 442363,
+    "DescriptionId": 442409,
+    "Icon": {
+      "Id": 8404
+    },
+    "Cost": 5,
+    "MaxStackSize": -1,
+    "TextureAlias": "junkyard",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_wedge_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Scrapyard Rectangle Block",
+    "Id": 950183,
+    "Type": 29,
+    "NameId": 442356,
+    "DescriptionId": 442402,
+    "Icon": {
+      "Id": 8383
+    },
+    "Cost": 10,
+    "MaxStackSize": -1,
+    "TextureAlias": "junkyard",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_rectangle_block_v2_01.adr",
+    "CategoryId": 4,
+    "ResellValue": 1
+  },
+  {
+    "Comment": "Spooky Flooring",
+    "Id": 22945,
+    "Type": 17,
+    "NameId": 8864,
+    "DescriptionId": 8865,
+    "Icon": {
+      "Id": 7609
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 51
+  },
+  {
+    "Comment": "Spooky Wallpaper",
+    "Id": 22950,
+    "Type": 17,
+    "NameId": 8874,
+    "DescriptionId": 8875,
+    "Icon": {
+      "Id": 7651
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59
+  },
+  {
+    "Comment": "Skulls and Bows Wallpaper",
+    "Id": 22951,
+    "Type": 17,
+    "NameId": 8876,
+    "DescriptionId": 8877,
+    "Icon": {
+      "Id": 7585,
+      "TintId": 258
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Skulls and Bows Wallpaper (community colour, temporary)",
+    "Id": 10022951,
+    "Type": 17,
+    "NameId": 8876,
+    "DescriptionId": 8877,
+    "Icon": {
+      "Id": 7585,
+      "TintId": 247
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Skulls and Bows Wallpaper (community colour, temporary)",
+    "Id": 30022951,
+    "Type": 17,
+    "NameId": 8876,
+    "DescriptionId": 8877,
+    "Icon": {
+      "Id": 7585,
+      "TintId": 248
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Skulls and Bows Wallpaper (community colour, temporary)",
+    "Id": 140022951,
+    "Type": 17,
+    "NameId": 8876,
+    "DescriptionId": 8877,
+    "Icon": {
+      "Id": 7585,
+      "TintId": 258
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Briarwood Cobblestone Flooring",
+    "Id": 27947,
+    "Type": 17,
+    "NameId": 26359,
+    "DescriptionId": 26360,
+    "Icon": {
+      "Id": 7553
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 51
+  },
+  {
+    "Comment": "Fast Food Flooring",
+    "Id": 27951,
+    "Type": 17,
+    "NameId": 26367,
+    "DescriptionId": 26368,
+    "Icon": {
+      "Id": 7557,
+      "TintId": 231
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 51,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fast Food Flooring (community colour, temporary)",
+    "Id": 10027951,
+    "Type": 17,
+    "NameId": 26367,
+    "DescriptionId": 26368,
+    "Icon": {
+      "Id": 7557,
+      "TintId": 234
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 51,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fast Food Flooring (community colour, temporary)",
+    "Id": 30027951,
+    "Type": 17,
+    "NameId": 26367,
+    "DescriptionId": 26368,
+    "Icon": {
+      "Id": 7557,
+      "TintId": 264
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 51,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fast Food Flooring (community colour, temporary)",
+    "Id": 140027951,
+    "Type": 17,
+    "NameId": 26367,
+    "DescriptionId": 26368,
+    "Icon": {
+      "Id": 7557,
+      "TintId": 231
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 51,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fruity Flooring",
+    "Id": 27952,
+    "Type": 17,
+    "NameId": 26369,
+    "DescriptionId": 26370,
+    "Icon": {
+      "Id": 7558,
+      "TintId": 237
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 51,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fruity Flooring (community colour, temporary)",
+    "Id": 10027952,
+    "Type": 17,
+    "NameId": 26369,
+    "DescriptionId": 26370,
+    "Icon": {
+      "Id": 7558,
+      "TintId": 235
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 51,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fruity Flooring (community colour, temporary)",
+    "Id": 30027952,
+    "Type": 17,
+    "NameId": 26369,
+    "DescriptionId": 26370,
+    "Icon": {
+      "Id": 7558,
+      "TintId": 96
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 51,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fruity Flooring (community colour, temporary)",
+    "Id": 140027952,
+    "Type": 17,
+    "NameId": 26369,
+    "DescriptionId": 26370,
+    "Icon": {
+      "Id": 7558,
+      "TintId": 237
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 51,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Pirate Flooring",
+    "Id": 27954,
+    "Type": 17,
+    "NameId": 26373,
+    "DescriptionId": 26374,
+    "Icon": {
+      "Id": 7560,
+      "TintId": 245
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 51,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Pirate Flooring (community colour, temporary)",
+    "Id": 10027954,
+    "Type": 17,
+    "NameId": 26373,
+    "DescriptionId": 26374,
+    "Icon": {
+      "Id": 7560,
+      "TintId": 242
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 51,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Pirate Flooring (community colour, temporary)",
+    "Id": 30027954,
+    "Type": 17,
+    "NameId": 26373,
+    "DescriptionId": 26374,
+    "Icon": {
+      "Id": 7560,
+      "TintId": 241
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 51,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Pirate Flooring (community colour, temporary)",
+    "Id": 140027954,
+    "Type": 17,
+    "NameId": 26373,
+    "DescriptionId": 26374,
+    "Icon": {
+      "Id": 7560,
+      "TintId": 245
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 51,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Wilds Cobblestone Flooring",
+    "Id": 27955,
+    "Type": 17,
+    "NameId": 26375,
+    "DescriptionId": 26376,
+    "Icon": {
+      "Id": 7561
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 51
+  },
+  {
+    "Comment": "Seaside Sand Flooring",
+    "Id": 27958,
+    "Type": 17,
+    "NameId": 26381,
+    "DescriptionId": 26382,
+    "Icon": {
+      "Id": 7612
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 51
+  },
+  {
+    "Comment": "Rainbow Flooring",
+    "Id": 27963,
+    "Type": 17,
+    "NameId": 26391,
+    "DescriptionId": 26392,
+    "Icon": {
+      "Id": 7568
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 51
+  },
+  {
+    "Comment": "Cloudy Sky Wallpaper",
+    "Id": 27969,
+    "Type": 17,
+    "NameId": 26403,
+    "DescriptionId": 26404,
+    "Icon": {
+      "Id": 7572
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59
+  },
+  {
+    "Comment": "Fast Food Wallpaper",
+    "Id": 27970,
+    "Type": 17,
+    "NameId": 26405,
+    "DescriptionId": 26406,
+    "Icon": {
+      "Id": 7573
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59
+  },
+  {
+    "Comment": "Fruity Wallpaper",
+    "Id": 27971,
+    "Type": 17,
+    "NameId": 26407,
+    "DescriptionId": 26408,
+    "Icon": {
+      "Id": 7574,
+      "TintId": 256
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fruity Wallpaper (community colour, temporary)",
+    "Id": 10027971,
+    "Type": 17,
+    "NameId": 26407,
+    "DescriptionId": 26408,
+    "Icon": {
+      "Id": 7574,
+      "TintId": 261
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fruity Wallpaper (community colour, temporary)",
+    "Id": 30027971,
+    "Type": 17,
+    "NameId": 26407,
+    "DescriptionId": 26408,
+    "Icon": {
+      "Id": 7574,
+      "TintId": 238
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fruity Wallpaper (community colour, temporary)",
+    "Id": 140027971,
+    "Type": 17,
+    "NameId": 26407,
+    "DescriptionId": 26408,
+    "Icon": {
+      "Id": 7574,
+      "TintId": 256
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Rainbow Wallpaper",
+    "Id": 27980,
+    "Type": 17,
+    "NameId": 26425,
+    "DescriptionId": 26426,
+    "Icon": {
+      "Id": 7582
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59
+  },
+  {
+    "Comment": "Seaside Sky Wallpaper",
+    "Id": 27981,
+    "Type": 17,
+    "NameId": 26427,
+    "DescriptionId": 26428,
+    "Icon": {
+      "Id": 7715
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59
+  },
+  {
+    "Comment": "Dark Pirate Skull Wallpaper",
+    "Id": 27982,
+    "Type": 17,
+    "NameId": 26429,
+    "DescriptionId": 26430,
+    "Icon": {
+      "Id": 7583,
+      "TintId": 227
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Dark Pirate Skull Wallpaper (community colour, temporary)",
+    "Id": 10027982,
+    "Type": 17,
+    "NameId": 26429,
+    "DescriptionId": 26430,
+    "Icon": {
+      "Id": 7583,
+      "TintId": 254
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Dark Pirate Skull Wallpaper (community colour, temporary)",
+    "Id": 30027982,
+    "Type": 17,
+    "NameId": 26429,
+    "DescriptionId": 26430,
+    "Icon": {
+      "Id": 7583,
+      "TintId": 263
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Dark Pirate Skull Wallpaper (community colour, temporary)",
+    "Id": 140027982,
+    "Type": 17,
+    "NameId": 26429,
+    "DescriptionId": 26430,
+    "Icon": {
+      "Id": 7583,
+      "TintId": 227
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Light Pirate Skull Wallpaper",
+    "Id": 27983,
+    "Type": 17,
+    "NameId": 26431,
+    "DescriptionId": 26432,
+    "Icon": {
+      "Id": 7584,
+      "TintId": 231
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Light Pirate Skull Wallpaper (community colour, temporary)",
+    "Id": 10027983,
+    "Type": 17,
+    "NameId": 26431,
+    "DescriptionId": 26432,
+    "Icon": {
+      "Id": 7584,
+      "TintId": 261
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Light Pirate Skull Wallpaper (community colour, temporary)",
+    "Id": 30027983,
+    "Type": 17,
+    "NameId": 26431,
+    "DescriptionId": 26432,
+    "Icon": {
+      "Id": 7584,
+      "TintId": 264
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Light Pirate Skull Wallpaper (community colour, temporary)",
+    "Id": 140027983,
+    "Type": 17,
+    "NameId": 26431,
+    "DescriptionId": 26432,
+    "Icon": {
+      "Id": 7584,
+      "TintId": 231
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Snowhill Sky Wallpaper",
+    "Id": 27984,
+    "Type": 17,
+    "NameId": 26433,
+    "DescriptionId": 26434,
+    "Icon": {
+      "Id": 7586
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59
+  },
+  {
+    "Comment": "Rainbow Star Wallpaper",
+    "Id": 27989,
+    "Type": 17,
+    "NameId": 26443,
+    "DescriptionId": 26444,
+    "Icon": {
+      "Id": 7591,
+      "TintId": 258
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Rainbow Star Wallpaper (community colour, temporary)",
+    "Id": 10027989,
+    "Type": 17,
+    "NameId": 26443,
+    "DescriptionId": 26444,
+    "Icon": {
+      "Id": 7591,
+      "TintId": 236
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Rainbow Star Wallpaper (community colour, temporary)",
+    "Id": 30027989,
+    "Type": 17,
+    "NameId": 26443,
+    "DescriptionId": 26444,
+    "Icon": {
+      "Id": 7591,
+      "TintId": 240
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Rainbow Star Wallpaper (community colour, temporary)",
+    "Id": 140027989,
+    "Type": 17,
+    "NameId": 26443,
+    "DescriptionId": 26444,
+    "Icon": {
+      "Id": 7591,
+      "TintId": 258
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Sweet Tooth Wallpaper",
+    "Id": 27991,
+    "Type": 17,
+    "NameId": 26447,
+    "DescriptionId": 26448,
+    "Icon": {
+      "Id": 7593,
+      "TintId": 231
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Sweet Tooth Wallpaper (community colour, temporary)",
+    "Id": 10027991,
+    "Type": 17,
+    "NameId": 26447,
+    "DescriptionId": 26448,
+    "Icon": {
+      "Id": 7593,
+      "TintId": 247
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Sweet Tooth Wallpaper (community colour, temporary)",
+    "Id": 30027991,
+    "Type": 17,
+    "NameId": 26447,
+    "DescriptionId": 26448,
+    "Icon": {
+      "Id": 7593,
+      "TintId": 248
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Sweet Tooth Wallpaper (community colour, temporary)",
+    "Id": 140027991,
+    "Type": 17,
+    "NameId": 26447,
+    "DescriptionId": 26448,
+    "Icon": {
+      "Id": 7593,
+      "TintId": 231
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Aquarium Wallpaper",
+    "Id": 27994,
+    "Type": 17,
+    "NameId": 26453,
+    "DescriptionId": 26454,
+    "Icon": {
+      "Id": 7596
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59
+  },
+  {
+    "Comment": "Wilds Sky Wallpaper",
+    "Id": 27997,
+    "Type": 17,
+    "NameId": 26459,
+    "DescriptionId": 26460,
+    "Icon": {
+      "Id": 7599
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59
+  },
+  {
+    "Comment": "Waldo Wallpaper",
+    "Id": 17927,
+    "Type": 17,
+    "NameId": 9150,
+    "DescriptionId": 9151,
+    "Icon": {
+      "Id": 85
+    },
+    "Cost": 30,
+    "Class": 1,
+    "MaxStackSize": -1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "customization",
+    "MemberDiscount": 10,
+    "Param1": 2,
+    "CategoryId": 59
+  },
+  {
+    "Comment": "Mauthe Dog Painting",
+    "Id": 22991,
+    "Type": 29,
+    "NameId": 13950,
+    "DescriptionId": 13951,
+    "Icon": {
+      "Id": 7751
+    },
+    "Cost": 50,
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "chaos-mauthedog-M",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_painting_tcg_art_01.adr",
+    "CategoryId": 52,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Manguana Statue",
+    "Id": 950184,
+    "Type": 29,
+    "NameId": 34045,
+    "DescriptionId": 1114,
+    "Icon": {
+      "Id": 73
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "decorative-manguanastatue-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_manguana_shaman_statue_01.adr",
+    "CategoryId": 52,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Drake Statue",
+    "Id": 950185,
+    "Type": 29,
+    "NameId": 34049,
+    "DescriptionId": 1114,
+    "Icon": {
+      "Id": 7995
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-drakeskeleton-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_drake_skeleton_01.adr",
+    "CategoryId": 52,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Skullz Wall Hanging",
+    "Id": 950186,
+    "Type": 29,
+    "NameId": 34051,
+    "DescriptionId": 1114,
+    "Icon": {
+      "Id": 7999
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-hsg_wallhanging_skullz_01-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_painting_skullz_01.adr",
+    "CategoryId": 52,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Plastic Lawn Flamingo - Bruce",
+    "Id": 950187,
+    "Type": 29,
+    "NameId": 442800,
+    "DescriptionId": 442802,
+    "Icon": {
+      "Id": 7550
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-plasticflamingo-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_plastic_flamingo_01.adr",
+    "CategoryId": 52,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Plastic Lawn Flamingo - Kay",
+    "Id": 950188,
+    "Type": 29,
+    "NameId": 442801,
+    "DescriptionId": 442803,
+    "Icon": {
+      "Id": 7551
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-plasticflamingo02-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_plastic_flamingo_02.adr",
+    "CategoryId": 52,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Cauldron Candy Bag",
+    "Id": 950189,
+    "Type": 29,
+    "NameId": 91949,
+    "DescriptionId": 1114,
+    "Icon": {
+      "Id": 6841
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "halloween-cauldronbag-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_candybag_halloween_02.adr",
+    "CategoryId": 52,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Monster Candy Bag",
+    "Id": 950190,
+    "Type": 29,
+    "NameId": 91952,
+    "DescriptionId": 1114,
+    "Icon": {
+      "Id": 6901
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-frankiebucket-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_candybag_halloween_03.adr",
+    "CategoryId": 52,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Gifting Basket",
+    "Id": 950191,
+    "Type": 29,
+    "NameId": 6882,
+    "DescriptionId": 6883,
+    "Icon": {
+      "Id": 7041
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-giftingbasketgroup-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_valentines_gifting_basket_01.adr",
+    "CategoryId": 52,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Gifting Tree",
+    "Id": 950192,
+    "Type": 29,
+    "NameId": 6753,
+    "DescriptionId": 6754,
+    "Icon": {
+      "Id": 6994
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "xmas-giftingtreepresents-L1",
+    "MemberDiscount": 10,
+    "ModelName": "mkt_gifting_tree_01.adr",
+    "CategoryId": 52,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Gifting Piñata",
+    "Id": 950193,
+    "Type": 29,
+    "NameId": 435311,
+    "DescriptionId": 435312,
+    "Icon": {
+      "Id": 7393
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-unicornpinataballons-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_birthday_unicorn_pinata_01.adr",
+    "CategoryId": 52,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Birthday Piñata",
+    "Id": 950194,
+    "Type": 29,
+    "NameId": 435313,
+    "DescriptionId": 435314,
+    "Icon": {
+      "Id": 7394
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "fun-unicornpinatastand-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_birthday_unicorn_pinata_placeable_01.adr",
+    "CategoryId": 52,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Gold Treasure Wars Trophy",
+    "Id": 950195,
+    "Type": 29,
+    "NameId": 433720,
+    "DescriptionId": 433722,
+    "Icon": {
+      "Id": 6952
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "trophy-treasurewargold-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_trophy_treasure_war_01.adr",
+    "CategoryId": 52,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Rumbledome Flame Trap",
+    "Id": 950196,
+    "Type": 29,
+    "NameId": 442364,
+    "DescriptionId": 442410,
+    "Icon": {
+      "Id": 8396
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "MemberDiscount": 10,
+    "ModelName": "hsg_traps_firepit_01.adr",
+    "CategoryId": 52,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Rumbledome Shock Trap",
+    "Id": 950197,
+    "Type": 29,
+    "NameId": 442365,
+    "DescriptionId": 442411,
+    "Icon": {
+      "Id": 8397
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "MemberDiscount": 10,
+    "ModelName": "hsg_traps_shockpad_01.adr",
+    "CategoryId": 52,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Rumbledome Spike Trap",
+    "Id": 950198,
+    "Type": 29,
+    "NameId": 442366,
+    "DescriptionId": 442412,
+    "Icon": {
+      "Id": 8398
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "MemberDiscount": 10,
+    "ModelName": "hsg_traps_spiketrap_01.adr",
+    "CategoryId": 52,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Precursor Rectangle Block",
+    "Id": 950199,
+    "Type": 29,
+    "NameId": 1723,
+    "DescriptionId": 1114,
+    "Icon": {
+      "Id": 7670
+    },
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "tcg-hsg_block_03_precursor-L1",
+    "MemberDiscount": 10,
+    "ModelName": "hsg_block_03_precursor.adr",
+    "CategoryId": 147,
+    "NoSale": true,
+    "Rarity": 3
   }
 ]
