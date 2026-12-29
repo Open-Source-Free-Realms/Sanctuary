@@ -53,6 +53,11 @@ public sealed class Player : ClientPcData, IEntity, ITradeParticipant
     private const double TeleportTimeoutSeconds = 3;
     private const int TeleportSequenceCount = 4;
 
+    private const int LevelUpBigCompositeEffect = 15117;
+    private const int LevelUpMediumCompositeEffect = 15263;
+    private const int LevelUpSmallCompositeEffect = 15118;
+    private const int LevelUpMilestoneInterval = 5;
+
     private readonly UdpConnection _connection;
     private readonly IResourceManager _resourceManager;
     private readonly IZoneManager _zoneManager;
@@ -60,6 +65,8 @@ public sealed class Player : ClientPcData, IEntity, ITradeParticipant
     public bool Visible { get; set; }
 
     public RoutineManager Routines { get; }
+
+    public PlayerExperience Experience { get; } = new();
 
     public IZone Zone { get; set; }
     public ZoneTile ZoneTile { get; private set; } = ZoneTile.Empty;
@@ -383,6 +390,24 @@ public sealed class Player : ClientPcData, IEntity, ITradeParticipant
         };
 
         Send(packetTunneledClientPacket);
+    }
+
+    public void OnLevelUp(ClientPcProfile profile)
+    {
+        SendTunneledToVisible(new PlayerUpdatePacketPlayCompositeEffect
+        {
+            Guid = Guid,
+            CompositeEffectId = GetLevelUpCompositeEffect(profile.Rank, _resourceManager.RankLevels.MaxLevel),
+            Position = Position
+        }, true);
+    }
+
+    public static int GetLevelUpCompositeEffect(int rank, int maxRank)
+    {
+        if (rank >= maxRank)
+            return LevelUpBigCompositeEffect;
+
+        return rank % LevelUpMilestoneInterval == 0 ? LevelUpMediumCompositeEffect : LevelUpSmallCompositeEffect;
     }
 
     public void SendTunneledToVisible(ISerializablePacket serializablePacket, bool sendToSelf = false)

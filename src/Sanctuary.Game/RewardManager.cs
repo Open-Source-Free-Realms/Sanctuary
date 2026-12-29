@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Threading.Tasks;
 
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging;
@@ -25,6 +26,8 @@ public class RewardManager : IRewardManager
     private readonly ILogger _logger;
     private readonly IResourceManager _resourceManager;
     private readonly IDbContextFactory<DatabaseContext> _dbContextFactory;
+
+    public TimeSpan ExperienceSaveDelay { get; init; } = TimeSpan.FromSeconds(5);
 
     public RewardManager(ILogger<RewardManager> logger, IResourceManager resourceManager,
         IDbContextFactory<DatabaseContext> dbContextFactory)
@@ -381,6 +384,155 @@ public class RewardManager : IRewardManager
         player.SendTunneled(new ClientUpdatePacketCoinCount { Coins = player.Coins });
 
         return true;
+    }
+
+    public bool TryGrantExperience(Player player, int profileId, int amount)
+    {
+        if (amount <= 0)
+            return false;
+
+        var clientPcProfile = player.Profiles.SingleOrDefault(profile => profile.Id == profileId);
+
+        if (clientPcProfile is null)
+            return false;
+
+        var experience = player.Experience;
+        int oldLevel, level;
+
+        lock (experience.Lock)
+        {
+            if (experience.IsClosed || clientPcProfile.Rank >= _resourceManager.RankLevels.MaxLevel)
+                return false;
+
+            oldLevel = clientPcProfile.Rank;
+
+            AccrueExperience(clientPcProfile, amount);
+
+            level = clientPcProfile.Rank;
+            experience.UnsavedProfileIds.Add(profileId);
+
+            if (!experience.IsSaveScheduled)
+            {
+                experience.IsSaveScheduled = true;
+                _ = SaveExperiencePeriodicallyAsync(player);
+            }
+        }
+
+        if (level > oldLevel)
+        {
+            _ = Task.Run(() => SaveUnsavedExperience(player));
+
+            player.SendTunneled(new ClientUpdatePacketUpdateProfileRank
+            {
+                ProfileId = profileId,
+                Rank = level
+            });
+        }
+
+        player.SendTunneled(new ClientUpdatePacketUpdateProfileExperience
+        {
+            ProfileId = profileId,
+            Rank = clientPcProfile.Rank,
+            RankPercent = clientPcProfile.RankPercent,
+            StarsAvailable = clientPcProfile.StarsAvailable,
+            StarsEarned = clientPcProfile.StarsEarned
+        });
+
+        if (level > oldLevel)
+            player.OnLevelUp(clientPcProfile);
+
+        return true;
+    }
+
+    public void FinishExperience(Player player)
+    {
+        lock (player.Experience.Lock)
+            player.Experience.IsClosed = true;
+
+        SaveUnsavedExperience(player);
+    }
+
+    private async Task SaveExperiencePeriodicallyAsync(Player player)
+    {
+        while (true)
+        {
+            await Task.Delay(ExperienceSaveDelay).ConfigureAwait(false);
+
+            SaveUnsavedExperience(player);
+
+            lock (player.Experience.Lock)
+            {
+                if (player.Experience.UnsavedProfileIds.Count > 0 && !player.Experience.IsClosed)
+                    continue;
+
+                player.Experience.IsSaveScheduled = false;
+                return;
+            }
+        }
+    }
+
+    private void SaveUnsavedExperience(Player player)
+    {
+        var experience = player.Experience;
+
+        lock (experience.SaveLock)
+        {
+            Dictionary<int, (int Level, int Stars)> unsaved;
+
+            lock (experience.Lock)
+            {
+                unsaved = player.Profiles.Where(profile => experience.UnsavedProfileIds.Contains(profile.Id))
+                    .ToDictionary(profile => profile.Id, profile => (profile.Rank, profile.StarsEarned));
+
+                experience.UnsavedProfileIds.Clear();
+            }
+
+            if (unsaved.Count == 0)
+                return;
+
+            try
+            {
+                var characterId = GuidHelper.GetPlayerId(player.Guid);
+                var profileIds = unsaved.Keys.ToList();
+
+                using var dbContext = _dbContextFactory.CreateDbContext();
+
+                foreach (var dbProfile in dbContext.Profiles.Where(profile => profile.CharacterId == characterId && profileIds.Contains(profile.Id)))
+                    (dbProfile.Level, dbProfile.LevelXP) = unsaved[dbProfile.Id];
+
+                dbContext.SaveChanges();
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Failed to save the experience of {player}.", player.Name.FullName);
+
+                lock (experience.Lock)
+                {
+                    if (!experience.IsClosed)
+                        experience.UnsavedProfileIds.UnionWith(unsaved.Keys);
+                }
+            }
+        }
+    }
+
+    private void AccrueExperience(ClientPcProfile profile, int amount)
+    {
+        var maxLevel = _resourceManager.RankLevels.MaxLevel;
+
+        profile.StarsEarned += amount;
+
+        while (profile.Rank < maxLevel
+            && _resourceManager.RankLevels.TryGetValue(profile.Rank, out var rankLevel)
+            && profile.StarsEarned >= rankLevel.StarsToNextLevel)
+        {
+            profile.StarsEarned -= rankLevel.StarsToNextLevel;
+            profile.Rank++;
+        }
+
+        if (profile.Rank >= maxLevel)
+            profile.StarsEarned = 0;
+
+        profile.RankPercent = _resourceManager.RankLevels.GetRankPercent(profile.Rank, profile.StarsEarned);
     }
 
     private static void SendItemDefinition(Player player, ClientItemDefinition itemDefinition)

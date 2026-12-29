@@ -109,6 +109,8 @@ public class GatewayConnection : UdpConnection
 
         SendGuildMemberOffline();
 
+        _serviceProvider.GetRequiredService<IRewardManager>().FinishExperience(Player);
+
         // Save before telling login the character is offline, so a quick re-login can't load the data from before this save.
         try
         {
@@ -397,7 +399,8 @@ public class GatewayConnection : UdpConnection
             clientPcProfile.ItemClasses = profileData.ItemClasses;
 
             clientPcProfile.Rank = dbProfile.Level;
-            clientPcProfile.RankPercent = dbProfile.LevelXP;
+            clientPcProfile.RankPercent = _resourceManager.RankLevels.GetRankPercent(dbProfile.Level, dbProfile.LevelXP);
+            clientPcProfile.StarsEarned = dbProfile.LevelXP;
 
             foreach (var dbItem in dbProfile.Items)
             {
