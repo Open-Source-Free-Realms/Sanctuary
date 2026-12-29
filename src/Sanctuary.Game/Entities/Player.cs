@@ -54,9 +54,7 @@ public sealed class Player : ClientPcData, IEntity, ITradeParticipant
     private const int TeleportSequenceCount = 4;
 
     private const int LevelUpBigCompositeEffect = 15117;
-    private const int LevelUpMediumCompositeEffect = 15263;
     private const int LevelUpSmallCompositeEffect = 15118;
-    private const int LevelUpMilestoneInterval = 5;
 
     private readonly UdpConnection _connection;
     private readonly IResourceManager _resourceManager;
@@ -402,13 +400,8 @@ public sealed class Player : ClientPcData, IEntity, ITradeParticipant
         }, true);
     }
 
-    public static int GetLevelUpCompositeEffect(int rank, int maxRank)
-    {
-        if (rank >= maxRank)
-            return LevelUpBigCompositeEffect;
-
-        return rank % LevelUpMilestoneInterval == 0 ? LevelUpMediumCompositeEffect : LevelUpSmallCompositeEffect;
-    }
+    public static int GetLevelUpCompositeEffect(int rank, int maxRank) =>
+        rank >= maxRank ? LevelUpBigCompositeEffect : LevelUpSmallCompositeEffect;
 
     public void SendTunneledToVisible(ISerializablePacket serializablePacket, bool sendToSelf = false)
     {

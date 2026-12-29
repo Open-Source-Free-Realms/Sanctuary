@@ -66,7 +66,7 @@ public sealed class PlayerProgressTests
         Assert.IsTrue(zone.Resources.RankLevels.Load(Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "../../../../Resources/RankLevels.json"))));
 
         var player = new Player(zone, new OfflineConnection(), zone.Resources, null!) { Guid = GuidHelper.GetPlayerGuid(1), CharacterId = 1, ActiveProfileId = 99 };
-        var profile = new ClientPcProfile { Id = 12, Rank = level, StarsEarned = stars };
+        var profile = new ClientPcProfile { Id = 12, Rank = level, StarsAvailable = zone.Resources.RankLevels.GetTotalStars(level) + stars };
         player.Profiles.Add(profile);
 
         var rewardManager = new RewardManager(NullLogger<RewardManager>.Instance, zone.Resources, factory);
@@ -80,6 +80,7 @@ public sealed class PlayerProgressTests
 
         Assert.AreEqual((expectedLevel, expectedStars), (dbProfile.Level, dbProfile.LevelXP));
         Assert.AreEqual((expectedLevel, granted ? expectedPercent : 0), (profile.Rank, profile.RankPercent));
+        Assert.AreEqual((zone.Resources.RankLevels.GetTotalStars(expectedLevel) + expectedStars, 0), (profile.StarsAvailable, profile.StarsEarned));
         Assert.AreEqual(1, saved.Profiles.Single(x => x.CharacterId == 2).Level);
     }
 
@@ -147,8 +148,27 @@ public sealed class PlayerProgressTests
     }
 
     [TestMethod]
+    [DataRow(1, 50, 16)]
+    [DataRow(1, 202, 67)]
+    [DataRow(1, 234, 78)]
+    [DataRow(4, 1400, 40)]
+    [DataRow(5, 1795, 13)]
+    [DataRow(12, 9900, 66)]
+    [DataRow(13, 10532, 8)]
+    [DataRow(16, 16033, 15)]
+    [DataRow(16, 16625, 44)]
+    [DataRow(20, 24700, 0)]
+    public void RankLevels_MatchTheRetailCaptures(int level, int totalStars, int expectedPercent)
+    {
+        using var zone = TestZone.Create();
+        Assert.IsTrue(zone.Resources.RankLevels.Load(Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "../../../../Resources/RankLevels.json"))));
+
+        Assert.AreEqual(expectedPercent, zone.Resources.RankLevels.GetRankPercent(level, totalStars - zone.Resources.RankLevels.GetTotalStars(level)));
+    }
+
+    [TestMethod]
     [DataRow(4, 15118)]
-    [DataRow(10, 15263)]
+    [DataRow(10, 15118)]
     [DataRow(20, 15117)]
     public void LevelUpEffect_GrowsWithTheLevel(int rank, int expected) =>
         Assert.AreEqual(expected, Player.GetLevelUpCompositeEffect(rank, 20));

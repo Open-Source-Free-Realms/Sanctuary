@@ -70,6 +70,8 @@ public class RankLevelDefinitionCollection : ObservableConcurrentDictionary<int,
         if (!TryGetValue(level, out var rankLevel) || rankLevel.StarsToNextLevel <= 0)
             return 0;
 
-        return (int)(100.0 * levelXp / rankLevel.StarsToNextLevel);
+        return Math.Min(100, (int)(100.0 * levelXp / rankLevel.StarsToNextLevel));
     }
+
+    public int GetTotalStars(int level) => Values.Where(rankLevel => rankLevel.Level < level).Sum(rankLevel => rankLevel.StarsToNextLevel);
 }

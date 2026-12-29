@@ -482,7 +482,7 @@ public class RewardManager : IRewardManager
             lock (experience.Lock)
             {
                 unsaved = player.Profiles.Where(profile => experience.UnsavedProfileIds.Contains(profile.Id))
-                    .ToDictionary(profile => profile.Id, profile => (profile.Rank, profile.StarsEarned));
+                    .ToDictionary(profile => profile.Id, profile => (profile.Rank, profile.StarsAvailable - _resourceManager.RankLevels.GetTotalStars(profile.Rank)));
 
                 experience.UnsavedProfileIds.Clear();
             }
@@ -519,20 +519,21 @@ public class RewardManager : IRewardManager
     {
         var maxLevel = _resourceManager.RankLevels.MaxLevel;
 
-        profile.StarsEarned += amount;
+        var levelStars = profile.StarsAvailable - _resourceManager.RankLevels.GetTotalStars(profile.Rank) + amount;
 
         while (profile.Rank < maxLevel
             && _resourceManager.RankLevels.TryGetValue(profile.Rank, out var rankLevel)
-            && profile.StarsEarned >= rankLevel.StarsToNextLevel)
+            && levelStars >= rankLevel.StarsToNextLevel)
         {
-            profile.StarsEarned -= rankLevel.StarsToNextLevel;
+            levelStars -= rankLevel.StarsToNextLevel;
             profile.Rank++;
         }
 
         if (profile.Rank >= maxLevel)
-            profile.StarsEarned = 0;
+            levelStars = 0;
 
-        profile.RankPercent = _resourceManager.RankLevels.GetRankPercent(profile.Rank, profile.StarsEarned);
+        profile.StarsAvailable = _resourceManager.RankLevels.GetTotalStars(profile.Rank) + levelStars;
+        profile.RankPercent = _resourceManager.RankLevels.GetRankPercent(profile.Rank, levelStars);
     }
 
     private static void SendItemDefinition(Player player, ClientItemDefinition itemDefinition)
