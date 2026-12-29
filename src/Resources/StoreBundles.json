@@ -132685,5 +132685,1008 @@
         "SkuId":  1,
         "MemberDiscount":  1,
         "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Maskface's Mask",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "69"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950200,
+                            "MarketingItemId":  950200
+                        }
+                    ],
+        "Id":  950220,
+        "NameId":  839,
+        "DescriptionId":  840,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  53,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Hoodie Plaid Jacket",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7617",
+                      "Tint":  "231"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950201,
+                            "MarketingItemId":  950201
+                        }
+                    ],
+        "Id":  950221,
+        "NameId":  9262,
+        "DescriptionId":  9263,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Hoodie Plaid Jacket (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7617",
+                      "Tint":  "236"
+                  },
+        "TintGroup":  "1",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950201,
+                            "MarketingItemId":  950201,
+                            "ImageTintOverride":  "236"
+                        }
+                    ],
+        "Id":  10950221,
+        "NameId":  9262,
+        "DescriptionId":  9263,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Hoodie Plaid Jacket (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7617",
+                      "Tint":  "257"
+                  },
+        "TintGroup":  "3",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950201,
+                            "MarketingItemId":  950201,
+                            "ImageTintOverride":  "257"
+                        }
+                    ],
+        "Id":  30950221,
+        "NameId":  9262,
+        "DescriptionId":  9263,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Hoodie Plaid Jacket (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7617",
+                      "Tint":  "231"
+                  },
+        "TintGroup":  "14",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950201,
+                            "MarketingItemId":  950201,
+                            "ImageTintOverride":  "231"
+                        }
+                    ],
+        "Id":  140950221,
+        "NameId":  9262,
+        "DescriptionId":  9263,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Baron von Darkcheat Costume",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7686"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950202,
+                            "MarketingItemId":  950202
+                        }
+                    ],
+        "Id":  950222,
+        "NameId":  391,
+        "DescriptionId":  392,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Snow Days Unicorn Sweater",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8133",
+                      "Tint":  "249"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950203,
+                            "MarketingItemId":  950203
+                        }
+                    ],
+        "Id":  950223,
+        "NameId":  441217,
+        "DescriptionId":  441232,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Snow Days Unicorn Sweater (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8133",
+                      "Tint":  "228"
+                  },
+        "TintGroup":  "1",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950203,
+                            "MarketingItemId":  950203,
+                            "ImageTintOverride":  "228"
+                        }
+                    ],
+        "Id":  10950223,
+        "NameId":  441217,
+        "DescriptionId":  441232,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Snow Days Unicorn Sweater (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8133",
+                      "Tint":  "255"
+                  },
+        "TintGroup":  "3",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950203,
+                            "MarketingItemId":  950203,
+                            "ImageTintOverride":  "255"
+                        }
+                    ],
+        "Id":  30950223,
+        "NameId":  441217,
+        "DescriptionId":  441232,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Snow Days Unicorn Sweater (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8133",
+                      "Tint":  "243"
+                  },
+        "TintGroup":  "14",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950203,
+                            "MarketingItemId":  950203,
+                            "ImageTintOverride":  "243"
+                        }
+                    ],
+        "Id":  140950223,
+        "NameId":  441217,
+        "DescriptionId":  441232,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Tattered Parachute",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "90"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950205,
+                            "MarketingItemId":  950205
+                        }
+                    ],
+        "Id":  950224,
+        "NameId":  1234,
+        "DescriptionId":  1235,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  96,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Teddy Bear Parachute",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8135",
+                      "Tint":  "260"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950206,
+                            "MarketingItemId":  950206
+                        }
+                    ],
+        "Id":  950225,
+        "NameId":  9297,
+        "DescriptionId":  9298,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  96,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Teddy Bear Parachute (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8135",
+                      "Tint":  "228"
+                  },
+        "TintGroup":  "1",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950206,
+                            "MarketingItemId":  950206,
+                            "ImageTintOverride":  "228"
+                        }
+                    ],
+        "Id":  10950225,
+        "NameId":  9297,
+        "DescriptionId":  9298,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  96,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Teddy Bear Parachute (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8135",
+                      "Tint":  "263"
+                  },
+        "TintGroup":  "3",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950206,
+                            "MarketingItemId":  950206,
+                            "ImageTintOverride":  "263"
+                        }
+                    ],
+        "Id":  30950225,
+        "NameId":  9297,
+        "DescriptionId":  9298,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  96,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Teddy Bear Parachute (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8135",
+                      "Tint":  "256"
+                  },
+        "TintGroup":  "14",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950206,
+                            "MarketingItemId":  950206,
+                            "ImageTintOverride":  "256"
+                        }
+                    ],
+        "Id":  140950225,
+        "NameId":  9297,
+        "DescriptionId":  9298,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  96,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Temporary Snowflake Parachute",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8136"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950207,
+                            "MarketingItemId":  950207
+                        }
+                    ],
+        "Id":  950226,
+        "NameId":  441213,
+        "DescriptionId":  441228,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  96,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Super Spooktacular Parachute",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8579"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950208,
+                            "MarketingItemId":  950208
+                        }
+                    ],
+        "Id":  950227,
+        "NameId":  5102560,
+        "DescriptionId":  441228,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  96,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Epic Villainous Armored Cuirass",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8876"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950209,
+                            "MarketingItemId":  950209
+                        }
+                    ],
+        "Id":  950228,
+        "NameId":  5103255,
+        "DescriptionId":  1114,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Epic Villainous Sabatons",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8877"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950210,
+                            "MarketingItemId":  950210
+                        }
+                    ],
+        "Id":  950229,
+        "NameId":  5103256,
+        "DescriptionId":  1114,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  49,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Epic Villainous Gauntlets",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8878"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950211,
+                            "MarketingItemId":  950211
+                        }
+                    ],
+        "Id":  950230,
+        "NameId":  5103257,
+        "DescriptionId":  1114,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  52,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Epic Villainous Helmet",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8879"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950212,
+                            "MarketingItemId":  950212
+                        }
+                    ],
+        "Id":  950231,
+        "NameId":  5103258,
+        "DescriptionId":  1114,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  53,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Epic Villainous Armored Greaves",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8880"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950213,
+                            "MarketingItemId":  950213
+                        }
+                    ],
+        "Id":  950232,
+        "NameId":  5103259,
+        "DescriptionId":  1114,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  99,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Epic Villainous Armored Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8876"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950209,
+                            "MarketingItemId":  950209
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950210,
+                            "MarketingItemId":  950210
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950211,
+                            "MarketingItemId":  950211
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950212,
+                            "MarketingItemId":  950212
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950213,
+                            "MarketingItemId":  950213
+                        }
+                    ],
+        "Id":  950233,
+        "NameId":  5103063,
+        "DescriptionId":  1114,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Epic Heroic Armored Cuirass",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8882"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950214,
+                            "MarketingItemId":  950214
+                        }
+                    ],
+        "Id":  950234,
+        "NameId":  5103260,
+        "DescriptionId":  1114,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Epic Heroic Sabatons",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8883"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950215,
+                            "MarketingItemId":  950215
+                        }
+                    ],
+        "Id":  950235,
+        "NameId":  5103261,
+        "DescriptionId":  1114,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  49,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Epic Heroic Gauntlets",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8884"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950216,
+                            "MarketingItemId":  950216
+                        }
+                    ],
+        "Id":  950236,
+        "NameId":  5103262,
+        "DescriptionId":  1114,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  52,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Epic Heroic Helmet",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8885"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950217,
+                            "MarketingItemId":  950217
+                        }
+                    ],
+        "Id":  950237,
+        "NameId":  5103263,
+        "DescriptionId":  1114,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  53,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Epic Heroic Armored Greaves",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8886"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950218,
+                            "MarketingItemId":  950218
+                        }
+                    ],
+        "Id":  950238,
+        "NameId":  5103264,
+        "DescriptionId":  1114,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  99,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Epic Heroic Armored Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "8882"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950214,
+                            "MarketingItemId":  950214
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950215,
+                            "MarketingItemId":  950215
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950216,
+                            "MarketingItemId":  950216
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950217,
+                            "MarketingItemId":  950217
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950218,
+                            "MarketingItemId":  950218
+                        }
+                    ],
+        "Id":  950239,
+        "NameId":  5103062,
+        "DescriptionId":  1114,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Scuba Gear Bundle",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4010",
+                      "Tint":  "231"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  57031,
+                            "MarketingItemId":  57031
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  46,
+                            "MarketingItemId":  46
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  57487,
+                            "MarketingItemId":  57487
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  57529,
+                            "MarketingItemId":  57529
+                        }
+                    ],
+        "Id":  950240,
+        "NameId":  435776,
+        "DescriptionId":  435777,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
     }
 ]
