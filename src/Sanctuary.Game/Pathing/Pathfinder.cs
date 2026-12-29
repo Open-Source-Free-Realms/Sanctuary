@@ -4,6 +4,8 @@ using System.Numerics;
 using DotRecast.Core.Numerics;
 using DotRecast.Detour;
 
+using Sanctuary.Core.Extensions;
+
 namespace Sanctuary.Game.Pathing;
 
 
@@ -35,6 +37,9 @@ public sealed class Pathfinder
     public bool TryFindPath(Vector3 startPosition, Vector3 goalPosition, out NavPath path)
     {
         path = new NavPath([], false);
+
+        if (!startPosition.IsValidPosition() || !goalPosition.IsValidPosition())
+            return false;
 
         Query.FindNearestPoly(startPosition.ToRecast(), NearestPolygonExtents, Filter, out var startPolygon, out var start, out _);
         Query.FindNearestPoly(goalPosition.ToRecast(), NearestPolygonExtents, Filter, out var goalPolygon, out var goal, out _);
@@ -92,6 +97,11 @@ public sealed class Pathfinder
 
     public bool TryGetNearestWalkablePoint(Vector3 position, out Vector3 point)
     {
+        point = position;
+
+        if (!position.IsValidPosition())
+            return false;
+
         Query.FindNearestPoly(position.ToRecast(), NearestPolygonExtents, Filter, out var polygon, out var nearest, out _);
 
         point = polygon != 0 ? nearest.ToVector3() : position;

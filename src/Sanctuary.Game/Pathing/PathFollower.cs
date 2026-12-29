@@ -4,6 +4,8 @@ using System.Numerics;
 using DotRecast.Core.Numerics;
 using DotRecast.Detour;
 
+using Sanctuary.Core.Extensions;
+
 namespace Sanctuary.Game.Pathing;
 
 public sealed class PathFollower
@@ -86,7 +88,7 @@ public sealed class PathFollower
 
     private Vector3 SnapToGround(Vector3 position)
     {
-        if (_query is null)
+        if (_query is null || !position.IsValidPosition())
             return position;
 
         var point = position.ToRecast();

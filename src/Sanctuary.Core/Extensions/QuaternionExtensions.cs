@@ -5,6 +5,8 @@ namespace Sanctuary.Core.Extensions;
 
 public static class QuaternionExtensions
 {
+    public static bool IsValidRotation(this Quaternion rotation) => float.IsFinite(rotation.LengthSquared());
+
     public static Quaternion FromHeading(float heading) => new Vector3(MathF.Sin(heading), 0f, MathF.Cos(heading)).ToFlatRotation();
 
     public static Vector3 GetFacing(this Quaternion rotation)

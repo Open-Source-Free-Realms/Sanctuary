@@ -1,10 +1,19 @@
-﻿using System.Numerics;
+﻿using System;
+using System.Numerics;
 
 namespace Sanctuary.Core.Extensions;
 
 public static class Vector3Extensions
 {
     private const float PositionW = 1f;
+
+    // Larger than any zone. Far past this, a navmesh lookup never finishes.
+    private const float MaxCoordinate = 100_000f;
+
+    public static bool IsValidPosition(this Vector3 value)
+    {
+        return MathF.Abs(value.X) <= MaxCoordinate && MathF.Abs(value.Y) <= MaxCoordinate && MathF.Abs(value.Z) <= MaxCoordinate;
+    }
 
     public static Vector4 ToVector4(this Vector3 value)
     {

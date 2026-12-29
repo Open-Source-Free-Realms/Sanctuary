@@ -79,6 +79,17 @@ public static class PacketLoginHandler
 
         using var dbContext = _dbContextFactory.CreateDbContext();
 
+        if (CharacterHelper.IsTooLarge(dbContext, GuidHelper.GetPlayerId(packetLogin.Guid)))
+        {
+            _logger.LogError("{connection} tried to log in with a character that has too many pets or items to load. ( Id: {id} )", connection, GuidHelper.GetPlayerId(packetLogin.Guid));
+
+            connection.Send(packetLoginReply);
+
+            connection.Disconnect();
+
+            return true;
+        }
+
         var character = dbContext.Characters
             .AsNoTrackingWithIdentityResolution()
             .Include(x => x.User)

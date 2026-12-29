@@ -20,32 +20,21 @@ public sealed class RoutineManager
 
     public void SetRoutine(string name, Routine routine)
     {
-        lock (routine)
+        Cancel(name);
+
+        try
         {
-            Routine? previous = null;
-
-            _routines.AddOrUpdate(name, routine, (_, existing) =>
-            {
-                previous = existing;
-                return routine;
-            });
-
-            if (previous is not null)
-                lock (previous)
-                    Interrupt(name, previous);
-
-            try
-            {
-                routine.Start();
-            }
-            catch (Exception ex)
-            {
-                _logger.LogError(ex, "Routine '{name}' threw during Start and will not be scheduled.", name);
-
-                if (_routines.TryRemove(new(name, routine)))
-                    Interrupt(name, routine);
-            }
+            routine.Start();
         }
+        catch (Exception ex)
+        {
+            _logger.LogError(ex, "Routine '{name}' threw during Start and will not be scheduled.", name);
+            Interrupt(name, routine);
+            return;
+        }
+
+        while (!_routines.TryAdd(name, routine))
+            Cancel(name);
     }
 
     public void SetRoutine(string name, Func<bool> onStep, Action? onStart = null, Action? onEnd = null, Action? onInterrupted = null)
