@@ -110,7 +110,14 @@ public class GatewayConnection : UdpConnection
         SendGuildMemberOffline();
 
         // Save before telling login the character is offline, so a quick re-login can't load the data from before this save.
-        SavePlayerToDatabase();
+        try
+        {
+            SavePlayerToDatabase();
+        }
+        catch (Exception ex)
+        {
+            _logger.LogError(ex, "{connection} failed to save character data to database.", this);
+        }
 
         _loginClient.SendCharacterLogout(GuidHelper.GetPlayerId(Player.Guid), _loginSession);
 
@@ -643,12 +650,12 @@ public class GatewayConnection : UdpConnection
             rotation = Player.StartingZoneRotation;
         }
 
-        dbCharacter.PositionX = float.IsNaN(position.X) ? null : position.X;
-        dbCharacter.PositionY = float.IsNaN(position.Y) ? null : position.Y;
-        dbCharacter.PositionZ = float.IsNaN(position.Z) ? null : position.Z;
+        dbCharacter.PositionX = float.IsFinite(position.X) ? position.X : null;
+        dbCharacter.PositionY = float.IsFinite(position.Y) ? position.Y : null;
+        dbCharacter.PositionZ = float.IsFinite(position.Z) ? position.Z : null;
 
-        dbCharacter.RotationX = float.IsNaN(rotation.X) ? null : rotation.X;
-        dbCharacter.RotationZ = float.IsNaN(rotation.Z) ? null : rotation.Z;
+        dbCharacter.RotationX = float.IsFinite(rotation.X) ? rotation.X : null;
+        dbCharacter.RotationZ = float.IsFinite(rotation.Z) ? rotation.Z : null;
 
         dbCharacter.ActiveProfileId = Player.ActiveProfileId;
 
@@ -830,6 +837,9 @@ public class GatewayConnection : UdpConnection
     {
         if (!_options.UseCompression)
             return base.DecryptUserSupplied(destData, sourceData);
+
+        if (sourceData.IsEmpty)
+            return -1;
 
         if (sourceData[0] == 1)
         {

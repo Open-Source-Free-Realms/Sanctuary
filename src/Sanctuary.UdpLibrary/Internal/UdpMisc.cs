@@ -93,10 +93,19 @@ internal static class UdpMisc
 
     internal static int GetVariableValue(ReadOnlySpan<byte> buffer, out int value)
     {
+        // when the buffer is too short, the returned length ends up past the end of it
+        value = 0;
+
         if (buffer[0] == 0xff)
         {
+            if (buffer.Length < 3)
+                return 3;
+
             if (buffer[1] == 0xff && buffer[2] == 0xff)
             {
+                if (buffer.Length < 7)
+                    return 7;
+
                 value = buffer[3] << 24 | buffer[4] << 16 | buffer[5] << 8 | buffer[6];
 
                 return 7;

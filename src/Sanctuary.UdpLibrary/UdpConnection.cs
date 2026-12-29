@@ -44,6 +44,7 @@ public class UdpConnection : PriorityQueueMember
 
     private bool FlaggedPortUnreachable;
     private bool SilentDisconnect;
+    private int NestedPackets;
 
     private UdpReliableChannel[] Channel;
 
@@ -279,6 +280,19 @@ public class UdpConnection : PriorityQueueMember
 
             if (reason != DisconnectReason.ManagerDeleted)
                 UdpManager.CallbackTerminated(this);
+        }
+    }
+
+    // silent, since sending could fail again
+    internal void DropAfterError()
+    {
+        lock (_guard)
+        {
+            if (Status == Status.Disconnected)
+                return;
+
+            SilentDisconnect = true;
+            InternalDisconnect(0, DisconnectReason.CorruptPacket);
         }
     }
 
@@ -597,7 +611,7 @@ public class UdpConnection : PriorityQueueMember
 
                 if (ConnectionConfig.CrcBytes > 0)
                 {
-                    if (finalLen < ConnectionConfig.CrcBytes)
+                    if (finalLen <= ConnectionConfig.CrcBytes)
                     {
                         // invalid packet len
                         CallbackCorruptPacket(data, UdpCorruptionReason.PacketShorterThanCrcBytes);
@@ -725,6 +739,19 @@ public class UdpConnection : PriorityQueueMember
 
     internal void ProcessCookedPacket(Span<byte> data)
     {
+        if (NestedPackets >= Constants.MaxNestedPackets)
+        {
+            CallbackCorruptPacket(data, UdpCorruptionReason.MisformattedGroup);
+            return;
+        }
+
+        NestedPackets++;
+        ProcessCookedPacketContents(data);
+        NestedPackets--;
+    }
+
+    private void ProcessCookedPacketContents(Span<byte> data)
+    {
         var reader = new PacketReader(data);
 
         if (!reader.TryRead(out byte zeroByte))
@@ -785,7 +812,7 @@ public class UdpConnection : PriorityQueueMember
                         if (!string.IsNullOrEmpty(otherSideProtocolName))
                             OtherSideProtocolName = otherSideProtocolName;
 
-                        ConnectionConfig.MaxRawPacketSize = Math.Min(maxRawPacketSize, ConnectionConfig.MaxRawPacketSize);
+                        ConnectionConfig.MaxRawPacketSize = Math.Clamp(maxRawPacketSize, Constants.MinRawPacketSize, ConnectionConfig.MaxRawPacketSize);
 
                         Span<byte> buf = stackalloc byte[21];
 
@@ -1169,7 +1196,7 @@ public class UdpConnection : PriorityQueueMember
                     {
                         ptr += UdpMisc.GetVariableValue(data.Slice(ptr), out var len);
 
-                        if (ptr > endPtr || len > endPtr - ptr)
+                        if (ptr > endPtr || len < 0 || len > endPtr - ptr)
                         {
                             // specified more data in this piece than is left in the entire packet
                             // this is either corruption, or more likely a hacker

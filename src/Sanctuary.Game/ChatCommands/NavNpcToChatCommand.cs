@@ -31,7 +31,7 @@ public class NavNpcToChatCommand : IChatCommand
     public string Usage => "spawn [count] [radius] | moveto [<x> <y> <z>] | chase | stop | despawn";
     public string Description => "Spawns test NPCs in a circle around you and drives them with the new pathfinder: moveto a position (or to you with no position), chase you, stop, or despawn them.";
 
-    public ChatCommandRole RequiredRole => ChatCommandRole.Player;
+    public ChatCommandRole RequiredRole => ChatCommandRole.Admin;
 
     public NavNpcToChatCommand(IChatCommandManager chatCommandManager)
     {

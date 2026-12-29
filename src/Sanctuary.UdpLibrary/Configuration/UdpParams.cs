@@ -15,6 +15,13 @@ public class UdpParams
     public int MaxConnections;
 
     /// <summary>
+    /// This is the maximum number of incoming connections a single IP address can have at once, any more are ignored.
+    /// Keeps one address from using up all of <see cref="MaxConnections"/>. Set to 0 for no limit.
+    /// </summary>
+    /// <remarks>default = 0</remarks>
+    public int MaxConnectionsPerAddress;
+
+    /// <summary>
     /// This is the port number that this manager will use for all incoming and outgoing data. On the client side
     /// this is typically set to 0, which causes the manager object to randomly pick an available port.  On the server
     /// side, this port should be set to a specific value as it will represent the port number that clients will use
@@ -407,6 +414,12 @@ public class UdpParams
     public bool EventQueuing;
 
     /// <summary>
+    /// Whether an error while processing a connection only drops that connection, instead of being thrown out of GiveTime.
+    /// </summary>
+    /// <remarks>default = false</remarks>
+    public bool DropConnectionOnError;
+
+    /// <summary>
     /// Largest application packet to expect incoming on the wire.  This should generally be set liberally as it will
     /// disconnect any connection that tries to send a larger packet than this.  The purpose of this setting it to
     /// prevent hackers from fiddling with the packet-stream and make the server think it has an enormous (gigabytes)
@@ -453,6 +466,7 @@ public class UdpParams
         PortAliveDelay = 0;
         NoDataTimeout = 0;
         MaxConnections = 10;
+        MaxConnectionsPerAddress = 0;
         Port = 0;
         PortRange = 0;
         PooledPacketMax = 1000;
@@ -472,6 +486,7 @@ public class UdpParams
         UdpDriver = null;
         CallbackEventPoolMax = 5000;
         EventQueuing = false;
+        DropConnectionOnError = false;
         ThreadSleepTime = 20;
         ParallelConnectionGiveTime = false;
         IncomingLogicalPacketMax = 20 * 1024 * 1024;

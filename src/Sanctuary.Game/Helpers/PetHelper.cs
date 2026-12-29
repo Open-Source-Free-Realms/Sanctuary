@@ -18,6 +18,9 @@ namespace Sanctuary.Game.Helpers;
 
 public static class PetHelper
 {
+    // Every pet a character owns is loaded and sent to the client at login.
+    public const int MaxPets = 500;
+
     private const int FirstTreasureSpringItemDefinitionId = 23427;
     private const int NoTint = 0;
     private const int LastTreasureSpringItemDefinitionId = 23458;
