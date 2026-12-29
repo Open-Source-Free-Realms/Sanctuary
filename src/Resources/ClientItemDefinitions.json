@@ -10519,7 +10519,8 @@
     "ModelName": "misc_ar_ag_weapon_roses.adr",
     "CategoryId": 12,
     "Rarity": 2,
-    "CompositeEffectId": 15566
+    "CompositeEffectId": 15566,
+    "IsTintable": true
   },
   {
     "Comment": "Striking Serpent Hakama",
@@ -48206,7 +48207,8 @@
     "ModelName": "freestyle_<race>_<gender>_head_beanieknit.adr",
     "CategoryId": 101,
     "NoSale": true,
-    "Rarity": 3
+    "Rarity": 3,
+    "IsTintable": true
   },
   {
     "Comment": "Card Shark Trilby",
@@ -48275,7 +48277,8 @@
     "Slot": 1,
     "ModelName": "freestyle_<race>_<gender>_head_golfhat.adr",
     "CategoryId": 101,
-    "Rarity": 2
+    "Rarity": 2,
+    "IsTintable": true
   },
   {
     "Comment": "Paper Hat",
@@ -48321,7 +48324,8 @@
     "Slot": 1,
     "ModelName": "freestyle_<race>_<gender>_head_tophat.adr",
     "CategoryId": 101,
-    "Rarity": 2
+    "Rarity": 2,
+    "IsTintable": true
   },
   {
     "Comment": "Skater Shorts",
@@ -48368,7 +48372,8 @@
     "Slot": 4,
     "ModelName": "freestyle_<race>_<gender>_legs_skinnylegpants.adr",
     "CategoryId": 104,
-    "Rarity": 2
+    "Rarity": 2,
+    "IsTintable": true
   },
   {
     "Comment": "Forge Tune Apron",
@@ -94058,6 +94063,7 @@
     "Cost": 270,
     "Class": 31,
     "MaxStackSize": -1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "pirate-peg-P",
@@ -94065,7 +94071,9 @@
     "Slot": 5,
     "ModelName": "pet_dog_<descriptor>_feet_bootspegleg.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Doggy Pirate Peg Leg",
@@ -105650,6 +105658,7 @@
     "Cost": 270,
     "Class": 31,
     "MaxStackSize": -1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "pirate-skull-P",
@@ -105657,7 +105666,9 @@
     "Slot": 1,
     "ModelName": "pet_dog_<descriptor>_head_pirate.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Doggy Pirate Hat",
@@ -158299,6 +158310,7 @@
     "Cost": 270,
     "Class": 31,
     "MaxStackSize": -1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "pirate-gold-P",
@@ -158306,7 +158318,9 @@
     "Slot": 6,
     "ModelName": "pet_dog_<descriptor>_shoulders_necklacecoin.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Doggy Pirate Collar",
@@ -182770,6 +182784,7 @@
     "Cost": 270,
     "Class": 31,
     "MaxStackSize": 1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "dumptruck-plain-M",
@@ -182777,7 +182792,9 @@
     "Slot": 1,
     "ModelName": "pet_dog_<descriptor>_head_hardhat.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Doggy Dump Truck Hard Hat",
@@ -379720,6 +379737,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": -1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "pirate-peg-P",
@@ -379727,7 +379745,9 @@
     "Slot": 5,
     "ModelName": "pet_cat_<descriptor>_feet_bootspegleg.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Pirate Peg Leg",
@@ -383594,6 +383614,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": 1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "caster-redtrim-M",
@@ -383601,7 +383622,9 @@
     "Slot": 5,
     "ModelName": "pet_cat_<descriptor>_feet_cuffshoes.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Wizard Shoes",
@@ -385920,6 +385943,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": -1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "racecardriver-snaps-P",
@@ -385927,7 +385951,9 @@
     "Slot": 5,
     "ModelName": "pet_cat_<descriptor>_feet_fingerlessgloveshightop.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Racer Snaps",
@@ -392863,6 +392889,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": 1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "dumptruck-treads-M",
@@ -392870,7 +392897,9 @@
     "Slot": 5,
     "ModelName": "pet_cat_<descriptor>_feet_wheels.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Dump Truck Hard Wheels",
@@ -402380,7 +402409,8 @@
     "Slot": 3,
     "ModelName": "freestyle_<race>_<gender>_chest_tshirtwvest.adr",
     "CategoryId": 103,
-    "Rarity": 2
+    "Rarity": 2,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Ninja Gi",
@@ -404409,6 +404439,7 @@
     "Cost": 270,
     "Class": 31,
     "MaxStackSize": -1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "hawaiian-flowers-P",
@@ -404416,7 +404447,9 @@
     "Slot": 3,
     "ModelName": "pet_dog_<descriptor>_chest_collarshirt.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Doggy Island Shirt",
@@ -409058,6 +409091,7 @@
     "Cost": 270,
     "Class": 31,
     "MaxStackSize": -1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "pirate-belt-P",
@@ -409065,7 +409099,9 @@
     "Slot": 3,
     "ModelName": "pet_dog_<descriptor>_chest_vestshirt.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Doggy Pirate Vest",
@@ -418672,7 +418708,8 @@
     "Slot": 3,
     "ModelName": "pet_dog_<descriptor>_chest_cardboardbot.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "IsTintable": true
   },
   {
     "Comment": "Doggy Cardboard Bot Suit",
@@ -418819,6 +418856,7 @@
     "Cost": 270,
     "Class": 31,
     "MaxStackSize": -1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "cardboardbot-flame-M",
@@ -418826,7 +418864,9 @@
     "Slot": 3,
     "ModelName": "pet_dog_<descriptor>_chest_cardboardbot.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Doggy Cardboard Bot Suit",
@@ -420252,7 +420292,8 @@
     "ModelName": "freestyle_<race>_<gender>_chest_shortslvbaggy.adr",
     "CategoryId": 103,
     "NoSale": true,
-    "Rarity": 3
+    "Rarity": 3,
+    "IsTintable": true
   },
   {
     "Comment": "Skull Strike Hoodie",
@@ -420416,7 +420457,8 @@
     "ModelName": "freestyle_<race>_<gender>_chest_shortslvbag.adr",
     "CategoryId": 103,
     "NoSale": true,
-    "Rarity": 2
+    "Rarity": 2,
+    "IsTintable": true
   },
   {
     "Comment": "Futuristic Shirt",
@@ -501030,7 +501072,8 @@
     "Slot": 3,
     "ModelName": "pet_cat_<descriptor>_chest_cardboardbot.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Cardboard Bot Suit",
@@ -501177,6 +501220,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": -1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "cardboardbot-flame-M",
@@ -501184,7 +501228,9 @@
     "Slot": 3,
     "ModelName": "pet_cat_<descriptor>_chest_cardboardbot.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Cardboard Bot Suit",
@@ -505834,6 +505880,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": 1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "dumptruck-empty-M",
@@ -505841,7 +505888,9 @@
     "Slot": 3,
     "ModelName": "pet_cat_<descriptor>_chest_dumptruck.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Dump Truck Bed",
@@ -511992,6 +512041,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": 1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "viking-harness-M",
@@ -511999,7 +512049,9 @@
     "Slot": 3,
     "ModelName": "pet_cat_<descriptor>_chest_vestplate.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Viking Tunic",
@@ -513393,7 +513445,8 @@
     "Slot": 3,
     "ModelName": "pet_cat_<descriptor>_chest_vestshirthood.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Wizard Robe",
@@ -513540,6 +513593,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": -1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "caster-redtrim-M",
@@ -513547,7 +513601,9 @@
     "Slot": 3,
     "ModelName": "pet_cat_<descriptor>_chest_vestshirthood.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Wizard Robe",
@@ -530427,7 +530483,8 @@
     "Slot": 3,
     "ModelName": "pet_cat_<descriptor>_chest_jacketwjetpack.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Astro Jetpack",
@@ -530574,6 +530631,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": -1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "astronaut-patches-M",
@@ -530581,7 +530639,9 @@
     "Slot": 3,
     "ModelName": "pet_cat_<descriptor>_chest_jacketwjetpack.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Astro Jetpack",
@@ -533450,7 +533510,8 @@
     "Slot": 3,
     "ModelName": "pet_dog_<descriptor>_chest_jacketwjetpack.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "IsTintable": true
   },
   {
     "Comment": "Doggy Astro Jetpack",
@@ -533599,6 +533660,7 @@
     "Cost": 270,
     "Class": 31,
     "MaxStackSize": -1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "astronaut-patches-M",
@@ -533606,7 +533668,9 @@
     "Slot": 3,
     "ModelName": "pet_dog_<descriptor>_chest_jacketwjetpack.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Doggy Astro Jetpack",
@@ -557064,13 +557128,17 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": 1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "frog-spots-M",
     "MemberDiscount": 10,
     "Slot": 3,
     "ModelName": "pet_cat_<descriptor>_chest_animalshirt.adr",
-    "CategoryId": 6
+    "CategoryId": 6,
+    "NoSale": true,
+    "Rarity": 3,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Frog Suit",
@@ -651668,7 +651736,8 @@
     "CategoryId": 103,
     "NoSale": true,
     "Rarity": 3,
-    "DescriptionId": 413532
+    "DescriptionId": 413532,
+    "IsTintable": true
   },
   {
     "Comment": "Wolf T-Shirt",
@@ -654628,7 +654697,8 @@
     "ModelName": "freestyle_<race>_<gender>_chest_shortslvbaggy.adr",
     "CategoryId": 103,
     "NoSale": true,
-    "Rarity": 3
+    "Rarity": 3,
+    "IsTintable": true
   },
   {
     "Comment": "Fan Faire '09 T-Shirt",
@@ -688553,6 +688623,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": 1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "western-hoss-M",
@@ -688560,7 +688631,9 @@
     "Slot": 1,
     "ModelName": "pet_cat_<descriptor>_head_cowboyhoss.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Western Hat",
@@ -690105,6 +690178,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": 1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "caster-redtrim-M",
@@ -690112,7 +690186,9 @@
     "Slot": 1,
     "ModelName": "pet_cat_<descriptor>_head_fez.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Wizard Fez",
@@ -690883,6 +690959,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": 1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "dumptruck-plain-M",
@@ -690890,7 +690967,9 @@
     "Slot": 1,
     "ModelName": "pet_cat_<descriptor>_head_hardhat.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Dump Truck Hard Hat",
@@ -691659,6 +691738,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": 1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "viking-metalrim-M",
@@ -691666,7 +691746,9 @@
     "Slot": 1,
     "ModelName": "pet_cat_<descriptor>_head_helmethornflaps.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Viking Helmet",
@@ -696312,6 +696394,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": 1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "racecardriver-blackgoggles-P",
@@ -696319,7 +696402,9 @@
     "Slot": 1,
     "ModelName": "pet_cat_<descriptor>_head_racehelmet.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Racer Goggles",
@@ -704070,6 +704155,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": 1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "dumptruck-lights-M",
@@ -704077,7 +704163,9 @@
     "Slot": 6,
     "ModelName": "pet_cat_<descriptor>_shoulders_headlights.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Dump Truck Headlights",
@@ -705618,6 +705706,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": -1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "pirate-gold-P",
@@ -705625,7 +705714,9 @@
     "Slot": 6,
     "ModelName": "pet_cat_<descriptor>_shoulders_necklacecoin.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Pirate Collar",
@@ -706396,6 +706487,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": 1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "viking-paw-M",
@@ -706403,7 +706495,9 @@
     "Slot": 6,
     "ModelName": "pet_cat_<descriptor>_shoulders_necklacecoinheavy.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Viking Collar",
@@ -707170,6 +707264,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": 1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "caster-ruby-M",
@@ -707177,7 +707272,9 @@
     "Slot": 6,
     "ModelName": "pet_cat_<descriptor>_shoulders_necklacesmgem.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Wizard Collar",
@@ -710272,6 +710369,7 @@
     "Cost": 270,
     "Class": 31,
     "MaxStackSize": 1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "caster-redtrim-M",
@@ -710279,7 +710377,9 @@
     "Slot": 5,
     "ModelName": "pet_dog_<descriptor>_feet_cuffsshoes.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Doggy Wizard Shoes",
@@ -711824,6 +711924,7 @@
     "Cost": 270,
     "Class": 31,
     "MaxStackSize": 1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "viking-strapped-M",
@@ -711831,7 +711932,9 @@
     "Slot": 5,
     "ModelName": "pet_dog_<descriptor>_feet_leggings.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Doggy Viking Leggings",
@@ -739948,6 +740051,7 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": -1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "astronaut-ridges-M",
@@ -739955,7 +740059,9 @@
     "Slot": 5,
     "ModelName": "pet_cat_<descriptor>_feet_moonboots.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Astro Moon Boots",
@@ -746768,6 +746874,7 @@
     "Cost": 270,
     "Class": 31,
     "MaxStackSize": 1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "astronaut-ridges-M",
@@ -746775,7 +746882,9 @@
     "Slot": 5,
     "ModelName": "pet_dog_<descriptor>_feet_moonboots.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Doggy Astro Moon Boots",
@@ -747544,6 +747653,7 @@
     "Cost": 270,
     "Class": 31,
     "MaxStackSize": -1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "astronaut-ridges-M",
@@ -747551,7 +747661,9 @@
     "Slot": 1,
     "ModelName": "pet_dog_<descriptor>_head_spacehelmet.adr",
     "CategoryId": 6,
-    "Rarity": 3
+    "Rarity": 3,
+    "NoSale": true,
+    "IsTintable": true
   },
   {
     "Comment": "Doggy Astro Helmet",
@@ -767727,7 +767839,8 @@
     "MemberDiscount": 10,
     "Slot": 5,
     "ModelName": "pet_cat_<descriptor>_feet_animalboots.adr",
-    "CategoryId": 6
+    "CategoryId": 6,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Frog Legs",
@@ -767868,13 +767981,17 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": 1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "frog-spots-M",
     "MemberDiscount": 10,
     "Slot": 5,
     "ModelName": "pet_cat_<descriptor>_feet_animalboots.adr",
-    "CategoryId": 6
+    "CategoryId": 6,
+    "NoSale": true,
+    "Rarity": 3,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Frog Legs",
@@ -770825,13 +770942,17 @@
     "Cost": 270,
     "Class": 61,
     "MaxStackSize": -1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "frog-flies-M",
     "MemberDiscount": 10,
     "Slot": 6,
     "ModelName": "pet_cat_<descriptor>_shoulders_lei.adr",
-    "CategoryId": 6
+    "CategoryId": 6,
+    "NoSale": true,
+    "Rarity": 3,
+    "IsTintable": true
   },
   {
     "Comment": "Kitty Frog Fly Collar",
@@ -775991,13 +776112,17 @@
     "Cost": 270,
     "Class": 31,
     "MaxStackSize": -1,
+    "NoTrade": true,
     "MinProfileRank": 1,
     "TintAlias": "dyetint",
     "TextureAlias": "hawaiian-flowers-P",
     "MemberDiscount": 10,
     "Slot": 6,
     "ModelName": "pet_dog_<descriptor>_shoulders_lei.adr",
-    "CategoryId": 6
+    "CategoryId": 6,
+    "NoSale": true,
+    "Rarity": 3,
+    "IsTintable": true
   },
   {
     "Comment": "Doggy Island Lei",
@@ -827873,7 +827998,8 @@
     "ModelName": "wand_ar_ag_weapon_gem.adr",
     "CategoryId": 207,
     "PowerRating": 5,
-    "CompositeEffectId": 5701
+    "CompositeEffectId": 5701,
+    "IsTintable": true
   },
   {
     "Comment": "Void Woven Wand",
@@ -976797,7 +976923,8 @@
     "MemberDiscount": 10,
     "Slot": 1,
     "ModelName": "freestyle_<race>_<gender>_head_baseballcap.adr",
-    "CategoryId": 101
+    "CategoryId": 101,
+    "IsTintable": true
   },
   {
     "Comment": "Duelist Machine Cap",
@@ -1009887,7 +1010014,8 @@
     "MemberDiscount": 10,
     "Slot": 7,
     "ModelName": "misc_ar_ag_weapon_umbrella.adr",
-    "CategoryId": 12
+    "CategoryId": 12,
+    "IsTintable": true
   },
   {
     "Comment": "Umbrella",
@@ -1024729,7 +1024857,8 @@
     "ModelName": "freestyle_<race>_<gender>_head_longfaceanimal.adr",
     "CategoryId": 101,
     "Rarity": 3,
-    "DescriptionId": 413531
+    "DescriptionId": 413531,
+    "IsTintable": true
   },
   {
     "Comment": "Alligator Head",
@@ -1026207,7 +1026336,8 @@
     "ModelName": "freestyle_<race>_<gender>_chest_reptilesuit.adr",
     "CategoryId": 103,
     "Rarity": 3,
-    "DescriptionId": 413528
+    "DescriptionId": 413528,
+    "IsTintable": true
   },
   {
     "Comment": "Alligator Suit",
@@ -1027047,7 +1027177,8 @@
     "ModelName": "freestyle_<race>_<gender>_head_firehydrant.adr",
     "CategoryId": 101,
     "Rarity": 3,
-    "DescriptionId": 413525
+    "DescriptionId": 413525,
+    "IsTintable": true
   },
   {
     "Comment": "Fire Hydrant Hat",
@@ -1147313,7 +1147444,8 @@
     "MemberDiscount": 10,
     "Slot": 7,
     "ModelName": "misc_ar_ag_weapon_palewshovel.adr",
-    "CategoryId": 107
+    "CategoryId": 107,
+    "IsTintable": true
   },
   {
     "Comment": "Black Cat Pail",
@@ -1235947,7 +1236079,7 @@
     "NoSale": true,
     "Rarity": 3
   },
-  { 
+  {
     "Comment": "Chest of Wonders Magical Scimitar",
     "Id": 79523,
     "Type": 1,
@@ -1456054,6 +1456186,1208 @@
     "Slot": 1,
     "ModelName": "pet_dog_<descriptor>_head_antlers.adr",
     "CategoryId": 6,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Vampire Fangs",
+    "Id": 950110,
+    "Type": 1,
+    "NameId": 7364,
+    "DescriptionId": 7366,
+    "Icon": {
+      "Id": 6944
+    },
+    "Cost": 270,
+    "Class": 173,
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TextureAlias": "freestyle-vampireteeth-M",
+    "MemberDiscount": 10,
+    "Slot": 1,
+    "ModelName": "freestyle_<race>_<gender>_head_vampireteeth.adr",
+    "CategoryId": 101,
+    "NoSale": true,
+    "Rarity": 3
+  },
+  {
+    "Comment": "Werewolf Tail",
+    "Id": 950111,
+    "Type": 1,
+    "NameId": 7363,
+    "DescriptionId": 7365,
+    "Icon": {
+      "Id": 6938,
+      "TintId": 245
+    },
+    "Cost": 270,
+    "Class": 173,
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "freestyle-werewolftail-M",
+    "MemberDiscount": 10,
+    "Slot": 6,
+    "ModelName": "freestyle_<race>_<gender>_shoulders_werewolftail.adr",
+    "CategoryId": 106,
+    "NoSale": true,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Vampire Outfit",
+    "Id": 950112,
+    "Type": 1,
+    "NameId": 14688,
+    "DescriptionId": 14689,
+    "Icon": {
+      "Id": 6928,
+      "TintId": 245
+    },
+    "Cost": 270,
+    "Class": 173,
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "freestyle-vampire-M",
+    "MemberDiscount": 10,
+    "Slot": 17,
+    "ModelName": "freestyle_<race>_f_chest_vampiresuitgirly.adr",
+    "CategoryId": 201,
+    "NoSale": true,
+    "Rarity": 3,
+    "GenderUsage": 2,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Super Hero Outfit",
+    "Id": 950113,
+    "Type": 1,
+    "NameId": 9194,
+    "DescriptionId": 9195,
+    "Icon": {
+      "Id": 6943,
+      "TintId": 249
+    },
+    "Cost": 270,
+    "Class": 173,
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "freestyle-superhero-M",
+    "MemberDiscount": 10,
+    "Slot": 17,
+    "ModelName": "freestyle_<race>_f_chest_superherocostume.adr",
+    "CategoryId": 201,
+    "NoSale": true,
+    "Rarity": 3,
+    "GenderUsage": 2,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Sci-fi Outfit",
+    "Id": 950114,
+    "Type": 1,
+    "NameId": 30185,
+    "DescriptionId": 30191,
+    "Icon": {
+      "Id": 6958,
+      "TintId": 249
+    },
+    "Cost": 270,
+    "Class": 173,
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "freestyle-girlyscificostume-M",
+    "MemberDiscount": 10,
+    "Slot": 17,
+    "ModelName": "freestyle_<race>_f_chest_girlyscificostume.adr",
+    "CategoryId": 201,
+    "NoSale": true,
+    "Rarity": 3,
+    "GenderUsage": 2,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Queen's Outfit",
+    "Id": 950115,
+    "Type": 1,
+    "NameId": 30186,
+    "DescriptionId": 30192,
+    "Icon": {
+      "Id": 6970,
+      "TintId": 249
+    },
+    "Cost": 270,
+    "Class": 173,
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "freestyle-plain-M",
+    "MemberDiscount": 10,
+    "Slot": 17,
+    "ModelName": "freestyle_<race>_f_chest_queensuit.adr",
+    "CategoryId": 201,
+    "NoSale": true,
+    "Rarity": 3,
+    "GenderUsage": 2,
+    "IsTintable": true
+  },
+  {
+    "Comment": "The Creature Outfit",
+    "Id": 950116,
+    "Type": 1,
+    "NameId": 9196,
+    "DescriptionId": 9197,
+    "Icon": {
+      "Id": 6950,
+      "TintId": 249
+    },
+    "Cost": 270,
+    "Class": 173,
+    "MaxStackSize": -1,
+    "NoTrade": true,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "freestyle-watermonster-M",
+    "MemberDiscount": 10,
+    "Slot": 17,
+    "ModelName": "freestyle_<race>_<gender>_chest_watermonstercostume.adr",
+    "CategoryId": 201,
+    "NoSale": true,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Doggy Astro Jetpack (community colour, temporary)",
+    "Id": 20029816,
+    "Type": 3,
+    "NameId": 89163,
+    "DescriptionId": 95210,
+    "Icon": {
+      "Id": 2995,
+      "TintId": 256
+    },
+    "Cost": 270,
+    "Class": 31,
+    "MaxStackSize": -1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "astronaut-patches-M",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "pet_dog_<descriptor>_chest_jacketwjetpack.adr",
+    "CategoryId": 6,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Doggy Astro Jetpack (community colour, temporary)",
+    "Id": 30029816,
+    "Type": 3,
+    "NameId": 89163,
+    "DescriptionId": 95210,
+    "Icon": {
+      "Id": 2995,
+      "TintId": 246
+    },
+    "Cost": 270,
+    "Class": 31,
+    "MaxStackSize": -1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "astronaut-patches-M",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "pet_dog_<descriptor>_chest_jacketwjetpack.adr",
+    "CategoryId": 6,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Doggy Astro Jetpack (community colour, temporary)",
+    "Id": 140029816,
+    "Type": 3,
+    "NameId": 89163,
+    "DescriptionId": 95210,
+    "Icon": {
+      "Id": 2995,
+      "TintId": 256
+    },
+    "Cost": 270,
+    "Class": 31,
+    "MaxStackSize": -1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "astronaut-patches-M",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "pet_dog_<descriptor>_chest_jacketwjetpack.adr",
+    "CategoryId": 6,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Doggy Cardboard Bot Suit (community colour, temporary)",
+    "Id": 20010014,
+    "Type": 3,
+    "NameId": 12846,
+    "DescriptionId": 14150,
+    "Icon": {
+      "Id": 2988,
+      "TintId": 234
+    },
+    "Cost": 270,
+    "Class": 31,
+    "MaxStackSize": -1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "cardboardbot-flame-M",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "pet_dog_<descriptor>_chest_cardboardbot.adr",
+    "CategoryId": 6,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Doggy Cardboard Bot Suit (community colour, temporary)",
+    "Id": 30010014,
+    "Type": 3,
+    "NameId": 12846,
+    "DescriptionId": 14150,
+    "Icon": {
+      "Id": 2988,
+      "TintId": 263
+    },
+    "Cost": 270,
+    "Class": 31,
+    "MaxStackSize": -1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "cardboardbot-flame-M",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "pet_dog_<descriptor>_chest_cardboardbot.adr",
+    "CategoryId": 6,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Doggy Cardboard Bot Suit (community colour, temporary)",
+    "Id": 140010014,
+    "Type": 3,
+    "NameId": 12846,
+    "DescriptionId": 14150,
+    "Icon": {
+      "Id": 2988,
+      "TintId": 245
+    },
+    "Cost": 270,
+    "Class": 31,
+    "MaxStackSize": -1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "cardboardbot-flame-M",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "pet_dog_<descriptor>_chest_cardboardbot.adr",
+    "CategoryId": 6,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Kitty Astro Jetpack (community colour, temporary)",
+    "Id": 20029116,
+    "Type": 3,
+    "NameId": 88463,
+    "DescriptionId": 95210,
+    "Icon": {
+      "Id": 2882,
+      "TintId": 256
+    },
+    "Cost": 270,
+    "Class": 61,
+    "MaxStackSize": -1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "astronaut-patches-M",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "pet_cat_<descriptor>_chest_jacketwjetpack.adr",
+    "CategoryId": 6,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Kitty Astro Jetpack (community colour, temporary)",
+    "Id": 30029116,
+    "Type": 3,
+    "NameId": 88463,
+    "DescriptionId": 95210,
+    "Icon": {
+      "Id": 2882,
+      "TintId": 251
+    },
+    "Cost": 270,
+    "Class": 61,
+    "MaxStackSize": -1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "astronaut-patches-M",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "pet_cat_<descriptor>_chest_jacketwjetpack.adr",
+    "CategoryId": 6,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Kitty Astro Jetpack (community colour, temporary)",
+    "Id": 140029116,
+    "Type": 3,
+    "NameId": 88463,
+    "DescriptionId": 95210,
+    "Icon": {
+      "Id": 2882,
+      "TintId": 256
+    },
+    "Cost": 270,
+    "Class": 61,
+    "MaxStackSize": -1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "astronaut-patches-M",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "pet_cat_<descriptor>_chest_jacketwjetpack.adr",
+    "CategoryId": 6,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Kitty Cardboard Bot Suit (community colour, temporary)",
+    "Id": 20024209,
+    "Type": 3,
+    "NameId": 19783,
+    "DescriptionId": 14150,
+    "Icon": {
+      "Id": 2875,
+      "TintId": 233
+    },
+    "Cost": 270,
+    "Class": 61,
+    "MaxStackSize": -1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "cardboardbot-flame-M",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "pet_cat_<descriptor>_chest_cardboardbot.adr",
+    "CategoryId": 6,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Kitty Cardboard Bot Suit (community colour, temporary)",
+    "Id": 30024209,
+    "Type": 3,
+    "NameId": 19783,
+    "DescriptionId": 14150,
+    "Icon": {
+      "Id": 2875,
+      "TintId": 230
+    },
+    "Cost": 270,
+    "Class": 61,
+    "MaxStackSize": -1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "cardboardbot-flame-M",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "pet_cat_<descriptor>_chest_cardboardbot.adr",
+    "CategoryId": 6,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Kitty Cardboard Bot Suit (community colour, temporary)",
+    "Id": 140024209,
+    "Type": 3,
+    "NameId": 19783,
+    "DescriptionId": 14150,
+    "Icon": {
+      "Id": 2875,
+      "TintId": 264
+    },
+    "Cost": 270,
+    "Class": 61,
+    "MaxStackSize": -1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "cardboardbot-flame-M",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "pet_cat_<descriptor>_chest_cardboardbot.adr",
+    "CategoryId": 6,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Kitty Wizard Robe (community colour, temporary)",
+    "Id": 20024769,
+    "Type": 3,
+    "NameId": 79732,
+    "DescriptionId": 83316,
+    "Icon": {
+      "Id": 2907,
+      "TintId": 233
+    },
+    "Cost": 270,
+    "Class": 61,
+    "MaxStackSize": -1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "caster-redtrim-M",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "pet_cat_<descriptor>_chest_vestshirthood.adr",
+    "CategoryId": 6,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Kitty Wizard Robe (community colour, temporary)",
+    "Id": 30024769,
+    "Type": 3,
+    "NameId": 79732,
+    "DescriptionId": 83316,
+    "Icon": {
+      "Id": 2907,
+      "TintId": 230
+    },
+    "Cost": 270,
+    "Class": 61,
+    "MaxStackSize": -1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "caster-redtrim-M",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "pet_cat_<descriptor>_chest_vestshirthood.adr",
+    "CategoryId": 6,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Kitty Wizard Robe (community colour, temporary)",
+    "Id": 140024769,
+    "Type": 3,
+    "NameId": 79732,
+    "DescriptionId": 83316,
+    "Icon": {
+      "Id": 2907,
+      "TintId": 264
+    },
+    "Cost": 270,
+    "Class": 61,
+    "MaxStackSize": -1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "caster-redtrim-M",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "pet_cat_<descriptor>_chest_vestshirthood.adr",
+    "CategoryId": 6,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Kitty Frog Legs (community colour, temporary)",
+    "Id": 20034568,
+    "Type": 3,
+    "NameId": 110377,
+    "DescriptionId": 18417,
+    "Icon": {
+      "Id": 2910,
+      "TintId": 232
+    },
+    "Cost": 270,
+    "Class": 61,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "frog-spots-M",
+    "MemberDiscount": 10,
+    "Slot": 5,
+    "ModelName": "pet_cat_<descriptor>_feet_animalboots.adr",
+    "CategoryId": 6,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Kitty Frog Legs (community colour, temporary)",
+    "Id": 30034568,
+    "Type": 3,
+    "NameId": 110377,
+    "DescriptionId": 18417,
+    "Icon": {
+      "Id": 2910,
+      "TintId": 246
+    },
+    "Cost": 270,
+    "Class": 61,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "frog-spots-M",
+    "MemberDiscount": 10,
+    "Slot": 5,
+    "ModelName": "pet_cat_<descriptor>_feet_animalboots.adr",
+    "CategoryId": 6,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Kitty Frog Legs (community colour, temporary)",
+    "Id": 140034568,
+    "Type": 3,
+    "NameId": 110377,
+    "DescriptionId": 18417,
+    "Icon": {
+      "Id": 2910,
+      "TintId": 263
+    },
+    "Cost": 270,
+    "Class": 61,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "frog-spots-M",
+    "MemberDiscount": 10,
+    "Slot": 5,
+    "ModelName": "pet_cat_<descriptor>_feet_animalboots.adr",
+    "CategoryId": 6,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Black Cat Pail (community colour, temporary)",
+    "Id": 20069561,
+    "Type": 1,
+    "NameId": 119243,
+    "DescriptionId": 119306,
+    "Icon": {
+      "Id": 4752,
+      "TintId": 249
+    },
+    "Cost": 50,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "freestyle-cat-M",
+    "MemberDiscount": 10,
+    "Slot": 7,
+    "ModelName": "misc_ar_ag_weapon_palewshovel.adr",
+    "CategoryId": 107,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Black Cat Pail (community colour, temporary)",
+    "Id": 30069561,
+    "Type": 1,
+    "NameId": 119243,
+    "DescriptionId": 119306,
+    "Icon": {
+      "Id": 4752,
+      "TintId": 257
+    },
+    "Cost": 50,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "freestyle-cat-M",
+    "MemberDiscount": 10,
+    "Slot": 7,
+    "ModelName": "misc_ar_ag_weapon_palewshovel.adr",
+    "CategoryId": 107,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Black Cat Pail (community colour, temporary)",
+    "Id": 140069561,
+    "Type": 1,
+    "NameId": 119243,
+    "DescriptionId": 119306,
+    "Icon": {
+      "Id": 4752,
+      "TintId": 231
+    },
+    "Cost": 50,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "freestyle-cat-M",
+    "MemberDiscount": 10,
+    "Slot": 7,
+    "ModelName": "misc_ar_ag_weapon_palewshovel.adr",
+    "CategoryId": 107,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Duelist Machine Cap (community colour, temporary)",
+    "Id": 10051122,
+    "Type": 1,
+    "NameId": 143004,
+    "DescriptionId": 145729,
+    "Icon": {
+      "Id": 3409,
+      "TintId": 233
+    },
+    "Cost": 50,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "cardduelist-mechanical-L1",
+    "MemberDiscount": 10,
+    "Slot": 1,
+    "ModelName": "freestyle_<race>_<gender>_head_baseballcap.adr",
+    "CategoryId": 101,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Duelist Machine Cap (community colour, temporary)",
+    "Id": 20051122,
+    "Type": 1,
+    "NameId": 143004,
+    "DescriptionId": 145729,
+    "Icon": {
+      "Id": 3409,
+      "TintId": 245
+    },
+    "Cost": 50,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "cardduelist-mechanical-L1",
+    "MemberDiscount": 10,
+    "Slot": 1,
+    "ModelName": "freestyle_<race>_<gender>_head_baseballcap.adr",
+    "CategoryId": 101,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Duelist Machine Cap (community colour, temporary)",
+    "Id": 140051122,
+    "Type": 1,
+    "NameId": 143004,
+    "DescriptionId": 145729,
+    "Icon": {
+      "Id": 3409,
+      "TintId": 263
+    },
+    "Cost": 50,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "cardduelist-mechanical-L1",
+    "MemberDiscount": 10,
+    "Slot": 1,
+    "ModelName": "freestyle_<race>_<gender>_head_baseballcap.adr",
+    "CategoryId": 101,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Umbrella (community colour, temporary)",
+    "Id": 20055126,
+    "Type": 1,
+    "NameId": 385145,
+    "Icon": {
+      "Id": 3225,
+      "TintId": 232
+    },
+    "Cost": 270,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "adventurer-plain-M",
+    "MemberDiscount": 10,
+    "Slot": 7,
+    "ModelName": "misc_ar_ag_weapon_umbrella.adr",
+    "CategoryId": 12,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Umbrella (community colour, temporary)",
+    "Id": 30055126,
+    "Type": 1,
+    "NameId": 385145,
+    "Icon": {
+      "Id": 3225,
+      "TintId": 244
+    },
+    "Cost": 270,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "adventurer-plain-M",
+    "MemberDiscount": 10,
+    "Slot": 7,
+    "ModelName": "misc_ar_ag_weapon_umbrella.adr",
+    "CategoryId": 12,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Umbrella (community colour, temporary)",
+    "Id": 140055126,
+    "Type": 1,
+    "NameId": 385145,
+    "Icon": {
+      "Id": 3225,
+      "TintId": 256
+    },
+    "Cost": 270,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "adventurer-plain-M",
+    "MemberDiscount": 10,
+    "Slot": 7,
+    "ModelName": "misc_ar_ag_weapon_umbrella.adr",
+    "CategoryId": 12,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fan Faire '09 T-Shirt (community colour, temporary)",
+    "Id": 10056689,
+    "Type": 1,
+    "NameId": 392941,
+    "Icon": {
+      "Id": 3839,
+      "TintId": 232
+    },
+    "Cost": 270,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "adventurer-fanfaire-P",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "freestyle_<race>_<gender>_chest_shortslvbaggy.adr",
+    "CategoryId": 103,
+    "NoSale": true,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fan Faire '09 T-Shirt (community colour, temporary)",
+    "Id": 20056689,
+    "Type": 1,
+    "NameId": 392941,
+    "Icon": {
+      "Id": 3839,
+      "TintId": 233
+    },
+    "Cost": 270,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "adventurer-fanfaire-P",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "freestyle_<race>_<gender>_chest_shortslvbaggy.adr",
+    "CategoryId": 103,
+    "NoSale": true,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fan Faire '09 T-Shirt (community colour, temporary)",
+    "Id": 140056689,
+    "Type": 1,
+    "NameId": 392941,
+    "Icon": {
+      "Id": 3839,
+      "TintId": 263
+    },
+    "Cost": 270,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "adventurer-fanfaire-P",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "freestyle_<race>_<gender>_chest_shortslvbaggy.adr",
+    "CategoryId": 103,
+    "NoSale": true,
+    "Rarity": 3,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Alligator Head (community colour, temporary)",
+    "Id": 10056061,
+    "Type": 1,
+    "NameId": 392380,
+    "Icon": {
+      "Id": 4455,
+      "TintId": 253
+    },
+    "Cost": 270,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "adventurer-alligatorscales-P",
+    "MemberDiscount": 10,
+    "Slot": 1,
+    "ModelName": "freestyle_<race>_<gender>_head_longfaceanimal.adr",
+    "CategoryId": 101,
+    "Rarity": 3,
+    "DescriptionId": 413531,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Alligator Head (community colour, temporary)",
+    "Id": 20056061,
+    "Type": 1,
+    "NameId": 392380,
+    "Icon": {
+      "Id": 4455,
+      "TintId": 235
+    },
+    "Cost": 270,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "adventurer-alligatorscales-P",
+    "MemberDiscount": 10,
+    "Slot": 1,
+    "ModelName": "freestyle_<race>_<gender>_head_longfaceanimal.adr",
+    "CategoryId": 101,
+    "Rarity": 3,
+    "DescriptionId": 413531,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Alligator Head (community colour, temporary)",
+    "Id": 140056061,
+    "Type": 1,
+    "NameId": 392380,
+    "Icon": {
+      "Id": 4455,
+      "TintId": 231
+    },
+    "Cost": 270,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "adventurer-alligatorscales-P",
+    "MemberDiscount": 10,
+    "Slot": 1,
+    "ModelName": "freestyle_<race>_<gender>_head_longfaceanimal.adr",
+    "CategoryId": 101,
+    "Rarity": 3,
+    "DescriptionId": 413531,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Alligator Suit (community colour, temporary)",
+    "Id": 10056128,
+    "Type": 1,
+    "NameId": 392345,
+    "Icon": {
+      "Id": 3836,
+      "TintId": 235
+    },
+    "Cost": 270,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "adventurer-alligator-P",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "freestyle_<race>_<gender>_chest_reptilesuit.adr",
+    "CategoryId": 103,
+    "Rarity": 3,
+    "DescriptionId": 413528,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Alligator Suit (community colour, temporary)",
+    "Id": 20056128,
+    "Type": 1,
+    "NameId": 392345,
+    "Icon": {
+      "Id": 3836,
+      "TintId": 232
+    },
+    "Cost": 270,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "adventurer-alligator-P",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "freestyle_<race>_<gender>_chest_reptilesuit.adr",
+    "CategoryId": 103,
+    "Rarity": 3,
+    "DescriptionId": 413528,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Alligator Suit (community colour, temporary)",
+    "Id": 140056128,
+    "Type": 1,
+    "NameId": 392345,
+    "Icon": {
+      "Id": 3836,
+      "TintId": 263
+    },
+    "Cost": 270,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "adventurer-alligator-P",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "freestyle_<race>_<gender>_chest_reptilesuit.adr",
+    "CategoryId": 103,
+    "Rarity": 3,
+    "DescriptionId": 413528,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fire Hydrant Hat (community colour, temporary)",
+    "Id": 20056166,
+    "Type": 1,
+    "NameId": 392450,
+    "Icon": {
+      "Id": 4302,
+      "TintId": 260
+    },
+    "Cost": 270,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "adventurer-firehydrant-M",
+    "MemberDiscount": 10,
+    "Slot": 1,
+    "ModelName": "freestyle_<race>_<gender>_head_firehydrant.adr",
+    "CategoryId": 101,
+    "Rarity": 3,
+    "DescriptionId": 413525,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fire Hydrant Hat (community colour, temporary)",
+    "Id": 30056166,
+    "Type": 1,
+    "NameId": 392450,
+    "Icon": {
+      "Id": 4302,
+      "TintId": 244
+    },
+    "Cost": 270,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "adventurer-firehydrant-M",
+    "MemberDiscount": 10,
+    "Slot": 1,
+    "ModelName": "freestyle_<race>_<gender>_head_firehydrant.adr",
+    "CategoryId": 101,
+    "Rarity": 3,
+    "DescriptionId": 413525,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fire Hydrant Hat (community colour, temporary)",
+    "Id": 140056166,
+    "Type": 1,
+    "NameId": 392450,
+    "Icon": {
+      "Id": 4302,
+      "TintId": 256
+    },
+    "Cost": 270,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "adventurer-firehydrant-M",
+    "MemberDiscount": 10,
+    "Slot": 1,
+    "ModelName": "freestyle_<race>_<gender>_head_firehydrant.adr",
+    "CategoryId": 101,
+    "Rarity": 3,
+    "DescriptionId": 413525,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Wolf T-Shirt (community colour, temporary)",
+    "Id": 10056412,
+    "Type": 1,
+    "NameId": 392696,
+    "Icon": {
+      "Id": 3841,
+      "TintId": 228
+    },
+    "Cost": 270,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "adventurer-wolf-P",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "freestyle_<race>_<gender>_chest_shortslvbaggy.adr",
+    "CategoryId": 103,
+    "NoSale": true,
+    "Rarity": 3,
+    "DescriptionId": 413532,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Wolf T-Shirt (community colour, temporary)",
+    "Id": 20056412,
+    "Type": 1,
+    "NameId": 392696,
+    "Icon": {
+      "Id": 3841,
+      "TintId": 237
+    },
+    "Cost": 270,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "adventurer-wolf-P",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "freestyle_<race>_<gender>_chest_shortslvbaggy.adr",
+    "CategoryId": 103,
+    "NoSale": true,
+    "Rarity": 3,
+    "DescriptionId": 413532,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Wolf T-Shirt (community colour, temporary)",
+    "Id": 140056412,
+    "Type": 1,
+    "NameId": 392696,
+    "Icon": {
+      "Id": 3841,
+      "TintId": 263
+    },
+    "Cost": 270,
+    "Class": 1,
+    "MaxStackSize": 1,
+    "MinProfileRank": 1,
+    "TintAlias": "dyetint",
+    "TextureAlias": "adventurer-wolf-P",
+    "MemberDiscount": 10,
+    "Slot": 3,
+    "ModelName": "freestyle_<race>_<gender>_chest_shortslvbaggy.adr",
+    "CategoryId": 103,
+    "NoSale": true,
+    "Rarity": 3,
+    "DescriptionId": 413532,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fiery Wand (community colour, temporary)",
+    "Id": 20038693,
+    "Type": 1,
+    "NameId": 71957,
+    "DescriptionId": 1114,
+    "Icon": {
+      "Id": 3162,
+      "TintId": 258
+    },
+    "Cost": 1913,
+    "Class": 10,
+    "MaxStackSize": 1,
+    "MinProfileRank": 17,
+    "TintAlias": "dyetint",
+    "TextureAlias": "wizard-maze-L4",
+    "MemberDiscount": 10,
+    "Slot": 7,
+    "ModelName": "wand_ar_ag_weapon_gem.adr",
+    "CategoryId": 207,
+    "PowerRating": 5,
+    "CompositeEffectId": 5701,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fiery Wand (community colour, temporary)",
+    "Id": 30038693,
+    "Type": 1,
+    "NameId": 71957,
+    "DescriptionId": 1114,
+    "Icon": {
+      "Id": 3162,
+      "TintId": 240
+    },
+    "Cost": 1913,
+    "Class": 10,
+    "MaxStackSize": 1,
+    "MinProfileRank": 17,
+    "TintAlias": "dyetint",
+    "TextureAlias": "wizard-maze-L4",
+    "MemberDiscount": 10,
+    "Slot": 7,
+    "ModelName": "wand_ar_ag_weapon_gem.adr",
+    "CategoryId": 207,
+    "PowerRating": 5,
+    "CompositeEffectId": 5701,
+    "IsTintable": true
+  },
+  {
+    "Comment": "Fiery Wand (community colour, temporary)",
+    "Id": 140038693,
+    "Type": 1,
+    "NameId": 71957,
+    "DescriptionId": 1114,
+    "Icon": {
+      "Id": 3162,
+      "TintId": 243
+    },
+    "Cost": 1913,
+    "Class": 10,
+    "MaxStackSize": 1,
+    "MinProfileRank": 17,
+    "TintAlias": "dyetint",
+    "TextureAlias": "wizard-maze-L4",
+    "MemberDiscount": 10,
+    "Slot": 7,
+    "ModelName": "wand_ar_ag_weapon_gem.adr",
+    "CategoryId": 207,
+    "PowerRating": 5,
+    "CompositeEffectId": 5701,
     "IsTintable": true
   }
 ]

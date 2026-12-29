@@ -13786,7 +13786,8 @@
   },
   {
     "Id": 38693,
-    "CategoryId": 207
+    "CategoryId": 207,
+    "TintGroupId": 1
   },
   {
     "Id": 38694,
@@ -16541,7 +16542,8 @@
   },
   {
     "Id": 55126,
-    "CategoryId": 12
+    "CategoryId": 12,
+    "TintGroupId": 1
   },
   {
     "Id": 55149,
@@ -17666,7 +17668,8 @@
   },
   {
     "Id": 69561,
-    "CategoryId": 107
+    "CategoryId": 107,
+    "TintGroupId": 1
   },
   {
     "Id": 69596,
@@ -27180,11 +27183,13 @@
   },
   {
     "Id": 56061,
-    "CategoryId": 101
+    "CategoryId": 101,
+    "TintGroupId": 3
   },
   {
     "Id": 56128,
-    "CategoryId": 103
+    "CategoryId": 103,
+    "TintGroupId": 3
   },
   {
     "Id": 56236,
@@ -27231,7 +27236,8 @@
   },
   {
     "Id": 56689,
-    "CategoryId": 103
+    "CategoryId": 103,
+    "TintGroupId": 3
   },
   {
     "Id": 37287,
@@ -27239,7 +27245,8 @@
   },
   {
     "Id": 56166,
-    "CategoryId": 101
+    "CategoryId": 101,
+    "TintGroupId": 1
   },
   {
     "Id": 6791,
@@ -27394,7 +27401,8 @@
   },
   {
     "Id": 56412,
-    "CategoryId": 103
+    "CategoryId": 103,
+    "TintGroupId": 3
   },
   {
     "Id": 33377,
@@ -27443,7 +27451,8 @@
   },
   {
     "Id": 51122,
-    "CategoryId": 101
+    "CategoryId": 101,
+    "TintGroupId": 3
   },
   {
     "Id": 65833,
@@ -80823,7 +80832,8 @@
   },
   {
     "Id": 34568,
-    "CategoryId": 6
+    "CategoryId": 6,
+    "TintGroupId": 1
   },
   {
     "Id": 24629,
@@ -81370,5 +81380,300 @@
   {
     "Id": 11012,
     "CategoryId": 14
+  },
+  {
+    "Id": 29816,
+    "CategoryId": 6,
+    "TintGroupId": 1
+  },
+  {
+    "Comment": "Doggy Astro Jetpack (community colour, temporary)",
+    "Id": 20029816,
+    "CategoryId": 6,
+    "TintGroupId": 2
+  },
+  {
+    "Comment": "Doggy Astro Jetpack (community colour, temporary)",
+    "Id": 30029816,
+    "CategoryId": 6,
+    "TintGroupId": 3
+  },
+  {
+    "Comment": "Doggy Astro Jetpack (community colour, temporary)",
+    "Id": 140029816,
+    "CategoryId": 6,
+    "TintGroupId": 14
+  },
+  {
+    "Id": 10014,
+    "CategoryId": 6,
+    "TintGroupId": 1
+  },
+  {
+    "Comment": "Doggy Cardboard Bot Suit (community colour, temporary)",
+    "Id": 20010014,
+    "CategoryId": 6,
+    "TintGroupId": 2
+  },
+  {
+    "Comment": "Doggy Cardboard Bot Suit (community colour, temporary)",
+    "Id": 30010014,
+    "CategoryId": 6,
+    "TintGroupId": 3
+  },
+  {
+    "Comment": "Doggy Cardboard Bot Suit (community colour, temporary)",
+    "Id": 140010014,
+    "CategoryId": 6,
+    "TintGroupId": 14
+  },
+  {
+    "Id": 29116,
+    "CategoryId": 6,
+    "TintGroupId": 1
+  },
+  {
+    "Comment": "Kitty Astro Jetpack (community colour, temporary)",
+    "Id": 20029116,
+    "CategoryId": 6,
+    "TintGroupId": 2
+  },
+  {
+    "Comment": "Kitty Astro Jetpack (community colour, temporary)",
+    "Id": 30029116,
+    "CategoryId": 6,
+    "TintGroupId": 3
+  },
+  {
+    "Comment": "Kitty Astro Jetpack (community colour, temporary)",
+    "Id": 140029116,
+    "CategoryId": 6,
+    "TintGroupId": 14
+  },
+  {
+    "Id": 24209,
+    "CategoryId": 6,
+    "TintGroupId": 1
+  },
+  {
+    "Comment": "Kitty Cardboard Bot Suit (community colour, temporary)",
+    "Id": 20024209,
+    "CategoryId": 6,
+    "TintGroupId": 2
+  },
+  {
+    "Comment": "Kitty Cardboard Bot Suit (community colour, temporary)",
+    "Id": 30024209,
+    "CategoryId": 6,
+    "TintGroupId": 3
+  },
+  {
+    "Comment": "Kitty Cardboard Bot Suit (community colour, temporary)",
+    "Id": 140024209,
+    "CategoryId": 6,
+    "TintGroupId": 14
+  },
+  {
+    "Id": 24769,
+    "CategoryId": 6,
+    "TintGroupId": 1
+  },
+  {
+    "Comment": "Kitty Wizard Robe (community colour, temporary)",
+    "Id": 20024769,
+    "CategoryId": 6,
+    "TintGroupId": 2
+  },
+  {
+    "Comment": "Kitty Wizard Robe (community colour, temporary)",
+    "Id": 30024769,
+    "CategoryId": 6,
+    "TintGroupId": 3
+  },
+  {
+    "Comment": "Kitty Wizard Robe (community colour, temporary)",
+    "Id": 140024769,
+    "CategoryId": 6,
+    "TintGroupId": 14
+  },
+  {
+    "Comment": "Kitty Frog Legs (community colour, temporary)",
+    "Id": 20034568,
+    "CategoryId": 6,
+    "TintGroupId": 2
+  },
+  {
+    "Comment": "Kitty Frog Legs (community colour, temporary)",
+    "Id": 30034568,
+    "CategoryId": 6,
+    "TintGroupId": 3
+  },
+  {
+    "Comment": "Kitty Frog Legs (community colour, temporary)",
+    "Id": 140034568,
+    "CategoryId": 6,
+    "TintGroupId": 14
+  },
+  {
+    "Comment": "Black Cat Pail (community colour, temporary)",
+    "Id": 20069561,
+    "CategoryId": 107,
+    "TintGroupId": 2
+  },
+  {
+    "Comment": "Black Cat Pail (community colour, temporary)",
+    "Id": 30069561,
+    "CategoryId": 107,
+    "TintGroupId": 3
+  },
+  {
+    "Comment": "Black Cat Pail (community colour, temporary)",
+    "Id": 140069561,
+    "CategoryId": 107,
+    "TintGroupId": 14
+  },
+  {
+    "Comment": "Duelist Machine Cap (community colour, temporary)",
+    "Id": 10051122,
+    "CategoryId": 101,
+    "TintGroupId": 1
+  },
+  {
+    "Comment": "Duelist Machine Cap (community colour, temporary)",
+    "Id": 20051122,
+    "CategoryId": 101,
+    "TintGroupId": 2
+  },
+  {
+    "Comment": "Duelist Machine Cap (community colour, temporary)",
+    "Id": 140051122,
+    "CategoryId": 101,
+    "TintGroupId": 14
+  },
+  {
+    "Comment": "Umbrella (community colour, temporary)",
+    "Id": 20055126,
+    "CategoryId": 12,
+    "TintGroupId": 2
+  },
+  {
+    "Comment": "Umbrella (community colour, temporary)",
+    "Id": 30055126,
+    "CategoryId": 12,
+    "TintGroupId": 3
+  },
+  {
+    "Comment": "Umbrella (community colour, temporary)",
+    "Id": 140055126,
+    "CategoryId": 12,
+    "TintGroupId": 14
+  },
+  {
+    "Comment": "Fan Faire '09 T-Shirt (community colour, temporary)",
+    "Id": 10056689,
+    "CategoryId": 103,
+    "TintGroupId": 1
+  },
+  {
+    "Comment": "Fan Faire '09 T-Shirt (community colour, temporary)",
+    "Id": 20056689,
+    "CategoryId": 103,
+    "TintGroupId": 2
+  },
+  {
+    "Comment": "Fan Faire '09 T-Shirt (community colour, temporary)",
+    "Id": 140056689,
+    "CategoryId": 103,
+    "TintGroupId": 14
+  },
+  {
+    "Comment": "Alligator Head (community colour, temporary)",
+    "Id": 10056061,
+    "CategoryId": 101,
+    "TintGroupId": 1
+  },
+  {
+    "Comment": "Alligator Head (community colour, temporary)",
+    "Id": 20056061,
+    "CategoryId": 101,
+    "TintGroupId": 2
+  },
+  {
+    "Comment": "Alligator Head (community colour, temporary)",
+    "Id": 140056061,
+    "CategoryId": 101,
+    "TintGroupId": 14
+  },
+  {
+    "Comment": "Alligator Suit (community colour, temporary)",
+    "Id": 10056128,
+    "CategoryId": 103,
+    "TintGroupId": 1
+  },
+  {
+    "Comment": "Alligator Suit (community colour, temporary)",
+    "Id": 20056128,
+    "CategoryId": 103,
+    "TintGroupId": 2
+  },
+  {
+    "Comment": "Alligator Suit (community colour, temporary)",
+    "Id": 140056128,
+    "CategoryId": 103,
+    "TintGroupId": 14
+  },
+  {
+    "Comment": "Fire Hydrant Hat (community colour, temporary)",
+    "Id": 20056166,
+    "CategoryId": 101,
+    "TintGroupId": 2
+  },
+  {
+    "Comment": "Fire Hydrant Hat (community colour, temporary)",
+    "Id": 30056166,
+    "CategoryId": 101,
+    "TintGroupId": 3
+  },
+  {
+    "Comment": "Fire Hydrant Hat (community colour, temporary)",
+    "Id": 140056166,
+    "CategoryId": 101,
+    "TintGroupId": 14
+  },
+  {
+    "Comment": "Wolf T-Shirt (community colour, temporary)",
+    "Id": 10056412,
+    "CategoryId": 103,
+    "TintGroupId": 1
+  },
+  {
+    "Comment": "Wolf T-Shirt (community colour, temporary)",
+    "Id": 20056412,
+    "CategoryId": 103,
+    "TintGroupId": 2
+  },
+  {
+    "Comment": "Wolf T-Shirt (community colour, temporary)",
+    "Id": 140056412,
+    "CategoryId": 103,
+    "TintGroupId": 14
+  },
+  {
+    "Comment": "Fiery Wand (community colour, temporary)",
+    "Id": 20038693,
+    "CategoryId": 207,
+    "TintGroupId": 2
+  },
+  {
+    "Comment": "Fiery Wand (community colour, temporary)",
+    "Id": 30038693,
+    "CategoryId": 207,
+    "TintGroupId": 3
+  },
+  {
+    "Comment": "Fiery Wand (community colour, temporary)",
+    "Id": 140038693,
+    "CategoryId": 207,
+    "TintGroupId": 14
   }
 ]

@@ -39530,8 +39530,9 @@
         "ExpireTime":  "2040-08-15T07:00:00+00:00",
         "Image":  {
                       "Image":  "3365",
-                      "Tint":  "255"
+                      "Tint":  "243"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -39546,6 +39547,7 @@
         "CurrencyType":  1,
         "Price":  1,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  51,
         "DisplayOrder":  1,
@@ -43499,8 +43501,9 @@
         "ExpireTime":  "2040-08-15T07:00:00+00:00",
         "Image":  {
                       "Image":  "3416",
-                      "Tint":  "263"
+                      "Tint":  "234"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -43515,6 +43518,7 @@
         "CurrencyType":  1,
         "Price":  1,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  53,
         "DisplayOrder":  1,
@@ -48917,8 +48921,9 @@
         "ExpireTime":  "2040-08-15T07:00:00+00:00",
         "Image":  {
                       "Image":  "3359",
-                      "Tint":  "263"
+                      "Tint":  "237"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -48933,6 +48938,7 @@
         "CurrencyType":  1,
         "Price":  1,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  51,
         "DisplayOrder":  1,
@@ -53379,8 +53385,9 @@
         "ExpireTime":  "2040-08-15T07:00:00+00:00",
         "Image":  {
                       "Image":  "3479",
-                      "Tint":  "263"
+                      "Tint":  "249"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -53395,6 +53402,7 @@
         "CurrencyType":  1,
         "Price":  1,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  53,
         "DisplayOrder":  1,
@@ -53467,13 +53475,14 @@
         "MembersOnlyPrice":  1
     },
     {
-        "Comment":  "Mother\u0027s Day Bouquet",
+        "Comment":  "Mother's Day Bouquet",
         "LaunchTime":  "2026-11-02T00:00:00+00:00",
         "ExpireTime":  "2040-08-15T07:00:00+00:00",
         "Image":  {
                       "Image":  "3740",
-                      "Tint":  "257"
+                      "Tint":  "234"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -53488,6 +53497,7 @@
         "CurrencyType":  1,
         "Price":  1,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  96,
         "DisplayOrder":  1,
@@ -54591,8 +54601,9 @@
         "ExpireTime":  "2040-08-15T07:00:00+00:00",
         "Image":  {
                       "Image":  "3433",
-                      "Tint":  "263"
+                      "Tint":  "243"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -54607,6 +54618,7 @@
         "CurrencyType":  1,
         "Price":  1,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  53,
         "DisplayOrder":  1,
@@ -54624,6 +54636,7 @@
                       "Image":  "3507",
                       "Tint":  "262"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -54638,6 +54651,7 @@
         "CurrencyType":  1,
         "Price":  1,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  99,
         "DisplayOrder":  1,
@@ -54686,8 +54700,9 @@
         "ExpireTime":  "2040-08-15T07:00:00+00:00",
         "Image":  {
                       "Image":  "3375",
-                      "Tint":  "263"
+                      "Tint":  "231"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -54702,6 +54717,7 @@
         "CurrencyType":  1,
         "Price":  1,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  51,
         "DisplayOrder":  1,
@@ -125164,6 +125180,3791 @@
         "CategoryGroupId":  206,
         "CategoryDisplayOrder":  15600,
         "DiscountType":  105,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Hula Outfit (Girls)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4023",
+                      "Tint":  "237"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  15714,
+                            "MarketingItemId":  15714
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  15732,
+                            "MarketingItemId":  15732
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  15715,
+                            "MarketingItemId":  15715
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  15716,
+                            "MarketingItemId":  15716
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  15731,
+                            "MarketingItemId":  15731
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  15718,
+                            "MarketingItemId":  15718
+                        }
+                    ],
+        "Id":  950131,
+        "NameId":  151342,
+        "DescriptionId":  151343,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Hula Outfit (Boys)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4026",
+                      "Tint":  "237"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  15714,
+                            "MarketingItemId":  15714
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  15732,
+                            "MarketingItemId":  15732
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  15717,
+                            "MarketingItemId":  15717
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  15719,
+                            "MarketingItemId":  15719
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  15731,
+                            "MarketingItemId":  15731
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  15718,
+                            "MarketingItemId":  15718
+                        }
+                    ],
+        "Id":  950132,
+        "NameId":  151344,
+        "DescriptionId":  151345,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Uncle Sam Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4025"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  58426,
+                            "MarketingItemId":  58426
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  58530,
+                            "MarketingItemId":  58530
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  60107,
+                            "MarketingItemId":  60107
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  15923,
+                            "MarketingItemId":  15923
+                        }
+                    ],
+        "Id":  950133,
+        "NameId":  151336,
+        "DescriptionId":  151337,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Nerd Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4872",
+                      "Tint":  "231"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  57659,
+                            "MarketingItemId":  57659
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  58009,
+                            "MarketingItemId":  58009
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2912,
+                            "MarketingItemId":  2912
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2908,
+                            "MarketingItemId":  2908
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2910,
+                            "MarketingItemId":  2910
+                        }
+                    ],
+        "Id":  950134,
+        "NameId":  4460,
+        "DescriptionId":  397509,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Vampire Fangs",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6944"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950110,
+                            "MarketingItemId":  950110
+                        }
+                    ],
+        "Id":  950135,
+        "NameId":  7364,
+        "DescriptionId":  7366,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  53,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Werewolf Tail",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6938",
+                      "Tint":  "245"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950111,
+                            "MarketingItemId":  950111
+                        }
+                    ],
+        "Id":  950136,
+        "NameId":  7363,
+        "DescriptionId":  7365,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  96,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Werewolf Tail (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6938",
+                      "Tint":  "261"
+                  },
+        "TintGroup":  "1",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950111,
+                            "MarketingItemId":  950111,
+                            "ImageTintOverride":  "261"
+                        }
+                    ],
+        "Id":  10950136,
+        "NameId":  7363,
+        "DescriptionId":  7365,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  96,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Werewolf Tail (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6938",
+                      "Tint":  "264"
+                  },
+        "TintGroup":  "3",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950111,
+                            "MarketingItemId":  950111,
+                            "ImageTintOverride":  "264"
+                        }
+                    ],
+        "Id":  30950136,
+        "NameId":  7363,
+        "DescriptionId":  7365,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  96,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Werewolf Tail (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6938",
+                      "Tint":  "245"
+                  },
+        "TintGroup":  "14",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950111,
+                            "MarketingItemId":  950111,
+                            "ImageTintOverride":  "245"
+                        }
+                    ],
+        "Id":  140950136,
+        "NameId":  7363,
+        "DescriptionId":  7365,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  96,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Vampire Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6928",
+                      "Tint":  "245"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950112,
+                            "MarketingItemId":  950112
+                        }
+                    ],
+        "Id":  950137,
+        "NameId":  14688,
+        "DescriptionId":  14689,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Vampire Outfit (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6928",
+                      "Tint":  "228"
+                  },
+        "TintGroup":  "1",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950112,
+                            "MarketingItemId":  950112,
+                            "ImageTintOverride":  "228"
+                        }
+                    ],
+        "Id":  10950137,
+        "NameId":  14688,
+        "DescriptionId":  14689,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Vampire Outfit (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6928",
+                      "Tint":  "96"
+                  },
+        "TintGroup":  "3",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950112,
+                            "MarketingItemId":  950112,
+                            "ImageTintOverride":  "96"
+                        }
+                    ],
+        "Id":  30950137,
+        "NameId":  14688,
+        "DescriptionId":  14689,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Vampire Outfit (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6928",
+                      "Tint":  "245"
+                  },
+        "TintGroup":  "14",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950112,
+                            "MarketingItemId":  950112,
+                            "ImageTintOverride":  "245"
+                        }
+                    ],
+        "Id":  140950137,
+        "NameId":  14688,
+        "DescriptionId":  14689,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Super Hero Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6943",
+                      "Tint":  "249"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950113,
+                            "MarketingItemId":  950113
+                        }
+                    ],
+        "Id":  950138,
+        "NameId":  9194,
+        "DescriptionId":  9195,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Super Hero Outfit (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6943",
+                      "Tint":  "232"
+                  },
+        "TintGroup":  "1",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950113,
+                            "MarketingItemId":  950113,
+                            "ImageTintOverride":  "232"
+                        }
+                    ],
+        "Id":  10950138,
+        "NameId":  9194,
+        "DescriptionId":  9195,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Super Hero Outfit (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6943",
+                      "Tint":  "230"
+                  },
+        "TintGroup":  "3",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950113,
+                            "MarketingItemId":  950113,
+                            "ImageTintOverride":  "230"
+                        }
+                    ],
+        "Id":  30950138,
+        "NameId":  9194,
+        "DescriptionId":  9195,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Super Hero Outfit (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6943",
+                      "Tint":  "249"
+                  },
+        "TintGroup":  "14",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950113,
+                            "MarketingItemId":  950113,
+                            "ImageTintOverride":  "249"
+                        }
+                    ],
+        "Id":  140950138,
+        "NameId":  9194,
+        "DescriptionId":  9195,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Sci-fi Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6958",
+                      "Tint":  "249"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950114,
+                            "MarketingItemId":  950114
+                        }
+                    ],
+        "Id":  950139,
+        "NameId":  30185,
+        "DescriptionId":  30191,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Sci-fi Outfit (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6958",
+                      "Tint":  "233"
+                  },
+        "TintGroup":  "1",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950114,
+                            "MarketingItemId":  950114,
+                            "ImageTintOverride":  "233"
+                        }
+                    ],
+        "Id":  10950139,
+        "NameId":  30185,
+        "DescriptionId":  30191,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Sci-fi Outfit (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6958",
+                      "Tint":  "241"
+                  },
+        "TintGroup":  "3",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950114,
+                            "MarketingItemId":  950114,
+                            "ImageTintOverride":  "241"
+                        }
+                    ],
+        "Id":  30950139,
+        "NameId":  30185,
+        "DescriptionId":  30191,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Sci-fi Outfit (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6958",
+                      "Tint":  "249"
+                  },
+        "TintGroup":  "14",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950114,
+                            "MarketingItemId":  950114,
+                            "ImageTintOverride":  "249"
+                        }
+                    ],
+        "Id":  140950139,
+        "NameId":  30185,
+        "DescriptionId":  30191,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Queen's Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6970",
+                      "Tint":  "249"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950115,
+                            "MarketingItemId":  950115
+                        }
+                    ],
+        "Id":  950140,
+        "NameId":  30186,
+        "DescriptionId":  30192,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Queen's Outfit (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6970",
+                      "Tint":  "234"
+                  },
+        "TintGroup":  "1",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950115,
+                            "MarketingItemId":  950115,
+                            "ImageTintOverride":  "234"
+                        }
+                    ],
+        "Id":  10950140,
+        "NameId":  30186,
+        "DescriptionId":  30192,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Queen's Outfit (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6970",
+                      "Tint":  "238"
+                  },
+        "TintGroup":  "3",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950115,
+                            "MarketingItemId":  950115,
+                            "ImageTintOverride":  "238"
+                        }
+                    ],
+        "Id":  30950140,
+        "NameId":  30186,
+        "DescriptionId":  30192,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Queen's Outfit (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6970",
+                      "Tint":  "249"
+                  },
+        "TintGroup":  "14",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950115,
+                            "MarketingItemId":  950115,
+                            "ImageTintOverride":  "249"
+                        }
+                    ],
+        "Id":  140950140,
+        "NameId":  30186,
+        "DescriptionId":  30192,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "The Creature Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6950",
+                      "Tint":  "249"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950116,
+                            "MarketingItemId":  950116
+                        }
+                    ],
+        "Id":  950141,
+        "NameId":  9196,
+        "DescriptionId":  9197,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "The Creature Outfit (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6950",
+                      "Tint":  "235"
+                  },
+        "TintGroup":  "1",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950116,
+                            "MarketingItemId":  950116,
+                            "ImageTintOverride":  "235"
+                        }
+                    ],
+        "Id":  10950141,
+        "NameId":  9196,
+        "DescriptionId":  9197,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "The Creature Outfit (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6950",
+                      "Tint":  "239"
+                  },
+        "TintGroup":  "3",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950116,
+                            "MarketingItemId":  950116,
+                            "ImageTintOverride":  "239"
+                        }
+                    ],
+        "Id":  30950141,
+        "NameId":  9196,
+        "DescriptionId":  9197,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "The Creature Outfit (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6950",
+                      "Tint":  "249"
+                  },
+        "TintGroup":  "14",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950116,
+                            "MarketingItemId":  950116,
+                            "ImageTintOverride":  "249"
+                        }
+                    ],
+        "Id":  140950141,
+        "NameId":  9196,
+        "DescriptionId":  9197,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Team Vampire Bundle (Boys)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6934",
+                      "Tint":  "262"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  910070,
+                            "MarketingItemId":  910070
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  17842,
+                            "MarketingItemId":  17842
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950110,
+                            "MarketingItemId":  950110
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  17738,
+                            "MarketingItemId":  17738
+                        }
+                    ],
+        "Id":  950142,
+        "NameId":  432410,
+        "DescriptionId":  432411,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Team Vampire Bundle (Girls)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6934",
+                      "Tint":  "262"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950112,
+                            "MarketingItemId":  950112
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  17842,
+                            "MarketingItemId":  17842
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950110,
+                            "MarketingItemId":  950110
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  17738,
+                            "MarketingItemId":  17738
+                        }
+                    ],
+        "Id":  950143,
+        "NameId":  432410,
+        "DescriptionId":  432411,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Team Werewolf Bundle (Boys)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6935",
+                      "Tint":  "262"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  17736,
+                            "MarketingItemId":  17736
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  17869,
+                            "MarketingItemId":  17869
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950111,
+                            "MarketingItemId":  950111
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  17740,
+                            "MarketingItemId":  17740
+                        }
+                    ],
+        "Id":  950144,
+        "NameId":  432414,
+        "DescriptionId":  432415,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Team Werewolf Bundle (Girls)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "6935",
+                      "Tint":  "262"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  79167,
+                            "MarketingItemId":  79167
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  17869,
+                            "MarketingItemId":  17869
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  950111,
+                            "MarketingItemId":  950111
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  17740,
+                            "MarketingItemId":  17740
+                        }
+                    ],
+        "Id":  950145,
+        "NameId":  432414,
+        "DescriptionId":  432415,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  97,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Doggy Astro Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4140",
+                      "Tint":  "234"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  29823,
+                            "MarketingItemId":  29823
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  29858,
+                            "MarketingItemId":  29858
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  29893,
+                            "MarketingItemId":  29893
+                        }
+                    ],
+        "Id":  950146,
+        "NameId":  72300,
+        "DescriptionId":  39480,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Doggy Cardboard Bot Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4143",
+                      "Tint":  "234"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10021,
+                            "MarketingItemId":  10021
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10105,
+                            "MarketingItemId":  10105
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10175,
+                            "MarketingItemId":  10175
+                        }
+                    ],
+        "Id":  950147,
+        "NameId":  72303,
+        "DescriptionId":  39483,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Doggy Wizard Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4144",
+                      "Tint":  "243"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27111,
+                            "MarketingItemId":  27111
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27125,
+                            "MarketingItemId":  27125
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27608,
+                            "MarketingItemId":  27608
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27811,
+                            "MarketingItemId":  27811
+                        }
+                    ],
+        "Id":  950148,
+        "NameId":  72304,
+        "DescriptionId":  39484,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Doggy Dump Truck Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4147",
+                      "Tint":  "235"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10062,
+                            "MarketingItemId":  10062
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10132,
+                            "MarketingItemId":  10132
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10196,
+                            "MarketingItemId":  10196
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10237,
+                            "MarketingItemId":  10237
+                        }
+                    ],
+        "Id":  950149,
+        "NameId":  72307,
+        "DescriptionId":  39487,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Doggy Frog Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4150",
+                      "Tint":  "243"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  68933,
+                            "MarketingItemId":  68933
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  68934,
+                            "MarketingItemId":  68934
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  68935,
+                            "MarketingItemId":  68935
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  68936,
+                            "MarketingItemId":  68936
+                        }
+                    ],
+        "Id":  950150,
+        "NameId":  72310,
+        "DescriptionId":  1114,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Doggy Island Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4152",
+                      "Tint":  "234"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  35485,
+                            "MarketingItemId":  35485
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  5090,
+                            "MarketingItemId":  5090
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  5664,
+                            "MarketingItemId":  5664
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  6046,
+                            "MarketingItemId":  6046
+                        }
+                    ],
+        "Id":  950151,
+        "NameId":  72312,
+        "DescriptionId":  39491,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Doggy Lobster Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4155",
+                      "Tint":  "233"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  11027,
+                            "MarketingItemId":  11027
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  11028,
+                            "MarketingItemId":  11028
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  11029,
+                            "MarketingItemId":  11029
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  11030,
+                            "MarketingItemId":  11030
+                        }
+                    ],
+        "Id":  950152,
+        "NameId":  72315,
+        "DescriptionId":  39494,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Doggy Pirate Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4158",
+                      "Tint":  "234"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  5300,
+                            "MarketingItemId":  5300
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  5440,
+                            "MarketingItemId":  5440
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  5965,
+                            "MarketingItemId":  5965
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  8858,
+                            "MarketingItemId":  8858
+                        }
+                    ],
+        "Id":  950153,
+        "NameId":  72318,
+        "DescriptionId":  39497,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Doggy Racer Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4159",
+                      "Tint":  "249"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  8365,
+                            "MarketingItemId":  8365
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  8540,
+                            "MarketingItemId":  8540
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  8645,
+                            "MarketingItemId":  8645
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  8995,
+                            "MarketingItemId":  8995
+                        }
+                    ],
+        "Id":  950154,
+        "NameId":  72319,
+        "DescriptionId":  39498,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Doggy Viking Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4163",
+                      "Tint":  "235"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27061,
+                            "MarketingItemId":  27061
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27195,
+                            "MarketingItemId":  27195
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27656,
+                            "MarketingItemId":  27656
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27761,
+                            "MarketingItemId":  27761
+                        }
+                    ],
+        "Id":  950155,
+        "NameId":  72323,
+        "DescriptionId":  39502,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Doggy Western Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4164",
+                      "Tint":  "243"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  5148,
+                            "MarketingItemId":  5148
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  5568,
+                            "MarketingItemId":  5568
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  5883,
+                            "MarketingItemId":  5883
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  6093,
+                            "MarketingItemId":  6093
+                        }
+                    ],
+        "Id":  950156,
+        "NameId":  72324,
+        "DescriptionId":  39503,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Kitty Astro Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4140",
+                      "Tint":  "234"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  29123,
+                            "MarketingItemId":  29123
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  29333,
+                            "MarketingItemId":  29333
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  29601,
+                            "MarketingItemId":  29601
+                        }
+                    ],
+        "Id":  950157,
+        "NameId":  72325,
+        "DescriptionId":  39480,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Kitty Cardboard Bot Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4143",
+                      "Tint":  "234"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  24216,
+                            "MarketingItemId":  24216
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  25067,
+                            "MarketingItemId":  25067
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  25767,
+                            "MarketingItemId":  25767
+                        }
+                    ],
+        "Id":  950158,
+        "NameId":  72328,
+        "DescriptionId":  39483,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Kitty Wizard Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4144",
+                      "Tint":  "234"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  24776,
+                            "MarketingItemId":  24776
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  25126,
+                            "MarketingItemId":  25126
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  25896,
+                            "MarketingItemId":  25896
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  26666,
+                            "MarketingItemId":  26666
+                        }
+                    ],
+        "Id":  950159,
+        "NameId":  72329,
+        "DescriptionId":  39484,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Kitty Dump Truck Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4147",
+                      "Tint":  "234"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  24426,
+                            "MarketingItemId":  24426
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  25546,
+                            "MarketingItemId":  25546
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  25931,
+                            "MarketingItemId":  25931
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  26526,
+                            "MarketingItemId":  26526
+                        }
+                    ],
+        "Id":  950160,
+        "NameId":  72332,
+        "DescriptionId":  39487,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Kitty Frog Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4150",
+                      "Tint":  "234"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  34155,
+                            "MarketingItemId":  34155
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  34575,
+                            "MarketingItemId":  34575
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  34658,
+                            "MarketingItemId":  34658
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  34750,
+                            "MarketingItemId":  34750
+                        }
+                    ],
+        "Id":  950161,
+        "NameId":  72335,
+        "DescriptionId":  1114,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Kitty Ninja Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4156",
+                      "Tint":  "249"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2661,
+                            "MarketingItemId":  2661
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2662,
+                            "MarketingItemId":  2662
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2663,
+                            "MarketingItemId":  2663
+                        }
+                    ],
+        "Id":  950162,
+        "NameId":  72341,
+        "DescriptionId":  39495,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Kitty Pirate Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4158",
+                      "Tint":  "262"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  24759,
+                            "MarketingItemId":  24759
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  24951,
+                            "MarketingItemId":  24951
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  26596,
+                            "MarketingItemId":  26596
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  26159,
+                            "MarketingItemId":  26159
+                        }
+                    ],
+        "Id":  950163,
+        "NameId":  72343,
+        "DescriptionId":  39497,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Kitty Racer Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4159",
+                      "Tint":  "243"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  24519,
+                            "MarketingItemId":  24519
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  25231,
+                            "MarketingItemId":  25231
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  26176,
+                            "MarketingItemId":  26176
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  26794,
+                            "MarketingItemId":  26794
+                        }
+                    ],
+        "Id":  950164,
+        "NameId":  72344,
+        "DescriptionId":  39498,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Kitty Viking Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4163",
+                      "Tint":  "234"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  24706,
+                            "MarketingItemId":  24706
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  25315,
+                            "MarketingItemId":  25315
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  25966,
+                            "MarketingItemId":  25966
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  26631,
+                            "MarketingItemId":  26631
+                        }
+                    ],
+        "Id":  950165,
+        "NameId":  72348,
+        "DescriptionId":  39502,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Kitty Western Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "4164",
+                      "Tint":  "249"
+                  },
+        "TintGroup":  "2",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  24297,
+                            "MarketingItemId":  24297
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  25102,
+                            "MarketingItemId":  25102
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  25826,
+                            "MarketingItemId":  25826
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  26292,
+                            "MarketingItemId":  26292
+                        }
+                    ],
+        "Id":  950166,
+        "NameId":  72349,
+        "DescriptionId":  39503,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Dashes with Doggy Astro Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7779",
+                      "Tint":  "234"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  23929,
+                            "MarketingItemId":  23929
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  29823,
+                            "MarketingItemId":  29823
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  29858,
+                            "MarketingItemId":  29858
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  29893,
+                            "MarketingItemId":  29893
+                        }
+                    ],
+        "Id":  950167,
+        "NameId":  3658,
+        "DescriptionId":  3673,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Summer with Doggy Bridal Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7794",
+                      "Tint":  "260"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  23902,
+                            "MarketingItemId":  23902
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27390,
+                            "MarketingItemId":  27390
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27600,
+                            "MarketingItemId":  27600
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  26826,
+                            "MarketingItemId":  26826
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27845,
+                            "MarketingItemId":  27845
+                        }
+                    ],
+        "Id":  950168,
+        "NameId":  3659,
+        "DescriptionId":  3674,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Peccadillo with Doggy Cardboard Bot Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7790",
+                      "Tint":  "234"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  23964,
+                            "MarketingItemId":  23964
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10021,
+                            "MarketingItemId":  10021
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10105,
+                            "MarketingItemId":  10105
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10175,
+                            "MarketingItemId":  10175
+                        }
+                    ],
+        "Id":  950169,
+        "NameId":  3660,
+        "DescriptionId":  3675,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Diego with Doggy Dump Truck Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7782",
+                      "Tint":  "235"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  23990,
+                            "MarketingItemId":  23990
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10062,
+                            "MarketingItemId":  10062
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10132,
+                            "MarketingItemId":  10132
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10196,
+                            "MarketingItemId":  10196
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10237,
+                            "MarketingItemId":  10237
+                        }
+                    ],
+        "Id":  950170,
+        "NameId":  3661,
+        "DescriptionId":  3676,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Jinx with Doggy Fairy Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7785",
+                      "Tint":  "260"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  23935,
+                            "MarketingItemId":  23935
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  5775,
+                            "MarketingItemId":  5775
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  5355,
+                            "MarketingItemId":  5355
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  5635,
+                            "MarketingItemId":  5635
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  6160,
+                            "MarketingItemId":  6160
+                        }
+                    ],
+        "Id":  950171,
+        "NameId":  3662,
+        "DescriptionId":  3677,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Marlin with Doggy Panda Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7788",
+                      "Tint":  "235"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  24002,
+                            "MarketingItemId":  24002
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  6111,
+                            "MarketingItemId":  6111
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  5376,
+                            "MarketingItemId":  5376
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  5026,
+                            "MarketingItemId":  5026
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  5726,
+                            "MarketingItemId":  5726
+                        }
+                    ],
+        "Id":  950172,
+        "NameId":  3663,
+        "DescriptionId":  3678,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Allie with Doggy Sassy Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7781",
+                      "Tint":  "262"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  23924,
+                            "MarketingItemId":  23924
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  5178,
+                            "MarketingItemId":  5178
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  5703,
+                            "MarketingItemId":  5703
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  5808,
+                            "MarketingItemId":  5808
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  6193,
+                            "MarketingItemId":  6193
+                        }
+                    ],
+        "Id":  950173,
+        "NameId":  3664,
+        "DescriptionId":  3679,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Scooter with Doggy Tuxedo Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7792",
+                      "Tint":  "249"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  23943,
+                            "MarketingItemId":  23943
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  8488,
+                            "MarketingItemId":  8488
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  8733,
+                            "MarketingItemId":  8733
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  8418,
+                            "MarketingItemId":  8418
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  8698,
+                            "MarketingItemId":  8698
+                        }
+                    ],
+        "Id":  950174,
+        "NameId":  3665,
+        "DescriptionId":  3680,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Hurricane with Doggy Wizard Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7784",
+                      "Tint":  "243"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  23941,
+                            "MarketingItemId":  23941
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27111,
+                            "MarketingItemId":  27111
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27125,
+                            "MarketingItemId":  27125
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27608,
+                            "MarketingItemId":  27608
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27811,
+                            "MarketingItemId":  27811
+                        }
+                    ],
+        "Id":  950175,
+        "NameId":  3666,
+        "DescriptionId":  3681,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Scout with Doggy Wizard Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7793",
+                      "Tint":  "243"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  23977,
+                            "MarketingItemId":  23977
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27111,
+                            "MarketingItemId":  27111
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27125,
+                            "MarketingItemId":  27125
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27608,
+                            "MarketingItemId":  27608
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  27811,
+                            "MarketingItemId":  27811
+                        }
+                    ],
+        "Id":  950176,
+        "NameId":  3667,
+        "DescriptionId":  3682,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Mr. Kitty with Kitty Astro Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7789",
+                      "Tint":  "234"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  24009,
+                            "MarketingItemId":  24009
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  29123,
+                            "MarketingItemId":  29123
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  29333,
+                            "MarketingItemId":  29333
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  29601,
+                            "MarketingItemId":  29601
+                        }
+                    ],
+        "Id":  950177,
+        "NameId":  3668,
+        "DescriptionId":  3683,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Pooky with Kitty Bridal Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7791",
+                      "Tint":  "260"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  24027,
+                            "MarketingItemId":  24027
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  55005,
+                            "MarketingItemId":  55005
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  55009,
+                            "MarketingItemId":  55009
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  55011,
+                            "MarketingItemId":  55011
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  25461,
+                            "MarketingItemId":  25461
+                        }
+                    ],
+        "Id":  950178,
+        "NameId":  3669,
+        "DescriptionId":  3684,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Kiri with Kitty Fairy Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7786",
+                      "Tint":  "260"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  24038,
+                            "MarketingItemId":  24038
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  26440,
+                            "MarketingItemId":  26440
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  24830,
+                            "MarketingItemId":  24830
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  25670,
+                            "MarketingItemId":  25670
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  25355,
+                            "MarketingItemId":  25355
+                        }
+                    ],
+        "Id":  950179,
+        "NameId":  3670,
+        "DescriptionId":  3685,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Gizmo with Kitty Panda Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7783",
+                      "Tint":  "260"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  24041,
+                            "MarketingItemId":  24041
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  24900,
+                            "MarketingItemId":  24900
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  24165,
+                            "MarketingItemId":  24165
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  25600,
+                            "MarketingItemId":  25600
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  26335,
+                            "MarketingItemId":  26335
+                        }
+                    ],
+        "Id":  950180,
+        "NameId":  3671,
+        "DescriptionId":  3686,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Luna with Kitty Sassy Outfit",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "7787",
+                      "Tint":  "249"
+                  },
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  24056,
+                            "MarketingItemId":  24056
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  25718,
+                            "MarketingItemId":  25718
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  25473,
+                            "MarketingItemId":  25473
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  26348,
+                            "MarketingItemId":  26348
+                        },
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  24388,
+                            "MarketingItemId":  24388
+                        }
+                    ],
+        "Id":  950181,
+        "NameId":  3672,
+        "DescriptionId":  3687,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "StoreId":  1,
+        "CategoryGroupId":  102,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Rocker Hat (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3433",
+                      "Tint":  "247"
+                  },
+        "TintGroup":  "1",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2611,
+                            "MarketingItemId":  2611,
+                            "ImageTintOverride":  "247"
+                        }
+                    ],
+        "Id":  10900789,
+        "NameId":  7857,
+        "DescriptionId":  7942,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  53,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Rocker Hat (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3433",
+                      "Tint":  "263"
+                  },
+        "TintGroup":  "3",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2611,
+                            "MarketingItemId":  2611,
+                            "ImageTintOverride":  "263"
+                        }
+                    ],
+        "Id":  30900789,
+        "NameId":  7857,
+        "DescriptionId":  7942,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  53,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Rocker Hat (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3433",
+                      "Tint":  "263"
+                  },
+        "TintGroup":  "14",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2611,
+                            "MarketingItemId":  2611,
+                            "ImageTintOverride":  "263"
+                        }
+                    ],
+        "Id":  140900789,
+        "NameId":  7857,
+        "DescriptionId":  7942,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  53,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Rocker Vest (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3375",
+                      "Tint":  "232"
+                  },
+        "TintGroup":  "1",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2605,
+                            "MarketingItemId":  2605,
+                            "ImageTintOverride":  "232"
+                        }
+                    ],
+        "Id":  10900792,
+        "NameId":  7851,
+        "DescriptionId":  7936,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Rocker Vest (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3375",
+                      "Tint":  "263"
+                  },
+        "TintGroup":  "3",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2605,
+                            "MarketingItemId":  2605,
+                            "ImageTintOverride":  "263"
+                        }
+                    ],
+        "Id":  30900792,
+        "NameId":  7851,
+        "DescriptionId":  7936,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Rocker Vest (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3375",
+                      "Tint":  "263"
+                  },
+        "TintGroup":  "14",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2605,
+                            "MarketingItemId":  2605,
+                            "ImageTintOverride":  "263"
+                        }
+                    ],
+        "Id":  140900792,
+        "NameId":  7851,
+        "DescriptionId":  7936,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Rocker Pants (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3507",
+                      "Tint":  "261"
+                  },
+        "TintGroup":  "1",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2615,
+                            "MarketingItemId":  2615,
+                            "ImageTintOverride":  "261"
+                        }
+                    ],
+        "Id":  10900790,
+        "NameId":  7861,
+        "DescriptionId":  7946,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  99,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Rocker Pants (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3507",
+                      "Tint":  "248"
+                  },
+        "TintGroup":  "3",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2615,
+                            "MarketingItemId":  2615,
+                            "ImageTintOverride":  "248"
+                        }
+                    ],
+        "Id":  30900790,
+        "NameId":  7861,
+        "DescriptionId":  7946,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  99,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Rocker Pants (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3507",
+                      "Tint":  "249"
+                  },
+        "TintGroup":  "14",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2615,
+                            "MarketingItemId":  2615,
+                            "ImageTintOverride":  "249"
+                        }
+                    ],
+        "Id":  140900790,
+        "NameId":  7861,
+        "DescriptionId":  7946,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  99,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Mother's Day Bouquet (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3740",
+                      "Tint":  "233"
+                  },
+        "TintGroup":  "1",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  494,
+                            "MarketingItemId":  494,
+                            "ImageTintOverride":  "233"
+                        }
+                    ],
+        "Id":  10900752,
+        "NameId":  3074,
+        "DescriptionId":  3075,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  96,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Mother's Day Bouquet (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3740",
+                      "Tint":  "257"
+                  },
+        "TintGroup":  "3",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  494,
+                            "MarketingItemId":  494,
+                            "ImageTintOverride":  "257"
+                        }
+                    ],
+        "Id":  30900752,
+        "NameId":  3074,
+        "DescriptionId":  3075,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  96,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Mother's Day Bouquet (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3740",
+                      "Tint":  "245"
+                  },
+        "TintGroup":  "14",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  494,
+                            "MarketingItemId":  494,
+                            "ImageTintOverride":  "245"
+                        }
+                    ],
+        "Id":  140900752,
+        "NameId":  3074,
+        "DescriptionId":  3075,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  96,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Skater Beanie (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3416",
+                      "Tint":  "235"
+                  },
+        "TintGroup":  "1",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2608,
+                            "MarketingItemId":  2608,
+                            "ImageTintOverride":  "235"
+                        }
+                    ],
+        "Id":  10900413,
+        "NameId":  7854,
+        "DescriptionId":  11542,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  53,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Skater Beanie (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3416",
+                      "Tint":  "263"
+                  },
+        "TintGroup":  "3",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2608,
+                            "MarketingItemId":  2608,
+                            "ImageTintOverride":  "263"
+                        }
+                    ],
+        "Id":  30900413,
+        "NameId":  7854,
+        "DescriptionId":  11542,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  53,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Skater Beanie (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3416",
+                      "Tint":  "263"
+                  },
+        "TintGroup":  "14",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2608,
+                            "MarketingItemId":  2608,
+                            "ImageTintOverride":  "263"
+                        }
+                    ],
+        "Id":  140900413,
+        "NameId":  7854,
+        "DescriptionId":  11542,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  53,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Money Hat (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3479",
+                      "Tint":  "253"
+                  },
+        "TintGroup":  "1",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2613,
+                            "MarketingItemId":  2613,
+                            "ImageTintOverride":  "253"
+                        }
+                    ],
+        "Id":  10900749,
+        "NameId":  7859,
+        "DescriptionId":  7944,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  53,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Money Hat (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3479",
+                      "Tint":  "263"
+                  },
+        "TintGroup":  "3",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2613,
+                            "MarketingItemId":  2613,
+                            "ImageTintOverride":  "263"
+                        }
+                    ],
+        "Id":  30900749,
+        "NameId":  7859,
+        "DescriptionId":  7944,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  53,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Money Hat (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3479",
+                      "Tint":  "263"
+                  },
+        "TintGroup":  "14",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  2613,
+                            "MarketingItemId":  2613,
+                            "ImageTintOverride":  "263"
+                        }
+                    ],
+        "Id":  140900749,
+        "NameId":  7859,
+        "DescriptionId":  7944,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  53,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Futuristic Shirt (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3365",
+                      "Tint":  "232"
+                  },
+        "TintGroup":  "1",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10885,
+                            "MarketingItemId":  10885,
+                            "ImageTintOverride":  "232"
+                        }
+                    ],
+        "Id":  10900254,
+        "NameId":  42261,
+        "DescriptionId":  1114,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Futuristic Shirt (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3365",
+                      "Tint":  "255"
+                  },
+        "TintGroup":  "3",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10885,
+                            "MarketingItemId":  10885,
+                            "ImageTintOverride":  "255"
+                        }
+                    ],
+        "Id":  30900254,
+        "NameId":  42261,
+        "DescriptionId":  1114,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Futuristic Shirt (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3365",
+                      "Tint":  "249"
+                  },
+        "TintGroup":  "14",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10885,
+                            "MarketingItemId":  10885,
+                            "ImageTintOverride":  "249"
+                        }
+                    ],
+        "Id":  140900254,
+        "NameId":  42261,
+        "DescriptionId":  1114,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Card Duelist Shirt (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3359",
+                      "Tint":  "233"
+                  },
+        "TintGroup":  "1",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10898,
+                            "MarketingItemId":  10898,
+                            "ImageTintOverride":  "233"
+                        }
+                    ],
+        "Id":  10900603,
+        "NameId":  42274,
+        "DescriptionId":  42357,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Card Duelist Shirt (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3359",
+                      "Tint":  "263"
+                  },
+        "TintGroup":  "3",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10898,
+                            "MarketingItemId":  10898,
+                            "ImageTintOverride":  "263"
+                        }
+                    ],
+        "Id":  30900603,
+        "NameId":  42274,
+        "DescriptionId":  42357,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
+        "SkuId":  1,
+        "MemberDiscount":  1,
+        "MembersOnlyPrice":  1
+    },
+    {
+        "Comment":  "Card Duelist Shirt (community colour, temporary)",
+        "LaunchTime":  "2026-12-29T00:00:00+00:00",
+        "ExpireTime":  "2040-08-15T07:00:00+00:00",
+        "Image":  {
+                      "Image":  "3359",
+                      "Tint":  "263"
+                  },
+        "TintGroup":  "14",
+        "Entries":  [
+                        {
+                            "Quantity":  1,
+                            "GameItemId":  10898,
+                            "MarketingItemId":  10898,
+                            "ImageTintOverride":  "263"
+                        }
+                    ],
+        "Id":  140900603,
+        "NameId":  42274,
+        "DescriptionId":  42357,
+        "Status":  1,
+        "CurrencyType":  1,
+        "Price":  1,
+        "AltCurrencyPrice":  1,
+        "IsTintable":  true,
+        "StoreId":  1,
+        "CategoryGroupId":  51,
+        "DisplayOrder":  1,
+        "CategoryDisplayOrder":  1,
+        "DiscountType":  104,
         "SkuId":  1,
         "MemberDiscount":  1,
         "MembersOnlyPrice":  1
