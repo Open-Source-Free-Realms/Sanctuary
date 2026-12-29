@@ -126244,6 +126244,7 @@
                       "Image":  "6934",
                       "Tint":  "262"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -126273,6 +126274,7 @@
         "CurrencyType":  1,
         "Price":  1,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  97,
         "DisplayOrder":  1,
@@ -126290,6 +126292,7 @@
                       "Image":  "6934",
                       "Tint":  "262"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -126319,6 +126322,7 @@
         "CurrencyType":  1,
         "Price":  1,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  97,
         "DisplayOrder":  1,
@@ -126336,6 +126340,7 @@
                       "Image":  "6935",
                       "Tint":  "262"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -126365,6 +126370,7 @@
         "CurrencyType":  1,
         "Price":  1,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  97,
         "DisplayOrder":  1,
@@ -126382,6 +126388,7 @@
                       "Image":  "6935",
                       "Tint":  "262"
                   },
+        "TintGroup":  "2",
         "Entries":  [
                         {
                             "Quantity":  1,
@@ -126411,6 +126418,7 @@
         "CurrencyType":  1,
         "Price":  1,
         "AltCurrencyPrice":  1,
+        "IsTintable":  true,
         "StoreId":  1,
         "CategoryGroupId":  97,
         "DisplayOrder":  1,
