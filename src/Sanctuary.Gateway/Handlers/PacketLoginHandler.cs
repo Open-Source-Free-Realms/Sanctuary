@@ -45,6 +45,7 @@ public static class PacketLoginHandler
         if (!PacketLogin.TryDeserialize(data, out var packetLogin))
         {
             _logger.LogError("Failed to deserialize {packet}.", nameof(PacketLogin));
+            connection.Disconnect();
             return false;
         }
 

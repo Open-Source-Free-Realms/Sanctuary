@@ -17,6 +17,9 @@ namespace Sanctuary.Login.Handlers;
 [PacketHandler]
 public static class LoginRequestHandler
 {
+    // How long the reply gets to reach the client before a refused login is disconnected.
+    private const int DisconnectFlushMilliseconds = 1000;
+
     private static ILogger _logger = null!;
     private static LoginServerOptions _options = null!;
     private static IDbContextFactory<DatabaseContext> _dbContextFactory = null!;
@@ -38,6 +41,7 @@ public static class LoginRequestHandler
         if (!LoginRequest.TryDeserialize(data, out var packet))
         {
             _logger.LogError("Failed to deserialize {packet}.", nameof(LoginRequest));
+            connection.Disconnect();
             return false;
         }
 
@@ -69,6 +73,8 @@ public static class LoginRequestHandler
 
             _logger.LogWarning("User tried to login with an invalid session. ( Session: {session} )", packet.Session);
 
+            connection.Disconnect(DisconnectFlushMilliseconds);
+
             return true;
         }
 
@@ -78,6 +84,8 @@ public static class LoginRequestHandler
             connection.Send(loginReply);
 
             _logger.LogWarning("User tried to login with an expired session. ( Session: {session}, SessionCreated: {sessionCreated} )", packet.Session, user.SessionCreated);
+
+            connection.Disconnect(DisconnectFlushMilliseconds);
 
             return true;
         }
@@ -91,6 +99,8 @@ public static class LoginRequestHandler
         if (dbContext.SaveChanges() <= 0)
         {
             connection.Send(loginReply);
+
+            connection.Disconnect(DisconnectFlushMilliseconds);
 
             return true;
         }

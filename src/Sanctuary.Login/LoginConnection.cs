@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Diagnostics;
 using System.Net;
 
 using Microsoft.Extensions.Logging;
@@ -6,6 +7,7 @@ using Microsoft.Extensions.Options;
 
 using Sanctuary.Core.Configuration;
 using Sanctuary.Core.Cryptography;
+using Sanctuary.Core.Helpers;
 using Sanctuary.Core.IO;
 using Sanctuary.Login.Handlers;
 using Sanctuary.Packet;
@@ -22,11 +24,14 @@ public class LoginConnection : LoginServerConnection
     private ICipher _cipher;
     private bool _useEncryption = true; // Hardcoded in the client.
 
+    private readonly LoginServer _loginServer;
+
     public ulong UserId { get; set; }
 
     public LoginConnection(ILogger<LoginConnection> logger, IOptionsMonitor<LoginServerOptions> options, LoginServer loginServer, SocketAddress socketAddress, int connectCode) : base(options, loginServer, socketAddress, connectCode)
     {
         _logger = logger;
+        _loginServer = loginServer;
 
         _cipher = new CipherRC4();
 
@@ -48,6 +53,20 @@ public class LoginConnection : LoginServerConnection
 
     public override void OnRoutePacket(Span<byte> data)
     {
+        var startedAt = Stopwatch.GetTimestamp();
+
+        RoutePacket(data);
+
+        if (Status != Status.Connected || _loginServer.ServerTimeLimit.TryUse(EndPoint.Address, startedAt, Options.MaxServerTimeSeconds))
+            return;
+
+        _logger.LogWarning("{connection} used too much server time; disconnecting it. ( UserId: {userid} )", this, UserId);
+
+        Disconnect();
+    }
+
+    private void RoutePacket(Span<byte> data)
+    {
         if ((!_useEncryption || !_cipher.Decrypt(data, out var finalLength))
             && (_useEncryption || !PacketUtils.UnwrapPacket(data, out finalLength, _cipher)))
         {
@@ -67,6 +86,10 @@ public class LoginConnection : LoginServerConnection
             _logger.LogError("Failed to read opcode from packet. ( Data: {data} )", Convert.ToHexString(data));
             return;
         }
+
+        // Nothing but the login is accepted before it.
+        if (UserId == 0 && opCode != LoginRequest.OpCode)
+            return;
 
         bool handled;
 
@@ -94,6 +117,11 @@ public class LoginConnection : LoginServerConnection
         catch (Exception ex)
         {
             _logger.LogError(ex, "{connection} threw an unhandled exception while handling packet. ( OpCode: {opcode}, Data: {data} )", this, opCode, Convert.ToHexString(data));
+
+            // A failed login only gets one try.
+            if (UserId == 0)
+                Disconnect();
+
             return;
         }
 #endif

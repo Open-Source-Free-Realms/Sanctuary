@@ -7,6 +7,7 @@ using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 
 using Sanctuary.Core.Configuration;
+using Sanctuary.Core.Helpers;
 using Sanctuary.UdpLibrary;
 using Sanctuary.UdpLibrary.Configuration;
 
@@ -18,6 +19,8 @@ public class LoginServer : UdpManager<LoginConnection>
     private readonly GatewayServer _gatewayServer;
 
     private LoginServerOptions _options;
+
+    public ServerTimeLimit ServerTimeLimit { get; } = new();
 
     public LoginServer(ILogger<LoginServer> logger, IOptionsMonitor<LoginServerOptions> options, GatewayServer gatewayServer, UdpParams udpParams, IServiceProvider serviceProvider) : base(udpParams, serviceProvider)
     {

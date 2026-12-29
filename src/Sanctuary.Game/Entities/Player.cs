@@ -1773,18 +1773,23 @@ public sealed class Player : ClientPcData, IEntity, ITradeParticipant
 
     public void Dispose()
     {
-        Routines.CancelAll();
+        try
+        {
+            Routines.CancelAll();
 
-        PlayerPet.Dispose();
+            PlayerPet.Dispose();
 
-        RemoveFromVisibleEntities(false); // no need to notify self since we're DCing
+            RemoveFromVisibleEntities(false); // no need to notify self since we're DCing
 
-        Mount?.Dispose();
-        Mount = null;
-
-        ZoneTile.Entities.Remove(Guid, out _);
-        Zone.TryRemovePlayer(Guid);
-        _zoneManager.EvictIfEmpty(Zone);
+            Mount?.Dispose();
+            Mount = null;
+        }
+        finally
+        {
+            ZoneTile.Entities.Remove(Guid, out _);
+            Zone.TryRemovePlayer(Guid);
+            _zoneManager.EvictIfEmpty(Zone);
+        }
     }
 
     public sealed record InteractionMenu(ulong Guid, IReadOnlyDictionary<int, Action<Player>> Options);

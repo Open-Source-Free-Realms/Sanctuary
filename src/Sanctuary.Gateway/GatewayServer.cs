@@ -22,6 +22,8 @@ public class GatewayServer : UdpManager<GatewayConnection>
 
     public IReadOnlyCollection<GatewayConnection> Connections => ConnectionList;
 
+    public ServerTimeLimit ServerTimeLimit { get; } = new();
+
     public GatewayServer(ILogger<GatewayServer> logger, IResourceManager resourceManager, UdpParams udpParams, IServiceProvider serviceProvider) : base(udpParams, serviceProvider)
     {
         _logger = logger;
