@@ -1,4 +1,5 @@
 using Sanctuary.Game.Entities;
+using Sanctuary.Game.Groups;
 using Sanctuary.Game.Helpers;
 using Sanctuary.Packet;
 using Sanctuary.Packet.Common;
@@ -8,6 +9,13 @@ namespace Sanctuary.Game.MiniGames;
 public sealed class EncounterMiniGameClient : IMiniGameClient
 {
     private const string UnavailableMessage = "This minigame isn't available yet.";
+
+    private readonly IGroupManager _groupManager;
+
+    public EncounterMiniGameClient(IGroupManager groupManager)
+    {
+        _groupManager = groupManager;
+    }
 
     public void ShowDetails(MiniGameUiSession participant)
         => MiniGameHelper.ShowDetails(participant);
@@ -34,6 +42,8 @@ public sealed class EncounterMiniGameClient : IMiniGameClient
     public void ProfileSwitched(Player player, ClientPcProfile profile, int messageId)
     {
         player.ActivateProfile(profile);
+
+        _groupManager.UpdateMember(player);
 
         ShowMessage(player, messageId);
     }
