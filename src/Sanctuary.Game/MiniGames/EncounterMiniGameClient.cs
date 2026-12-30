@@ -34,8 +34,12 @@ public sealed class EncounterMiniGameClient : IMiniGameClient
     public void ProfileSwitched(Player player, ClientPcProfile profile, int messageId)
     {
         player.ActivateProfile(profile);
-        player.SendTunneled(new EncounterParticipantMessagePacket { MessageId = messageId });
+
+        ShowMessage(player, messageId);
     }
+
+    public void ShowMessage(Player player, int messageId)
+        => MiniGameHelper.SendMessage(player, messageId);
 
     public void Unavailable(Player player)
         => ChatHelper.SendSystemMessage(player, UnavailableMessage);

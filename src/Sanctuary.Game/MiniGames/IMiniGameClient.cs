@@ -20,5 +20,6 @@ public interface IMiniGameClient
     void Reset(Player player);
 
     void ProfileSwitched(Player player, ClientPcProfile profile, int messageId);
+    void ShowMessage(Player player, int messageId);
     void Unavailable(Player player);
 }

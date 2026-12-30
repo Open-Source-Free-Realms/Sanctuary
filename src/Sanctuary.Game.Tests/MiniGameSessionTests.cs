@@ -8,6 +8,7 @@ using Microsoft.VisualStudio.TestTools.UnitTesting;
 using Sanctuary.Game.Entities;
 using Sanctuary.Game.MiniGames;
 using Sanctuary.Game.MiniGames.Testing;
+using Sanctuary.Game.Resources.Definitions;
 using Sanctuary.Game.Zones;
 using Sanctuary.Packet.Common;
 
@@ -28,6 +29,7 @@ public sealed class MiniGameSessionTests
         public void Close(MiniGameUiSession participant) => Calls.Add("Close");
         public void Reset(Player player) => Calls.Add("Reset");
         public void ProfileSwitched(Player player, ClientPcProfile profile, int messageId) => Calls.Add("ProfileSwitched");
+        public void ShowMessage(Player player, int messageId) => Calls.Add($"Message {messageId}");
         public void Unavailable(Player player) => Calls.Add("Unavailable");
     }
 
@@ -72,6 +74,17 @@ public sealed class MiniGameSessionTests
 
     private static Player CreatePlayer(BaseZone zone) => new(zone, null!, null!, null!) { Guid = _nextGuid++ };
 
+    private static Player CreatePlayerWithJob(BaseZone zone, ProfileType profileType)
+    {
+        var player = CreatePlayer(zone);
+        var profile = new ClientPcProfile { Id = 1, Type = (int)profileType };
+
+        player.Profiles.Add(profile);
+        player.ActiveProfileId = profile.Id;
+
+        return player;
+    }
+
     private static MiniGameUiDefinition Definition() => new() { GameId = 42 };
 
     [TestMethod]
@@ -99,6 +112,47 @@ public sealed class MiniGameSessionTests
 
         CollectionAssert.AreEqual(new[] { "ShowDetails", "Start", "EndScreen 2", "Close" }, client.Calls);
         Assert.IsTrue(session.Events.Any(e => e.EndsWith("(Finished)")));
+    }
+
+    [TestMethod]
+    [DataRow(ProfileType.Combat, "Message 654")]
+    [DataRow(ProfileType.KartDriver, "Message 2188")]
+    public void Job_IsLockedFromPlayUntilTheGameIsClosed(ProfileType profileType, string message)
+    {
+        using var zone = TestZone.Create();
+        var (manager, client) = CreateManager();
+        var player = CreatePlayerWithJob(zone, profileType);
+        var session = new TestMiniGameSession(Definition());
+
+        manager.Open(player, session);
+        Assert.IsTrue(manager.CanSwitchProfile(player));
+        Assert.IsFalse(manager.IsPlaying(player));
+
+        manager.Enter(player, session.Id);
+        Assert.IsFalse(manager.CanSwitchProfile(player));
+        Assert.AreEqual(message, client.Calls[^1]);
+
+        manager.Finish(player, new MiniGameResult());
+        Assert.IsFalse(manager.CanSwitchProfile(player), "The end screen is still part of the game.");
+
+        manager.Leave(player);
+        Assert.IsTrue(manager.CanSwitchProfile(player));
+        Assert.IsFalse(manager.IsPlaying(player));
+    }
+
+    [TestMethod]
+    public void Play_WithTheWrongJob_ClosesTheDetailsScreen()
+    {
+        using var zone = TestZone.Create();
+        var (manager, client) = CreateManager();
+        var player = CreatePlayerWithJob(zone, ProfileType.Chef);
+        var session = new TestMiniGameSession(Definition()) { ProfileType = (int)ProfileType.Combat };
+
+        manager.Open(player, session);
+
+        Assert.IsFalse(manager.Enter(player, session.Id));
+        Assert.IsNull(player.MiniGame);
+        CollectionAssert.AreEqual(new[] { "ShowDetails", "Close", "Message 116214" }, client.Calls);
     }
 
     [TestMethod]

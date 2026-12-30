@@ -4,6 +4,12 @@ namespace Sanctuary.Game.MiniGames;
 
 public interface IMiniGameManager
 {
+    /// <summary>True from pressing Play until the player is back in the world.</summary>
+    bool IsPlaying(Player player);
+
+    /// <summary>False while playing, and tells the player why.</summary>
+    bool CanSwitchProfile(Player player);
+
     bool ShowDetails(Player player, int activityId);
 
     bool Open(Player player, MiniGameSession session);

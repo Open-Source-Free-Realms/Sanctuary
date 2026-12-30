@@ -210,6 +210,11 @@ public static class MiniGameHelper
         SendTerminate(player, miniGameUiSession);
     }
 
+    public static void SendMessage(Player player, int messageId)
+    {
+        player.SendTunneled(new EncounterParticipantMessagePacket { MessageId = messageId });
+    }
+
     private static void SendTerminate(Player player, MiniGameUiSession miniGameUiSession)
     {
         player.SendTunneled(new EncounterParticipantTerminateEncounterPacket

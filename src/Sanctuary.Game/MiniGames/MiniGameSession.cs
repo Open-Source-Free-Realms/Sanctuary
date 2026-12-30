@@ -24,6 +24,10 @@ public abstract class MiniGameSession
     public int Id { get; }
     public MiniGameUiDefinition Definition { get; }
     public IMiniGameHost Host { get; }
+
+    // The job this game needs, if it has one.
+    public int? ProfileType { get; set; }
+
     public MiniGameState State { get; private set; }
 
     public IReadOnlyCollection<MiniGameUiSession> Participants => _participants.Values;

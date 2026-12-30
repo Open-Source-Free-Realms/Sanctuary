@@ -13,6 +13,9 @@ public sealed class MiniGameManager : IMiniGameManager
 {
     private const int CombatJobSwitchedMessageId = 634;
     private const int MiniGameJobSwitchedMessageId = 4594;
+    private const int CombatJobLockedMessageId = 654;
+    private const int MiniGameJobLockedMessageId = 2188;
+    private const int MiniGameJobRequiredMessageId = 116214;
 
     private readonly object _lock = new();
 
@@ -25,6 +28,25 @@ public sealed class MiniGameManager : IMiniGameManager
         _resourceManager = resourceManager;
         _factories = factories;
         _client = client;
+    }
+
+    public bool IsPlaying(Player player)
+    {
+        lock (_lock)
+            return player.MiniGame is { } session && session.TryGetParticipant(player, out var participant) && participant.State != MiniGameUiState.Details;
+    }
+
+    public bool CanSwitchProfile(Player player)
+    {
+        lock (_lock)
+        {
+            if (!IsPlaying(player))
+                return true;
+
+            _client.ShowMessage(player, player.ActiveProfile.Type == (int)ProfileType.Combat ? CombatJobLockedMessageId : MiniGameJobLockedMessageId);
+
+            return false;
+        }
     }
 
     public bool ShowDetails(Player player, int activityId)
@@ -63,7 +85,10 @@ public sealed class MiniGameManager : IMiniGameManager
                     break;
             }
 
-            return OpenLocked(player, session ?? new UnavailableMiniGameSession(definition));
+            session ??= new UnavailableMiniGameSession(definition);
+            session.ProfileType = requiredProfile?.Type;
+
+            return OpenLocked(player, session);
         }
     }
 
@@ -106,6 +131,14 @@ public sealed class MiniGameManager : IMiniGameManager
         {
             if (player.MiniGame is not { } session || session.Id != sessionId)
                 return false;
+
+            // The job can still be switched on the details screen.
+            if (session.ProfileType is { } profileType && profileType != player.ActiveProfile.Type
+                && LeaveLocked(player, state => state == MiniGameUiState.Details))
+            {
+                _client.ShowMessage(player, MiniGameJobRequiredMessageId);
+                return false;
+            }
 
             var playable = session.Playable;
 

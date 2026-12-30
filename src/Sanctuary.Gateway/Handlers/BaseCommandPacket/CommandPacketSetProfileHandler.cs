@@ -42,6 +42,9 @@ public static class CommandPacketSetProfileHandler
         if (profile is null)
             return true;
 
+        if (!_miniGameManager.CanSwitchProfile(connection.Player))
+            return true;
+
         connection.Player.ActivateProfile(profile);
 
         _miniGameManager.RefreshDetails(connection.Player);
