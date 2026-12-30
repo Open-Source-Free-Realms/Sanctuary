@@ -121,7 +121,7 @@ public sealed class GroupManager : IGroupManager
             return GroupAcceptResult.Success;
         }
 
-        if (invitee.Group is not null)
+        if (invitee.Group is not null || pendingInvite.ExpiresAt <= DateTimeOffset.UtcNow)
             return GroupAcceptResult.NotInvited;
 
         if (inviter.Group is { } inviterGroup && inviterGroup.Leader.Guid != inviter.Guid)
