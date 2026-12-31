@@ -16,6 +16,4 @@ public interface IRewardManager
     bool TryGrantCurrency(Player player, CurrencyType currencyType, int amount);
 
     bool TryGrantExperience(Player player, int profileId, int amount);
-
-    void FinishExperience(Player player);
 }

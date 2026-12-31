@@ -109,8 +109,6 @@ public class GatewayConnection : UdpConnection
 
         SendGuildMemberOffline();
 
-        _serviceProvider.GetRequiredService<IRewardManager>().FinishExperience(Player);
-
         // Save before telling login the character is offline, so a quick re-login can't load the data from before this save.
         try
         {

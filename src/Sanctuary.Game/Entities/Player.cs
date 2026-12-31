@@ -20,6 +20,7 @@ using Sanctuary.Game.Helpers;
 using Sanctuary.Game.Interactions;
 using Sanctuary.Game.Quests;
 using Sanctuary.Game.Resources.Definitions.Combat;
+using Sanctuary.Game.Resources;
 using Sanctuary.Game.Resources.Definitions;
 using Sanctuary.Game.Routines;
 using Sanctuary.Game.Zones;
@@ -53,8 +54,11 @@ public sealed class Player : ClientPcData, IEntity, ITradeParticipant
     private const double TeleportTimeoutSeconds = 3;
     private const int TeleportSequenceCount = 4;
 
-    private const int LevelUpBigCompositeEffect = 15117;
-    private const int LevelUpSmallCompositeEffect = 15118;
+    private readonly struct LevelUpCompositeEffect
+    {
+        public const int Big = 15117;
+        public const int Small = 15118;
+    }
 
     private readonly UdpConnection _connection;
     private readonly IResourceManager _resourceManager;
@@ -63,8 +67,6 @@ public sealed class Player : ClientPcData, IEntity, ITradeParticipant
     public bool Visible { get; set; }
 
     public RoutineManager Routines { get; }
-
-    public PlayerExperience Experience { get; } = new();
 
     public IZone Zone { get; set; }
     public ZoneTile ZoneTile { get; private set; } = ZoneTile.Empty;
@@ -392,16 +394,17 @@ public sealed class Player : ClientPcData, IEntity, ITradeParticipant
 
     public void OnLevelUp(ClientPcProfile profile)
     {
+        // TODO: Stat increases and other level up rewards
         SendTunneledToVisible(new PlayerUpdatePacketPlayCompositeEffect
         {
             Guid = Guid,
-            CompositeEffectId = GetLevelUpCompositeEffect(profile.Rank, _resourceManager.RankLevels.MaxLevel),
+            CompositeEffectId = GetLevelUpCompositeEffect(profile.Rank),
             Position = Position
         }, true);
     }
 
-    public static int GetLevelUpCompositeEffect(int rank, int maxRank) =>
-        rank >= maxRank ? LevelUpBigCompositeEffect : LevelUpSmallCompositeEffect;
+    public static int GetLevelUpCompositeEffect(int rank) =>
+        rank >= RankLevelDefinitionCollection.MaxLevel ? LevelUpCompositeEffect.Big : LevelUpCompositeEffect.Small;
 
     public void SendTunneledToVisible(ISerializablePacket serializablePacket, bool sendToSelf = false)
     {

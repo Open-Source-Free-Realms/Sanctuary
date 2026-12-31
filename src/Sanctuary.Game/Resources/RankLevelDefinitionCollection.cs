@@ -13,6 +13,8 @@ namespace Sanctuary.Game.Resources;
 
 public class RankLevelDefinitionCollection : ObservableConcurrentDictionary<int, RankLevelDefinition>
 {
+    public const int MaxLevel = 20;
+
     private readonly ILogger _logger;
 
     public RankLevelDefinitionCollection(ILogger logger)
@@ -62,8 +64,6 @@ public class RankLevelDefinitionCollection : ObservableConcurrentDictionary<int,
 
         return true;
     }
-
-    public int MaxLevel => Keys.Max();
 
     public int GetRankPercent(int level, int levelXp)
     {

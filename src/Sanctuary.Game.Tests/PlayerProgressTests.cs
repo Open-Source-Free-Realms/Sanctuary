@@ -1,7 +1,6 @@
 using System;
 using System.IO;
 using System.Linq;
-using System.Threading;
 
 using Microsoft.Data.Sqlite;
 using Microsoft.EntityFrameworkCore;
@@ -72,8 +71,6 @@ public sealed class PlayerProgressTests
         var rewardManager = new RewardManager(NullLogger<RewardManager>.Instance, zone.Resources, factory);
 
         Assert.AreEqual(granted, rewardManager.TryGrantExperience(player, 12, amount));
-        rewardManager.FinishExperience(player);
-        Assert.IsFalse(rewardManager.TryGrantExperience(player, 12, 1), "Nothing is earned after the last save.");
 
         using var saved = factory.CreateDbContext();
         var dbProfile = saved.Profiles.Single(x => x.CharacterId == 1);
@@ -84,23 +81,8 @@ public sealed class PlayerProgressTests
         Assert.AreEqual(1, saved.Profiles.Single(x => x.CharacterId == 2).Level);
     }
 
-    private sealed class CountingFactory(Factory factory) : IDbContextFactory<DatabaseContext>
-    {
-        private int _uses;
-
-        public int Uses => Volatile.Read(ref _uses);
-        public bool Fails { get; set; }
-
-        public DatabaseContext CreateDbContext()
-        {
-            Interlocked.Increment(ref _uses);
-
-            return Fails ? throw new InvalidOperationException("The database is away.") : factory.CreateDbContext();
-        }
-    }
-
     [TestMethod]
-    public void Experience_IsSavedInTheBackground_AndKeptWhenASaveFails()
+    public void TryGrantExperience_SavesEveryGrant()
     {
         using var connection = new SqliteConnection("Data Source=:memory:");
         var factory = CreateDatabase(connection);
@@ -117,34 +99,15 @@ public sealed class PlayerProgressTests
         var player = new Player(zone, new OfflineConnection(), zone.Resources, null!) { Guid = GuidHelper.GetPlayerGuid(1), CharacterId = 1 };
         player.Profiles.Add(new ClientPcProfile { Id = 12, Rank = 1 });
 
-        var counting = new CountingFactory(factory) { Fails = true };
-        var rewardManager = new RewardManager(NullLogger<RewardManager>.Instance, zone.Resources, counting) { ExperienceSaveDelay = TimeSpan.FromMilliseconds(300) };
+        var rewardManager = new RewardManager(NullLogger<RewardManager>.Instance, zone.Resources, factory);
 
-        for (var i = 0; i < 50; i++)
+        for (var i = 1; i <= 5; i++)
+        {
             Assert.IsTrue(rewardManager.TryGrantExperience(player, 12, 2));
 
-        Assert.IsTrue(counting.Uses <= 1, "Stars do not each cost a save.");
-        Assert.IsTrue(SpinWait.SpinUntil(() => counting.Uses >= 1, TimeSpan.FromSeconds(10)));
-
-        counting.Fails = false;
-        Assert.IsTrue(SpinWait.SpinUntil(() => !IsScheduled(player), TimeSpan.FromSeconds(10)));
-        Assert.AreEqual(100, GetSavedStars(factory));
-
-        Assert.IsTrue(rewardManager.TryGrantExperience(player, 12, 5));
-        Assert.IsTrue(SpinWait.SpinUntil(() => !IsScheduled(player), TimeSpan.FromSeconds(10)));
-        Assert.AreEqual(105, GetSavedStars(factory));
-    }
-
-    private static bool IsScheduled(Player player)
-    {
-        lock (player.Experience.Lock)
-            return player.Experience.IsSaveScheduled;
-    }
-
-    private static int GetSavedStars(Factory factory)
-    {
-        using var dbContext = factory.CreateDbContext();
-        return dbContext.Profiles.Single(profile => profile.CharacterId == 1).LevelXP;
+            using var saved = factory.CreateDbContext();
+            Assert.AreEqual(i * 2, saved.Profiles.Single(profile => profile.CharacterId == 1).LevelXP);
+        }
     }
 
     [TestMethod]
@@ -171,5 +134,5 @@ public sealed class PlayerProgressTests
     [DataRow(10, 15118)]
     [DataRow(20, 15117)]
     public void LevelUpEffect_GrowsWithTheLevel(int rank, int expected) =>
-        Assert.AreEqual(expected, Player.GetLevelUpCompositeEffect(rank, 20));
+        Assert.AreEqual(expected, Player.GetLevelUpCompositeEffect(rank));
 }

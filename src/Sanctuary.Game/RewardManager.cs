@@ -1,7 +1,6 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Threading.Tasks;
 
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging;
@@ -13,6 +12,7 @@ using Sanctuary.Database;
 using Sanctuary.Database.Entities;
 using Sanctuary.Game.Entities;
 using Sanctuary.Game.Helpers;
+using Sanctuary.Game.Resources;
 using Sanctuary.Game.Resources.Definitions;
 using Sanctuary.Game.Resources.Definitions.Rewards;
 using Sanctuary.Packet;
@@ -26,8 +26,6 @@ public class RewardManager : IRewardManager
     private readonly ILogger _logger;
     private readonly IResourceManager _resourceManager;
     private readonly IDbContextFactory<DatabaseContext> _dbContextFactory;
-
-    public TimeSpan ExperienceSaveDelay { get; init; } = TimeSpan.FromSeconds(5);
 
     public RewardManager(ILogger<RewardManager> logger, IResourceManager resourceManager,
         IDbContextFactory<DatabaseContext> dbContextFactory)
@@ -396,36 +394,31 @@ public class RewardManager : IRewardManager
         if (clientPcProfile is null)
             return false;
 
-        var experience = player.Experience;
-        int oldLevel, level;
+        var characterId = GuidHelper.GetPlayerId(player.Guid);
 
-        lock (experience.Lock)
+        using var dbContext = _dbContextFactory.CreateDbContext();
+        var dbProfile = dbContext.Profiles.SingleOrDefault(profile => profile.CharacterId == characterId && profile.Id == profileId);
+
+        if (dbProfile is null || dbProfile.Level >= RankLevelDefinitionCollection.MaxLevel)
+            return false;
+
+        AccrueExperience(dbProfile, amount);
+
+        if (dbContext.SaveChanges() <= 0)
+            return false;
+
+        var leveledUp = dbProfile.Level > clientPcProfile.Rank;
+
+        clientPcProfile.Rank = dbProfile.Level;
+        clientPcProfile.RankPercent = _resourceManager.RankLevels.GetRankPercent(dbProfile.Level, dbProfile.LevelXP);
+        clientPcProfile.StarsAvailable = _resourceManager.RankLevels.GetTotalStars(dbProfile.Level) + dbProfile.LevelXP;
+
+        if (leveledUp)
         {
-            if (experience.IsClosed || clientPcProfile.Rank >= _resourceManager.RankLevels.MaxLevel)
-                return false;
-
-            oldLevel = clientPcProfile.Rank;
-
-            AccrueExperience(clientPcProfile, amount);
-
-            level = clientPcProfile.Rank;
-            experience.UnsavedProfileIds.Add(profileId);
-
-            if (!experience.IsSaveScheduled)
-            {
-                experience.IsSaveScheduled = true;
-                _ = SaveExperiencePeriodicallyAsync(player);
-            }
-        }
-
-        if (level > oldLevel)
-        {
-            _ = Task.Run(() => SaveUnsavedExperience(player));
-
             player.SendTunneled(new ClientUpdatePacketUpdateProfileRank
             {
                 ProfileId = profileId,
-                Rank = level
+                Rank = clientPcProfile.Rank
             });
         }
 
@@ -438,102 +431,26 @@ public class RewardManager : IRewardManager
             StarsEarned = clientPcProfile.StarsEarned
         });
 
-        if (level > oldLevel)
+        if (leveledUp)
             player.OnLevelUp(clientPcProfile);
 
         return true;
     }
 
-    public void FinishExperience(Player player)
+    private void AccrueExperience(DbProfile dbProfile, int amount)
     {
-        lock (player.Experience.Lock)
-            player.Experience.IsClosed = true;
+        dbProfile.LevelXP += amount;
 
-        SaveUnsavedExperience(player);
-    }
-
-    private async Task SaveExperiencePeriodicallyAsync(Player player)
-    {
-        while (true)
+        while (dbProfile.Level < RankLevelDefinitionCollection.MaxLevel
+            && _resourceManager.RankLevels.TryGetValue(dbProfile.Level, out var rankLevel)
+            && dbProfile.LevelXP >= rankLevel.StarsToNextLevel)
         {
-            await Task.Delay(ExperienceSaveDelay).ConfigureAwait(false);
-
-            SaveUnsavedExperience(player);
-
-            lock (player.Experience.Lock)
-            {
-                if (player.Experience.UnsavedProfileIds.Count > 0 && !player.Experience.IsClosed)
-                    continue;
-
-                player.Experience.IsSaveScheduled = false;
-                return;
-            }
-        }
-    }
-
-    private void SaveUnsavedExperience(Player player)
-    {
-        var experience = player.Experience;
-
-        lock (experience.SaveLock)
-        {
-            Dictionary<int, (int Level, int Stars)> unsaved;
-
-            lock (experience.Lock)
-            {
-                unsaved = player.Profiles.Where(profile => experience.UnsavedProfileIds.Contains(profile.Id))
-                    .ToDictionary(profile => profile.Id, profile => (profile.Rank, profile.StarsAvailable - _resourceManager.RankLevels.GetTotalStars(profile.Rank)));
-
-                experience.UnsavedProfileIds.Clear();
-            }
-
-            if (unsaved.Count == 0)
-                return;
-
-            try
-            {
-                var characterId = GuidHelper.GetPlayerId(player.Guid);
-                var profileIds = unsaved.Keys.ToList();
-
-                using var dbContext = _dbContextFactory.CreateDbContext();
-
-                foreach (var dbProfile in dbContext.Profiles.Where(profile => profile.CharacterId == characterId && profileIds.Contains(profile.Id)))
-                    (dbProfile.Level, dbProfile.LevelXP) = unsaved[dbProfile.Id];
-
-                dbContext.SaveChanges();
-            }
-            catch (Exception ex)
-            {
-                _logger.LogError(ex, "Failed to save the experience of {player}.", player.Name.FullName);
-
-                lock (experience.Lock)
-                {
-                    if (!experience.IsClosed)
-                        experience.UnsavedProfileIds.UnionWith(unsaved.Keys);
-                }
-            }
-        }
-    }
-
-    private void AccrueExperience(ClientPcProfile profile, int amount)
-    {
-        var maxLevel = _resourceManager.RankLevels.MaxLevel;
-
-        var levelStars = profile.StarsAvailable - _resourceManager.RankLevels.GetTotalStars(profile.Rank) + amount;
-
-        while (profile.Rank < maxLevel
-            && _resourceManager.RankLevels.TryGetValue(profile.Rank, out var rankLevel)
-            && levelStars >= rankLevel.StarsToNextLevel)
-        {
-            levelStars -= rankLevel.StarsToNextLevel;
-            profile.Rank++;
+            dbProfile.LevelXP -= rankLevel.StarsToNextLevel;
+            dbProfile.Level++;
         }
 
-        if (profile.Rank >= maxLevel)
-            levelStars = 0;
-
-        profile.StarsAvailable = _resourceManager.RankLevels.GetTotalStars(profile.Rank) + levelStars;
-        profile.RankPercent = _resourceManager.RankLevels.GetRankPercent(profile.Rank, levelStars);
+        if (dbProfile.Level >= RankLevelDefinitionCollection.MaxLevel)
+            dbProfile.LevelXP = 0;
     }
 
     private static void SendItemDefinition(Player player, ClientItemDefinition itemDefinition)
