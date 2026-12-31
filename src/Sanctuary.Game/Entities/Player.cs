@@ -140,7 +140,13 @@ public sealed class Player : ClientPcData, IEntity, ITradeParticipant
 
     public int BoomboxDancePriority { get; set; }
     public ulong BoomboxDanceOwner { get; set; }
-    public const byte GlidingPositionState = 0x20;
+
+    public readonly struct PositionStates
+    {
+        public const byte Jumping = 0x02;
+        public const byte Falling = 0x04;
+        public const byte Gliding = 0x20;
+    }
 
     public byte PositionState { get; set; }
 
@@ -963,7 +969,7 @@ public sealed class Player : ClientPcData, IEntity, ITradeParticipant
         if (Mount is not null)
             return;
 
-        var glideStats = TryGetEquippedGlideItem(out _, out _, out var glideDefinition) ? glideDefinition.Stats : null;
+        var glideStats = TryGetEquippedItemWithStat(CharacterStatId.GlideEnabled, out _, out _, out var glideDefinition) ? glideDefinition.Stats : null;
 
         float GlideStat(CharacterStatId id) => glideStats is not null && glideStats.TryGetValue((int)id, out var stat)
             ? BitConverter.Int32BitsToSingle(Convert.ToInt32(stat.Value)) : 0f;
@@ -1216,13 +1222,13 @@ public sealed class Player : ClientPcData, IEntity, ITradeParticipant
     public IEnumerable<ClientItem> GetEquippedItems() =>
         ActiveProfile.Items.Keys.Select(GetEquippedItem).OfType<ClientItem>();
 
-    public bool TryGetEquippedGlideItem(out int slot, [NotNullWhen(true)] out ClientItem? item, [NotNullWhen(true)] out ClientItemDefinition? definition)
+    public bool TryGetEquippedItemWithStat(CharacterStatId statId, out int slot, [NotNullWhen(true)] out ClientItem? item, [NotNullWhen(true)] out ClientItemDefinition? definition)
     {
         foreach (var equippedSlot in ActiveProfile.Items.Keys)
         {
             if (GetEquippedItem(equippedSlot) is { } equippedItem
                 && _resourceManager.ClientItemDefinitions.TryGetValue(equippedItem.Definition, out var equippedDefinition)
-                && equippedDefinition.Stats?.ContainsKey((int)CharacterStatId.GlideEnabled) == true)
+                && equippedDefinition.Stats?.ContainsKey((int)statId) == true)
             {
                 slot = equippedSlot;
                 item = equippedItem;

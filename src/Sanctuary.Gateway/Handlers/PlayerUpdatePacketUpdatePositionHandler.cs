@@ -8,6 +8,7 @@ using Sanctuary.Game;
 using Sanctuary.Game.Entities;
 using Sanctuary.Game.Quests;
 using Sanctuary.Packet;
+using Sanctuary.Packet.Common;
 using Sanctuary.Packet.Common.Attributes;
 
 namespace Sanctuary.Gateway.Handlers;
@@ -46,11 +47,11 @@ public static class PlayerUpdatePacketUpdatePositionHandler
 
         packet.Guid = connection.Player.Guid;
 
-        var wasGliding = (connection.Player.PositionState & Player.GlidingPositionState) != 0;
+        var wasGliding = (connection.Player.PositionState & Player.PositionStates.Gliding) != 0;
 
         connection.Player.PositionState = packet.State;
 
-        if (wasGliding && (packet.State & Player.GlidingPositionState) == 0)
+        if (wasGliding && (packet.State & Player.PositionStates.Gliding) == 0)
             UseUpParachute(connection.Player);
 
         connection.Player.UpdatePosition(packet.Position, packet.Rotation);
@@ -65,7 +66,7 @@ public static class PlayerUpdatePacketUpdatePositionHandler
     private static void UseUpParachute(Player player)
     {
         if (player.Mount is not null
-            || !player.TryGetEquippedGlideItem(out var slot, out var clientItem, out var itemDefinition)
+            || !player.TryGetEquippedItemWithStat(CharacterStatId.GlideEnabled, out var slot, out var clientItem, out var itemDefinition)
             || !itemDefinition.SingleUse)
             return;
 

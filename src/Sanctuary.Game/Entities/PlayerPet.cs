@@ -93,9 +93,6 @@ public sealed class PlayerPet
     private const float PetLeftSide = -1f;
     private const float PetRightSide = 1f;
     private const float PetLeftSideChance = 0.5f;
-    private const byte OwnerJumpingState = 0x02;
-    private const byte OwnerFallingState = 0x04;
-    private const byte OwnerGlidingState = Player.GlidingPositionState;
     private const float PetGroundedPositionSpacing = 0.5f;
     private const int PetGroundedPositionCount = 20;
     private const float PetTakeoffBackDistance = 3f;
@@ -987,7 +984,7 @@ public sealed class PlayerPet
             _petState.OwnerMovedAt = Environment.TickCount64;
         }
 
-        if ((_player.PositionState & (OwnerJumpingState | OwnerFallingState | OwnerGlidingState)) == 0)
+        if ((_player.PositionState & (Player.PositionStates.Jumping | Player.PositionStates.Falling | Player.PositionStates.Gliding)) == 0)
         {
             RecordOwnerGroundedPosition(ownerPosition);
         }
@@ -995,7 +992,7 @@ public sealed class PlayerPet
         {
             _petState.ChaseProgressAt = 0;
 
-            if ((_player.PositionState & (OwnerFallingState | OwnerGlidingState)) != 0)
+            if ((_player.PositionState & (Player.PositionStates.Falling | Player.PositionStates.Gliding)) != 0)
                 MovePet(npc, GetOwnerTrailPosition(petPosition, PetTakeoffBackDistance), ownerSpeed);
 
             return;
