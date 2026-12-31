@@ -23,6 +23,8 @@ public sealed class TestZone : BaseZone
         public DatabaseContext CreateDbContext() => throw new InvalidOperationException("Tests have no database.");
     }
 
+    public IResourceManager Resources => _resourceManager;
+
     private TestZone(IServiceProvider serviceProvider)
         : base(new TestZoneDefinition { Name = "Test" }, serviceProvider)
     {

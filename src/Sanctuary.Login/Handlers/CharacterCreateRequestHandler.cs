@@ -275,7 +275,7 @@ public static class CharacterCreateRequestHandler
         var dbProfile = new DbProfile
         {
             Id = profileData.Id,
-            Level = 20
+            Level = 20 // TODO: Start at level 1, set per job
         };
 
         dbCharacter.ActiveProfileId = dbProfile.Id;
@@ -369,7 +369,7 @@ public static class CharacterCreateRequestHandler
             var dbProfile = new DbProfile
             {
                 Id = profileData.Id,
-                Level = 20
+                Level = 20 // TODO: Start at level 1, set per job
             };
 
             // TODO

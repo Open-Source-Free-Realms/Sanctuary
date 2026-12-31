@@ -12,6 +12,7 @@ using Sanctuary.Database;
 using Sanctuary.Database.Entities;
 using Sanctuary.Game.Entities;
 using Sanctuary.Game.Helpers;
+using Sanctuary.Game.Resources;
 using Sanctuary.Game.Resources.Definitions;
 using Sanctuary.Game.Resources.Definitions.Rewards;
 using Sanctuary.Packet;
@@ -381,6 +382,75 @@ public class RewardManager : IRewardManager
         player.SendTunneled(new ClientUpdatePacketCoinCount { Coins = player.Coins });
 
         return true;
+    }
+
+    public bool TryGrantExperience(Player player, int profileId, int amount)
+    {
+        if (amount <= 0)
+            return false;
+
+        var clientPcProfile = player.Profiles.SingleOrDefault(profile => profile.Id == profileId);
+
+        if (clientPcProfile is null)
+            return false;
+
+        var characterId = GuidHelper.GetPlayerId(player.Guid);
+
+        using var dbContext = _dbContextFactory.CreateDbContext();
+        var dbProfile = dbContext.Profiles.SingleOrDefault(profile => profile.CharacterId == characterId && profile.Id == profileId);
+
+        if (dbProfile is null || dbProfile.Level >= RankLevelDefinitionCollection.MaxLevel)
+            return false;
+
+        AccrueExperience(dbProfile, amount);
+
+        if (dbContext.SaveChanges() <= 0)
+            return false;
+
+        var leveledUp = dbProfile.Level > clientPcProfile.Rank;
+
+        clientPcProfile.Rank = dbProfile.Level;
+        clientPcProfile.RankPercent = _resourceManager.RankLevels.GetRankPercent(dbProfile.Level, dbProfile.LevelXP);
+        clientPcProfile.StarsAvailable = _resourceManager.RankLevels.GetTotalStars(dbProfile.Level) + dbProfile.LevelXP;
+
+        if (leveledUp)
+        {
+            player.SendTunneled(new ClientUpdatePacketUpdateProfileRank
+            {
+                ProfileId = profileId,
+                Rank = clientPcProfile.Rank
+            });
+        }
+
+        player.SendTunneled(new ClientUpdatePacketUpdateProfileExperience
+        {
+            ProfileId = profileId,
+            Rank = clientPcProfile.Rank,
+            RankPercent = clientPcProfile.RankPercent,
+            StarsAvailable = clientPcProfile.StarsAvailable,
+            StarsEarned = clientPcProfile.StarsEarned
+        });
+
+        if (leveledUp)
+            player.OnLevelUp(clientPcProfile);
+
+        return true;
+    }
+
+    private void AccrueExperience(DbProfile dbProfile, int amount)
+    {
+        dbProfile.LevelXP += amount;
+
+        while (dbProfile.Level < RankLevelDefinitionCollection.MaxLevel
+            && _resourceManager.RankLevels.TryGetValue(dbProfile.Level, out var rankLevel)
+            && dbProfile.LevelXP >= rankLevel.StarsToNextLevel)
+        {
+            dbProfile.LevelXP -= rankLevel.StarsToNextLevel;
+            dbProfile.Level++;
+        }
+
+        if (dbProfile.Level >= RankLevelDefinitionCollection.MaxLevel)
+            dbProfile.LevelXP = 0;
     }
 
     private static void SendItemDefinition(Player player, ClientItemDefinition itemDefinition)

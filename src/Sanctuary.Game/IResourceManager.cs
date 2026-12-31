@@ -52,6 +52,7 @@ public interface IResourceManager
 
     AbilityDefinitionCollection CombatAbilities { get; }
     JobKitDefinitionCollection CombatJobs { get; }
+    RankLevelDefinitionCollection RankLevels { get; }
 
     bool Load();
 
