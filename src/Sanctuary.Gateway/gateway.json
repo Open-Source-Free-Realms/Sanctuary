@@ -2,6 +2,7 @@
   "Server": {
     "Port": 20260,
     "UseCompression": true,
+    "MaxConnectionsPerAddress": 10,
 
     "Environment": "live",
     "ClientVersion": "1.910.1.530630",

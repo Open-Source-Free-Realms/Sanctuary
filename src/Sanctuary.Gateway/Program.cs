@@ -78,11 +78,17 @@ builder.ConfigureServices((hostBuilderContext, serviceCollection) =>
         {
             CrcBytes = 2,
             NoDataTimeout = 30000,
+            ReliableOverflowBytes = 32 * 1024 * 1024,
             MaxConnections = 2000,
+            MaxConnectionsPerAddress = serverOptions.MaxConnectionsPerAddress,
             KeepAliveDelay = 29000,
             Port = serverOptions.Port,
             ProtocolName = "CGAPI_527",
-            ParallelConnectionGiveTime = true
+            ParallelConnectionGiveTime = true,
+            IncomingLogicalPacketMax = 1024 * 1024,
+#if !DEBUG
+            DropConnectionOnError = true,
+#endif
         };
 
         if (serverOptions.UseCompression)

@@ -3,6 +3,7 @@
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
 
+using Sanctuary.Core.Extensions;
 using Sanctuary.Game;
 using Sanctuary.Game.Entities;
 using Sanctuary.Game.Quests;
@@ -36,6 +37,9 @@ public static class PlayerUpdatePacketUpdatePositionHandler
         }
 
         // _logger.LogTrace("Received {name} packet. ( {packet} )", nameof(PlayerUpdatePacketUpdatePosition), packet);
+
+        if (!packet.Position.IsValidPosition() || !packet.Rotation.IsValidRotation())
+            return true;
 
         if (!connection.Player.TryAcceptTeleportSequence(packet.TeleportSequence))
             return true;

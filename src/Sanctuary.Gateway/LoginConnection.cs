@@ -5,6 +5,7 @@ using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 
 using Sanctuary.Core.Configuration;
+using Sanctuary.Core.Helpers;
 using Sanctuary.Core.IO;
 using Sanctuary.Gateway.Handlers;
 using Sanctuary.Packet;
@@ -16,11 +17,13 @@ namespace Sanctuary.Gateway;
 public class LoginConnection : UdpConnection
 {
     private readonly ILogger _logger;
+    private readonly GatewayServer _gatewayServer;
     private readonly GatewayServerOptions _options;
 
-    public LoginConnection(ILogger<LoginConnection> logger, IOptions<GatewayServerOptions> options, LoginClient loginClient, SocketAddress socketAddress, long timeout) : base(loginClient, socketAddress, timeout)
+    public LoginConnection(ILogger<LoginConnection> logger, IOptions<GatewayServerOptions> options, GatewayServer gatewayServer, LoginClient loginClient, SocketAddress socketAddress, long timeout) : base(loginClient, socketAddress, timeout)
     {
         _logger = logger;
+        _gatewayServer = gatewayServer;
         _options = options.Value;
     }
 
@@ -37,6 +40,13 @@ public class LoginConnection : UdpConnection
         gatewayLoginRequest.ServerAddress = _options.ServerAddress;
 
         Send(gatewayLoginRequest);
+
+        // After a reconnect the login server doesn't know who is already in game.
+        foreach (var connection in _gatewayServer.Connections)
+        {
+            if (connection.Player is not null)
+                Send(new GatewayCharacterLogin { Id = GuidHelper.GetPlayerId(connection.Player.Guid), Session = connection.LoginSession });
+        }
     }
 
     public override void OnTerminated()

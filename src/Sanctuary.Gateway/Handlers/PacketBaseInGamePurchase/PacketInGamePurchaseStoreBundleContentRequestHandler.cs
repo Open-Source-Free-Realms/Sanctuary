@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Linq;
 
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
@@ -17,6 +18,9 @@ public static class PacketInGamePurchaseStoreBundleContentRequestHandler
 {
     private static ILogger _logger = null!;
     private static IResourceManager _resourceManager = null!;
+
+    // The client only asks for one or two bundles at a time.
+    private const int MaxItemDefinitions = 100;
 
     public static void ConfigureServices(IServiceProvider serviceProvider)
     {
@@ -36,6 +40,14 @@ public static class PacketInGamePurchaseStoreBundleContentRequestHandler
 
         _logger.LogTrace("Received {name} packet. ( {packet} )", nameof(PacketInGamePurchaseStoreBundleContentRequest), packet);
 
+        var itemDefinitionCount = packet.Requests.Sum(request => request.MarketingItemIds.Count);
+
+        if (itemDefinitionCount > MaxItemDefinitions)
+        {
+            _logger.LogWarning("{name} requested too many item definitions. ( Count: {count} )", connection.Player.Name.FullName, itemDefinitionCount);
+            return true;
+        }
+
         List<ClientItemDefinition> clientItemDefinitions = [];
 
         foreach (var request in packet.Requests)
@@ -43,14 +55,14 @@ public static class PacketInGamePurchaseStoreBundleContentRequestHandler
             foreach (var marketingItemId in request.MarketingItemIds)
             {
                 if (!_resourceManager.ClientItemDefinitions.TryGetValue(marketingItemId, out var clientItemDefinition))
-                {
-                    _logger.LogWarning("Received request for unknown item definition. Id: {id}", marketingItemId);
                     continue;
-                }
 
                 clientItemDefinitions.Add(clientItemDefinition);
             }
         }
+
+        if (clientItemDefinitions.Count < itemDefinitionCount)
+            _logger.LogWarning("Received request for {count} unknown item definitions.", itemDefinitionCount - clientItemDefinitions.Count);
 
         ItemDefinitionHelper.SendItemDefinitions(connection.Player, _resourceManager, clientItemDefinitions);
 

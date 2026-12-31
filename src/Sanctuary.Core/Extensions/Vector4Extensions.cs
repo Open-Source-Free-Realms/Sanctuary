@@ -6,6 +6,11 @@ namespace Sanctuary.Core.Extensions;
 
 public static class Vector4Extensions
 {
+    public static bool IsValidPosition(this Vector4 value)
+    {
+        return float.IsFinite(value.W) && value.ToVector3().IsValidPosition();
+    }
+
     public static bool IsInRange(this Vector4 value, Vector4 other, float range)
     {
         var distance = value - other;

@@ -845,12 +845,14 @@ internal class UdpReliableChannel
             }
 
             // can't happen in theory since they should add up exact, but protect against it if it does
-            var safetyMax = Math.Min(BigDataTargetLen - BigDataLen, reader.RemainingLength);
-
-            Debug.Assert(safetyMax == reader.RemainingLength);
+            if (reader.RemainingLength > BigDataTargetLen - BigDataLen)
+            {
+                UdpConnection.CallbackCorruptPacket(data, UdpCorruptionReason.FragmentBad);
+                return;
+            }
 
             reader.RemainingSpan.CopyTo(BigDataPtr.AsSpan(BigDataLen));
-            BigDataLen += safetyMax;
+            BigDataLen += reader.RemainingLength;
 
             if (BigDataTargetLen == BigDataLen)
             {

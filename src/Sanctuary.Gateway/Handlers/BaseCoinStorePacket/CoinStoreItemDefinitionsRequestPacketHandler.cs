@@ -36,19 +36,26 @@ public static class CoinStoreItemDefinitionsRequestPacketHandler
 
         _logger.LogTrace("Received {name} packet. ( {packet} )", nameof(CoinStoreItemDefinitionsRequestPacket), packet);
 
+        // Searching the shop asks for every item in it at once, but never for more than that.
+        if (packet.ItemDefinitions.Count > _resourceManager.CoinStoreItems.Count)
+        {
+            _logger.LogWarning("{name} requested too many item definitions. ( Count: {count} )", connection.Player.Name.FullName, packet.ItemDefinitions.Count);
+            return true;
+        }
+
         List<ClientItemDefinition> clientItemDefinitions = [];
 
         foreach (var itemDefinitionId in packet.ItemDefinitions)
         {
             if (!_resourceManager.ClientItemDefinitions.TryGetValue(itemDefinitionId, out var clientItemDefinition))
-            {
-                _logger.LogWarning("Received request for unknown item definition. Id: {id}", itemDefinitionId);
                 continue;
-            }
 
             connection.Player.SentCoinStoreItemDefinitionIds.TryAdd(itemDefinitionId);
             clientItemDefinitions.Add(clientItemDefinition);
         }
+
+        if (clientItemDefinitions.Count < packet.ItemDefinitions.Count)
+            _logger.LogWarning("Received request for {count} unknown item definitions.", packet.ItemDefinitions.Count - clientItemDefinitions.Count);
 
         ItemDefinitionHelper.SendItemDefinitions(connection.Player, _resourceManager, clientItemDefinitions);
 
